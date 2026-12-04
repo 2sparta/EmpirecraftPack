@@ -897,12 +897,6 @@
   "curseforge": null
  },
  {
-  "jar": "empirecraft-handbook-1.0.9.jar",
-  "kind": "own",
-  "modrinth": null,
-  "curseforge": null
- },
- {
   "jar": "empirecraft-immersive-crafts-1.0.0.jar",
   "kind": "own",
   "modrinth": null,
@@ -2173,5 +2167,13 @@
   "curseforge": null,
   "resolution": "OK",
   "note": "наш патч поверх siegeworks beta.11: топливо, сохраняемые партии отливки, ввод диаметра в меню; Forge 1.20.1 -> NeoForge 21.1"
+ },
+ {
+  "jar": "empirecraft-handbook-1.0.9-neoforge.jar",
+  "key": "handbook",
+  "kind": "own",
+  "resolution": "OWN_FORK",
+  "modrinth": null,
+  "note": "справочник Patchouli пересобран под NeoForge 21.1: neoforge.mods.toml, data/<ns>/recipe, компоненты вместо nbt, pack_format 34"
  }
 ]

@@ -51,7 +51,12 @@ python3 build.py provenance
 | `ore-retrogen` | 281 | **собран**: `dist/empirecraft-ore-retrogen-1.1.0.jar`; capabilities → `AttachmentType` на чанке, конфиг → `ModConfigSpec`, `ChunkEvent`/`ServerTickEvent.Post` вместо Forge-событий |
 | `workshop-balance` | 473 | **собран**: `dist/empirecraft-workshop-1.0.0.jar`; поверх `siegeworks` beta.11: плавка требует топлива, партии живут в `SavedData` уровня и переживают рестарт, диаметр вводится в меню. `SimpleChannel` → `CustomPayload`/`PayloadRegistrar`, SRG → mojmap |
 | `death-screen` | 209 | **собран**: `mods/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.1.jar`. Апстрим 1.21.1 уже на mojmap и сам проигрывает кассету, поэтому ремап не нужен; ASM-оверлей добавляет поле `empirecraft$sound`, подменяет cue в `tick()` и `ClientFiles.phrase` на нашу обёртку, переносит `profiles.tsv` (61 правило), uk-локаль и звуки `empirecraft/*`. Апстрим-jar из пака убран, иначе дубль modId |
+| `handbook` | 661 KB | **собран**: `mods/empirecraft-handbook-1.0.9-neoforge.jar` — справочник Patchouli: `neoforge.mods.toml`, `data/<ns>/recipe/handbook.json`, компонент `patchouli:book` вместо nbt, `pack_format` 34; текст книги не переписывался |
+| `block-connections` | 119 | **готово**: `generate_connection_tags.py` собирает теги `fences`/`fence_gates`/`walls`/`wall_post_override` из ванильных данных и blockstates пака (2+11+25+7 ванильных, 22+14+105 модовых ссылок, все `required:false`) |
+| `ceramics-fix` | 144 | **готово**: два KubeJS-скрипта в `kubejs/server_scripts/`; `forge:`→`c:`, `tfc:damage_inputs_shapeless_crafting`→`tfc:advanced_shapeless_crafting`, nbt→components. Рецепт `tfc:unrefined_paper` убран — предмета больше нет в TFC 1.21.1 |
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art content-policy locks survival-overhaul ore-retrogen workshop-balance; do python3 build.py $m; done`.
+
+Проверки данных пака: `python3 generate_connection_tags.py --check` → `CONNECTION_TAGS_PASS`; `python3 verify_kubejs.py` → `KUBEJS_REFERENCE_PASS`. `handbook` собирается `python3 build-neoforge.py` в `handbook/`.
 
 `death-screen` собирается своим скриптом: `cd death-screen && python3 build-neoforge.py` (оверлей кладёт jar сразу в `121-neoforge/mods/`).
 
