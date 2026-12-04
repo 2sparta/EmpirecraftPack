@@ -48,6 +48,7 @@ python3 build.py provenance
 | `locks` (новый, один мод вместо двух) | ~330 | **собран**: `dist/empirecraft-locks-1.0.0.jar`; поверх `locks_reforged` 1.21.1 — только стальная линия и ключи, прочие замки/отмычки не попадают в креатив и не крафтятся, заблокированный сундук не отдаёт предметы воронкам, включая сундук TFC |
 | `survival-overhaul` | 217 | **собран**: `dist/empirecraft-survival-1.3.0.jar`; работает поверх LSO 2.4.7.2 (1.21.1). Миксин на `Config.Baked.bakeCommon` жёстко выключает health overhaul, body damage и кастомную регенерацию, поэтому конфиг их не включит |
 
+| `ore-retrogen` | 281 | **собран**: `dist/empirecraft-ore-retrogen-1.1.0.jar`; capabilities → `AttachmentType` на чанке, конфиг → `ModConfigSpec`, `ChunkEvent`/`ServerTickEvent.Post` вместо Forge-событий |
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art; do python3 build.py $m; done`.
 
 Сборка всех: `cd neoforge && python3 build.py provenance && python3 build.py end-removal && python3 build.py content-trim && python3 build.py overgeared-trim`.
@@ -94,7 +95,8 @@ python3 build.py provenance
 | мод | чего ждёт |
 |---|---|
 | `chinese-weapons` | `armory` и `forging` — патч их предметов; апстрим `chineseweapons` 1.21.1 в паке |
-| `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует, наш `immersive-smithing/` пересобирается из 1.3.1 под 1.20.1 |
+| `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует (проверено на CurseForge — только 1.20.1), наш `immersive-smithing/` пересобирается из 1.3.1 под 1.20.1 |
+| `accurate-hitboxes` | апстрим 2.1.1 сменил и пакет (`net.devra` → `net.countered`), и API: нет `BlueprintManager`/`SharedMemoryBridge`/`OrientedBoundingBox` — нужен переписанный патч |
 | `claim-guard`, `world-rules`, `pack-fixes`, `bridge`, `towny-recruits` | `townyforge`/`FleetNative` — бридж на Bukkit, переносится на Towny напрямую |
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.
