@@ -1,0 +1,111 @@
+dep architectury-api -> architectury-13.0.12-neoforge.jar
+dep athena-ctm -> athena-neoforge-1.21.1-4.0.6.jar
+dep axiomata -> axiomata-neoforge-0.1.0-beta.10+1.21.1.jar
+dep better-advanced-tooltips -> better-advanced-tooltips-2101.1.0-build.5.jar
+dep bookshelf-lib -> bookshelf-neoforge-1.21.1-21.1.81.jar
+dep cloth-config -> cloth-config-15.0.140-neoforge.jar
+dep create -> create-1.21.1-6.0.10.jar
+dep curios -> curios-neoforge-9.6.1+1.21.1.jar
+dep fancytabsections -> fancytabsections-6.2.1-NEOFORGE-1.21.1.jar
+dep farmers-delight -> FarmersDelight-1.21.1-1.3.4.jar
+dep fzzy-config -> fzzy_config-0.7.7+fix1+1.21+neoforge.jar
+dep geckolib -> geckolib-neoforge-1.21.1-4.9.6.jar
+dep glitchcore -> GlitchCore-neoforge-1.21.1-2.1.0.2.jar
+dep immersive-paintings -> immersive_paintings-neoforge-1.21.1-0.8.1.jar
+dep kotlin-for-forge -> kotlinforforge-5.13.0-all.jar
+dep libtooltips -> libtooltips-3.0-NEOFORGE-1.21.1.jar
+dep mezzconfig -> mezz_config-1.21.1-neoforge-0.7.1-standalone.jar
+dep moonlight -> moonlight-1.21.1-3.9.2-neoforge.jar
+dep patchouli -> Patchouli-1.21.1-93-NEOFORGE.jar
+dep playeranimator -> player-animation-lib-forge-2.0.4+1.21.1.jar
+dep prickle -> prickle-neoforge-1.21.1-21.1.11.jar
+dep resourceful-config -> resourcefulconfig-neoforge-1.21-3.0.11.jar
+dep resourceful-lib -> resourcefullib-neoforge-1.21-3.0.12.jar
+dep rhino -> rhino-2101.2.8-build.91.jar
+dep rpl -> ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar
+dep vortylib -> vortylib-neoforge-1.3.1.jar
+dep wds-selling-bin -> selling_bin-1.6-NEOFORGE-1.21.1.jar
+ok: AI-Improvements-1.21-0.5.3.jar
+ok: BrewinAndChewin-neoforge-4.5.0+1.21.1.jar
+ok: Clumps-neoforge-1.21.1-19.0.0.1.jar
+ok: Ecologics-NeoForge-1.21.1-2.3.12.jar
+ok: FarmersDelight-1.21.1-1.3.4.jar
+ok: GlitchCore-neoforge-1.21.1-2.1.0.2.jar
+ok: ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar
+ok: Jade-1.21.1-NeoForge-15.10.6.jar
+ok: NirvanaBV Fabric-1.21.1-21.0.mrpack
+ok: Patchouli-1.21.1-93-NEOFORGE.jar
+ok: Placebo-1.21.1-9.9.4.jar
+ok: SereneSeasons-neoforge-1.21.1-10.1.0.9.jar
+ok: TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar
+ok: TreeChop-1.21.1-neoforge-0.19.3.jar
+ok: alternate_current-mc1.21-1.9.0.jar
+ok: amendments-1.21-2.3.4-neoforge.jar
+ok: anvilrepairing-neoforge-1.21.1-21.1.1.jar
+ok: architectury-13.0.12-neoforge.jar
+ok: athena-neoforge-1.21.1-4.0.6.jar
+ok: axiomata-neoforge-0.1.0-beta.10+1.21.1.jar
+ok: betsyross-3.1.1+mc.1.21.1-neoforge.jar
+ok: better-advanced-tooltips-2101.1.0-build.5.jar
+ok: bettercombat-neoforge-2.4.0+1.21.1.jar
+ok: bookshelf-neoforge-1.21.1-21.1.81.jar
+ok: callablehorses-neoforge-1.21.1-2.0.0.jar
+ok: chatplus-neoforge-2.10.0.jar
+ok: chipped-neoforge-1.21.1-4.0.2.jar
+ok: citadel-2.7.1-1.21.1.jar
+ok: cloth-config-15.0.140-neoforge.jar
+ok: copycats-3.0.11+mc.1.21.1-neoforge.jar
+ok: coroutil-neoforge-1.21.0-1.3.8.jar
+ok: corpse-neoforge-1.21.1-1.1.22.jar
+ok: create-1.21.1-6.0.10.jar
+ok: createbigcannons-5.11.7+mc.1.21.1.jar
+ok: curios-neoforge-9.6.1+1.21.1.jar
+ok: dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar
+ok: embeddium-1.0.15+mc1.21.1.jar
+ok: emotecraft-for-MC1.21.1-2.4.12-neoforge.jar
+ok: entityculling-neoforge-1.12.2-mc1.21.1.jar
+ok: epic-knights-1.21.1-neoforge-10.17.jar
+ok: epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2.jar
+ok: etched-5.1.0.jar
+ok: fancytabsections-6.2.1-NEOFORGE-1.21.1.jar
+ok: ferritecore-7.0.3-neoforge.jar
+ok: fruitsdelight-1.2.14+2.jar
+ok: fzzy_config-0.7.7+fix1+1.21+neoforge.jar
+ok: gardentrails-neoforge-1.21.1-0.2.4.jar
+ok: geckolib-neoforge-1.21.1-4.9.6.jar
+ok: handcrafted-neoforge-1.21.1-4.0.3.jar
+ok: immersive_melodies-neoforge-0.8.5+1.21.1.jar
+ok: immersive_paintings-neoforge-1.21.1-0.8.1.jar
+ok: jei-1.21.1-neoforge-19.76.1.484.jar
+ok: journeymap-neoforge-1.21.1-6.0.10.jar
+ok: konkrete_neoforge_1.9.9_MC_1.21.jar
+ok: kotlinforforge-5.13.0-all.jar
+ok: kubejs-neoforge-2101.7.2-build.381.jar
+ok: legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar
+ok: libtooltips-3.0-NEOFORGE-1.21.1.jar
+ok: mezz_config-1.21.1-neoforge-0.7.1-standalone.jar
+ok: modernfix-neoforge-5.28.0+mc1.21.1.jar
+ok: moonlight-1.21.1-3.9.2-neoforge.jar
+ok: naturalist-2.0.7-neoforge-1.21.1.jar
+ok: noisium-neoforge-2.3.0+mc1.21-1.21.1.jar
+ok: ok_zoomer-neo-10.0.0-beta.13.jar
+ok: packetfixer-3.3.1-1.20.5-1.21.X-merged.jar
+ok: player-animation-lib-forge-2.0.4+1.21.1.jar
+ok: polytone-1.21-5.3.8-neoforge.jar
+ok: pop_up_emotes-1.5.6.jar
+ok: prickle-neoforge-1.21.1-21.1.11.jar
+ok: resourcefulconfig-neoforge-1.21-3.0.11.jar
+ok: resourcefullib-neoforge-1.21-3.0.12.jar
+ok: rhino-2101.2.8-build.91.jar
+ok: ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar
+ok: rusticdelight-neoforge-1.21-1.7.1.jar
+ok: selling_bin-1.6-NEOFORGE-1.21.1.jar
+ok: siegeworks-neoforge-0.1.0-beta.11+1.21.1.jar
+ok: sound-physics-remastered-neoforge-1.21.1-1.5.2.jar
+ok: spark-1.10.124-neoforge.jar
+ok: starcatcher-4.4-NEOFORGE-1.21.1.jar
+ok: structure_layout_optimizer-neoforge-1.0.13.jar
+ok: supplementaries-1.21.1-4.1.4-neoforge.jar
+ok: voicechat-neoforge-1.21.1-2.6.27.jar
+ok: vortylib-neoforge-1.3.1.jar
+ok: weaversparadise-1.6.4.jar
