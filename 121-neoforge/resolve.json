@@ -2186,5 +2186,77 @@
   "note": "Спавн животных и диких растений по TFC-климату (карты TFC Real World) и сезону TFC; замена полигонов earth-geography и таблицы nearby-fauna",
   "mr_status": "NONE",
   "cf_status": "NONE"
+ },
+ {
+  "jar": "create_aeronautics_impact-1.10.0.jar",
+  "key": "Create Aeronautics Impact",
+  "kind": "third",
+  "note": "Корабли Create пробивают рельеф при ударе; требует sable 2.0.1+ и sablecompanion 1.6.0+",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
+ },
+ {
+  "jar": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+  "key": "Lithium",
+  "kind": "third",
+  "note": "Серверная оптимизация тиков: ИИ, физика, порталы, загрузка чанков",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
+ },
+ {
+  "jar": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+  "key": "BadOptimizations",
+  "kind": "third",
+  "note": "Мелкие оптимизации вне рендера: текстуры, свет, звук, память",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
+ },
+ {
+  "jar": "FastSuite-1.21.1-6.0.7.jar",
+  "key": "FastSuite",
+  "kind": "third",
+  "note": "Ускоряет поиск рецептов; нужен Placebo",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
+ },
+ {
+  "jar": "particle_core-0.3.3+1.21+neoforge.jar",
+  "key": "Particle Core",
+  "kind": "third",
+  "note": "Клиентская оптимизация частиц; нужны Fzzy Config и Kotlin for Forge",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
+ },
+ {
+  "jar": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+  "key": "Fzzy Config",
+  "kind": "third",
+  "note": "Библиотека конфигов, нужна Particle Core",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
+ },
+ {
+  "jar": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+  "key": "Krypton Reno",
+  "kind": "third",
+  "note": "Сетевая оптимизация: сжатие и буферы пакетов для мультиплеера",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
+ },
+ {
+  "jar": "saturn-mc1.21.1-0.1.5.jar",
+  "key": "Saturn",
+  "kind": "third",
+  "note": "Память и дедупликация блокстейтов/предметов",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
+ },
+ {
+  "jar": "ultrafastpregen-neoforge-1.21-1.21.1-16.jar",
+  "key": "Ultra Fast Pregen",
+  "kind": "third",
+  "note": "Предгенерация /pregen start по всем ядрам — инструмент перед запуском, не постоянный тик",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
  }
 ]
