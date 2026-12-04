@@ -44,6 +44,7 @@ python3 build.py provenance
 | `overgeared-trim` | 82 | **собран**: `dist/empirecraft-overgeared-trim-1.1.0.jar`; миксин на `RecipeManager.apply` (mojmap-имя вместо `m_5787_`) |
 | `civic-events` | 66 | **собран**: `dist/empirecraft-civic-1.1.0.jar`; написан прямо против API Starcatcher 4.4 (`FishApi.getKey(Level, FishProperties)`, `SCDataAttachments.FISHING_BOB`), рефлексия осталась только на Bukkit-плагин |
 | `town-menu-art` | 102 | **собран**: `dist/empirecraft-menu-art-1.2.0.jar`; `DeferredRegister.Items`, JEI 19 |
+| `content-policy` | 239 | **собран**: `dist/empirecraft-content-policy-1.2.0.jar`; замены предметов выброшены (мир пересоздаётся), остались запрет блоков и мобов |
 
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art; do python3 build.py $m; done`.
 
@@ -73,3 +74,14 @@ python3 build.py provenance
 4. Средние: `locks-compat` (440), `steel-lockpicking` (430), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
 5. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
 6. Корабельный мод флагов — по `SHIP-FLAGS.md`, после появления Sable API.
+
+## Заблокировано отсутствием базовых модов на 1.21.1
+
+| мод | чего ждёт |
+|---|---|
+| `chinese-weapons` | `armory` — это патч правил поверх его предметов |
+| `survival-overhaul` | `legendarysurvivaloverhaul` (на 1.21.1 в Modrinth нет) и `armory` (`LayerData`) |
+| `locks-compat`, `steel-lockpicking` | `locks-steel-only` — наш форк Locks, ещё не пересобран под 1.21.1 |
+| `claim-guard`, `world-rules`, `pack-fixes`, `bridge`, `towny-recruits` | `townyforge`/`FleetNative` — бридж на Bukkit, переносится на Towny напрямую |
+
+Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.
