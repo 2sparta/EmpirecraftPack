@@ -77,11 +77,24 @@ python3 build.py provenance
 5. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
 6. Корабельный мод флагов — по `SHIP-FLAGS.md`, после появления Sable API.
 
+## Корабельный стек (замена Valkyrien Skies)
+
+| мод | статус |
+|---|---|
+| `create-aeronautics-bundled-1.21.1-1.3.3` | **в паке**, несёт внутри Aeronautics, Simulated, Offroad |
+| `sable-neoforge-1.21.1-2.0.6` | **в паке**; внутри уже veil 4.3.2 и sable_rapier — отдельные veil/imguimc не ставить, будет дубль modId |
+| `create_atmospherics-2.1.0` | **в паке**, требует Sable `[2.0,2.1)` |
+| `highseas-0.2.2` | **в паке**, требует Sable `[1.2.1,)` |
+| `chineseweapons-neoforge-1.21.1-1.2.2.2` | **в паке**, наш патч поверх него ждёт `armory`/`forging` |
+
+Система флагов переносится позже и цепляется к Sable, см. `SHIP-FLAGS.md`.
+
 ## Заблокировано отсутствием базовых модов на 1.21.1
 
 | мод | чего ждёт |
 |---|---|
-| `chinese-weapons` | `armory` и `forging` — это патч правил поверх их предметов; апстрим `chineseweapons` 1.21.1 у нас уже есть |
+| `chinese-weapons` | `armory` и `forging` — патч их предметов; апстрим `chineseweapons` 1.21.1 в паке |
+| `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует, наш `immersive-smithing/` пересобирается из 1.3.1 под 1.20.1 |
 | `claim-guard`, `world-rules`, `pack-fixes`, `bridge`, `towny-recruits` | `townyforge`/`FleetNative` — бридж на Bukkit, переносится на Towny напрямую |
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.

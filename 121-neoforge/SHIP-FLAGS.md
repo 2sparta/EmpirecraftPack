@@ -6,8 +6,10 @@
 ветка `main`, коммит `be2de64`), чтобы переносить не по памяти.
 
 Всё остальное из этой ветки пака выброшено: `vs_sails`, `valkyrienskies`,
-`empirecraft-ship-physics`, `empirecraft-ship-cannons`. Физику даёт Create: Aeronautics
-на Sable (`dev.ryanhcode.sable.api.*`).
+`empirecraft-ship-physics`, `empirecraft-ship-cannons`. Физику даёт связка
+**Create: Aeronautics** (`create-aeronautics-bundled-1.21.1-1.3.3`) + **Sable 2.0.6**
++ **Create: Atmospherics 2.1.0** + **High Seas 0.2.2** — они уже лежат в `mods/`.
+Мод флагов цепляется к Sable (`dev.ryanhcode.sable.api.*`), а не к VS.
 
 ## 1. Модель данных
 
