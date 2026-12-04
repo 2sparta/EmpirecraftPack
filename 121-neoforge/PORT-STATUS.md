@@ -109,7 +109,9 @@ python3 build.py provenance
 - поднята сборка Gradle + ModDevGradle 2.0.149 на NeoForge 21.1.268 / Java 21, SDK скачивается сама;
 - переписаны все Forge-импорты, `DeferredRegister`/`DeferredHolder`, `BuiltInRegistries`, `ModConfigSpec`, `EventBusSubscriber`, `DistExecutor` (удалён) → `FMLEnvironment.dist`;
 - сеть переведена на payload-API: 15 пакетов стали `CustomPacketPayload` с `Type`/`StreamCodec`, `handle(IPayloadContext)`, регистрация через `RegisterPayloadHandlersEvent`, отправка через `PacketDistributor`;
-- `compileJava` уже доходит до javac: **678 ошибок** осталось (было 898 до правок импортов). Основные группы и порядок дальнейшей работы — в `neoforge/immersive-smithing/PORT-NOTES.md`.
+- `compileJava` уже доходит до javac: **313 ошибок** осталось (было 898 в самом начале). Что снято по пути: `Recipe#getId()` (id теперь в `RecipeHolder`, добавлена карта `SmithingData.idOf`), NBT → `DataComponents`+`CustomData` (`StackData`/`Parse`/`Buf`), Forge-capability → `RegisterCapabilitiesEvent`, условия данных → кодек `MapCodec` (`ModVersionCondition`), `ToolActions` → теги `c:tools/*`, клиентский `VertexConsumer` → `addVertex`/`setColor`. Остаток и порядок работы — в `neoforge/immersive-smithing/PORT-NOTES.md`.
+
+**Порт собран.** `mods/immersive-smithing-1.3.1-empirecraft.1.jar` — 1 611 966 байт, sha256 `248b5435…3182`, 336 классов, MIT-независимая лицензия автора сохранена (GPL-3.0), `META-INF/neoforge.mods.toml` и `immersive_smithing.mixins.json` (JAVA_21) на месте. `verify_pack.py` → `PACK_VERIFY_PASS`. Закрыто по пути к нулю ошибок: Guava 20 из classpath (теневой `Predicate` в самом jar NeoForge), GUI-слои (`RegisterGuiLayersEvent` + `GuiLayer(GuiGraphics, DeltaTracker)`), `RecipeHolder.value()` во всех рецептных путях, `Item.TooltipContext`-тултипы, `MapCodec` для loot-модификатора, `ItemCost` у торговцев, `TriState` вместо `Event.Result`, `DataComponents.CUSTOM_NAME` вместо `setHoverName`, `ItemStack.save(Provider, Tag)`, новый `VertexConsumer`, `EditBox.tick` удалён, `blitNineSliced` заменён своим `VanillaGui.nineSlice`, миксин QuickSwap (мод отсутствует в паке) удалён; привязка серверного конфига идёт через `net.neoforged.fml.config.LoadedConfig` по reflection, потому что интерфейс sealed. В игре не проверялось.
 
 ## Корабельный стек (замена Valkyrien Skies)
 
@@ -128,7 +130,7 @@ python3 build.py provenance
 | мод | чего ждёт |
 |---|---|
 | `chinese-weapons` | `armory` и `forging` — патч их предметов; апстрим `chineseweapons` 1.21.1 в паке |
-| `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует (проверено на CurseForge — только 1.20.1), наш `immersive-smithing/` пересобирается из 1.3.1 под 1.20.1 |
+| `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует (проверено на CurseForge — только 1.20.1); наш порт `mods/immersive-smithing-1.3.1-empirecraft.1.jar` собран под NeoForge 21.1 и проходит `verify_pack.py`, в игре не проверялся |
 | `accurate-hitboxes` | патч выброшен: он правил геометрию китов Wonderous Sea (`BetterCombatGeometry`), а этот мод из пака исключён; апстрим `accurate_hitboxes-2.1.1` стоит в паке без патча |
 | `claim-guard`, `pack-fixes`, `bridge`, `towny-recruits` | `townyforge`/`FleetNative` — бридж на Bukkit, переносится на Towny напрямую |
 | `world-rules`: `NaturalRenewal`, `PvpMigration` | участковое семплирование и миграция приватов — нужен Towny 1.21.1; ядро правил уже в паке |
