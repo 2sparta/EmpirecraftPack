@@ -50,7 +50,10 @@ python3 build.py provenance
 
 | `ore-retrogen` | 281 | **собран**: `dist/empirecraft-ore-retrogen-1.1.0.jar`; capabilities → `AttachmentType` на чанке, конфиг → `ModConfigSpec`, `ChunkEvent`/`ServerTickEvent.Post` вместо Forge-событий |
 | `workshop-balance` | 473 | **собран**: `dist/empirecraft-workshop-1.0.0.jar`; поверх `siegeworks` beta.11: плавка требует топлива, партии живут в `SavedData` уровня и переживают рестарт, диаметр вводится в меню. `SimpleChannel` → `CustomPayload`/`PayloadRegistrar`, SRG → mojmap |
+| `death-screen` | 209 | **собран**: `mods/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.1.jar`. Апстрим 1.21.1 уже на mojmap и сам проигрывает кассету, поэтому ремап не нужен; ASM-оверлей добавляет поле `empirecraft$sound`, подменяет cue в `tick()` и `ClientFiles.phrase` на нашу обёртку, переносит `profiles.tsv` (61 правило), uk-локаль и звуки `empirecraft/*`. Апстрим-jar из пака убран, иначе дубль modId |
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art content-policy locks survival-overhaul ore-retrogen workshop-balance; do python3 build.py $m; done`.
+
+`death-screen` собирается своим скриптом: `cd death-screen && python3 build-neoforge.py` (оверлей кладёт jar сразу в `121-neoforge/mods/`).
 
 Отброшено при переносе (нет API в NeoForge 21.1): ремап старых id через `MissingMappingsEvent`
 в `end-removal` и `content-trim`, `RemovedMappings` в `overgeared-trim`. Старые миры с этими
@@ -73,7 +76,7 @@ python3 build.py provenance
 
 Готовы 11 модов (таблица выше). Дальше по возрастанию:
 
-1. `combat-fixes` (190), `death-screen` (209) — оба патчат апстрим-моды, есть в паке.
+1. `combat-fixes` переносить не нужно: это тестовый стенд (`empirecraft_combat_test`), а не мод — он поднимает сервер и проверяет поведение `armory` и Towny.
 2. Средние: `block-connections` (119), `ceramics-fix` (144), `handbook` (156), `immersive-crafts` (169), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
 3. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
 4. Корабельный мод флагов — по `SHIP-FLAGS.md`, цепляется к Sable (`dev.ryanhcode.sable.api.*`).

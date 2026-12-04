@@ -1075,18 +1075,20 @@
   ]
  },
  {
-  "jar": "epicdeathscreen-forge-1.20.1-1.1.0-beta.2-empirecraft.1.jar",
+  "jar": "epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.1.jar",
   "key": "epicdeathscreen",
-  "modrinth": "epic-death-screen",
+  "modrinth": null,
   "curseforge": "epic-death-screen",
-  "kind": "third",
+  "kind": "own",
   "mr_version": "2.0",
   "mr_file": "epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2.jar",
   "mr_url": "https://cdn.modrinth.com/data/NBq5BYpp/versions/L3hQRVlG/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2.jar",
   "mr_deps": [],
   "mr_status": "OK",
   "cf_status": "OK",
-  "cf_file": "epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2.jar"
+  "cf_file": "epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2.jar",
+  "resolution": "OWN_FORK",
+  "note": "апстрим 1.21.1 + оверлей Empirecraft: profiles.tsv (61 правило), uk-локаль, подмена кассеты и точные id урона (ASM-патч по mojmap)"
  },
  {
   "jar": "epicknights_open_helms-1.3-forge-1.20.1.jar",
