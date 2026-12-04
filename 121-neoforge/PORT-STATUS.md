@@ -63,6 +63,7 @@ python3 build.py provenance
 | `trader-fix` | 176 | выброшен: `NativeTrades` — тестовый мод («only installed in disposable native test servers»), проверяет `world-rules.TradePolicy`; в релиз не входит |
 | `titles`, `fauna`, `provisions`, `startup-fixes` | — | Bukkit-плагины (Towny/Feudal), остаются в `bridge` до появления Towny на 1.21.1 |
 | `config` | — | **перенесён**: в `config/` лежат `legendarysurvivaloverhaul-common.toml`, `rusticdelight-common.toml`, `sereneseasons/{fertility,seasons}.toml`; `verify_config.py` сверяет каждый ключ с байткодом соответствующего 1.21.1-jar (6 файлов). Из `farmersrespite-common.toml` убраны `enableBoneMealTeaBush`/`enableBoneMealCoffeeBush` — в 1.21.1 их больше нет. `epicknights/general.json5` и `empirecraft-ship-physics.json` не переносились: базового Epic Knights и Valkyrien Skies в паке нет |
+| `world-rules` | 1204 | **ядро собранo**: `mods/empirecraft-world-rules-1.0.0.jar` — чары (`EnchantmentMenu.clickMenuButton`) и варка (`BrewingStandBlockEntity.doBrew`/`isBrewable`) закрыты миксинами, рецепты стола/стойки дают `neoforge:false`, двери Create не ставятся (`RightClickBlock`), `/enchant` отбивается, сохранённые сделки жителей чистятся от чар/зелий (`VillagerOffersMixin` + `TradePolicy` на компонентах), `SeedMarket` — 29 позиций у странствующего торговца. Не перенесено: `NaturalRenewal` (семплирование участков через Towny), `PvpMigration`, старые `overgeared`-рецепты (мода нет в паке). Проверка — `verify_world_rules.py` |
 | `flora-integration` | 263 | **собран**: `mods/empirecraft-flora-rules-1.0.0.jar` — вместо ASM-патча обычный NeoForge-мод: миксин на `FlaxBlock.randomTick` (лён не спеет вне 5…27 °C или при влажности < 20 на `tfc:farmlands`), миксин на `BasketHarvestHelper.tryHarvest` (сбор корзиной проверяет приват через `Level.mayInteract` + `BlockEvent.BreakEvent`, у двухблочного льна — обе половины), вкладка креатива по тегу `floraexpansion:empirecraft_visible`, семена льна у странствующего торговца (`ItemCost` вместо `ItemStack` в `MerchantOffer`) |
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art content-policy locks survival-overhaul ore-retrogen workshop-balance; do python3 build.py $m; done`.
 
@@ -121,6 +122,7 @@ python3 build.py provenance
 | `chinese-weapons` | `armory` и `forging` — патч их предметов; апстрим `chineseweapons` 1.21.1 в паке |
 | `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует (проверено на CurseForge — только 1.20.1), наш `immersive-smithing/` пересобирается из 1.3.1 под 1.20.1 |
 | `accurate-hitboxes` | патч выброшен: он правил геометрию китов Wonderous Sea (`BetterCombatGeometry`), а этот мод из пака исключён; апстрим `accurate_hitboxes-2.1.1` стоит в паке без патча |
-| `claim-guard`, `world-rules`, `pack-fixes`, `bridge`, `towny-recruits` | `townyforge`/`FleetNative` — бридж на Bukkit, переносится на Towny напрямую |
+| `claim-guard`, `pack-fixes`, `bridge`, `towny-recruits` | `townyforge`/`FleetNative` — бридж на Bukkit, переносится на Towny напрямую |
+| `world-rules`: `NaturalRenewal`, `PvpMigration` | участковое семплирование и миграция приватов — нужен Towny 1.21.1; ядро правил уже в паке |
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.

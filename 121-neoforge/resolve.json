@@ -2191,5 +2191,13 @@
   "resolution": "OWN_FORK",
   "modrinth": null,
   "note": "правила floraexpansion вместо ASM-патча: климат для льна (5…27 °C, влажность ≥20), сбор корзиной через проверку привата, урезанная вкладка креатива по тегу empirecraft_visible, семена льна у странствующего торговца"
+ },
+ {
+  "jar": "empirecraft-world-rules-1.0.0.jar",
+  "key": "world-rules",
+  "kind": "own",
+  "resolution": "OWN_FORK",
+  "modrinth": null,
+  "note": "правила мира для 1.21.1: чары и зельеварение закрыты (миксины на EnchantmentMenu.clickMenuButton, BrewingStandBlockEntity.doBrew/isBrewable, рецепты верстака/варильной стойки с neoforge:false), двери Create не ставятся, сохранённые сделки жителей чистятся от выведенных предметов, семена и саженцы у странствующего торговца"
  }
 ]
