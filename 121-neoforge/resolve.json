@@ -2183,5 +2183,13 @@
   "resolution": "OWN_FORK",
   "modrinth": null,
   "note": "перенос корабельных флагов с VS на Sable: режимы PIRATE/PEACEFUL/STATE, ширина по корпусу, флаг «честный» только при чистой ткани; привязка к подуровню через SubLevelContainer"
+ },
+ {
+  "jar": "empirecraft-flora-rules-1.0.0.jar",
+  "key": "flora-rules",
+  "kind": "own",
+  "resolution": "OWN_FORK",
+  "modrinth": null,
+  "note": "правила floraexpansion вместо ASM-патча: климат для льна (5…27 °C, влажность ≥20), сбор корзиной через проверку привата, урезанная вкладка креатива по тегу empirecraft_visible, семена льна у странствующего торговца"
  }
 ]

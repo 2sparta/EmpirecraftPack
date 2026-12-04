@@ -58,6 +58,9 @@ python3 build.py provenance
 | `naval-flags` | 174 | **собран**: `mods/empirecraft-flags-1.0.0.jar` — перенос корабельных флагов с Valkyrien Skies на Sable 2.0.6 (`SubLevelContainer`, `LevelPlot.getSubLevel`), режимы и ширина по корпусу; на 1.21.1 клиентских классов нет, поэтому блок без своей модели |
 | `drinks-balance` | 101 | **готово** (рецептурная часть): `kubejs/data/brewinandchewin/recipe/` — 6 файлов без Незера; варка/выдержка вина (Java-патч Vinery) не переносилась: в 1.21.1 нужен клиентский jar |
 | `block-connections` | 119 | **готово**: `generate_connection_tags.py` собирает теги `fences`/`fence_gates`/`walls`/`wall_post_override` из ванильных данных и blockstates пака (2+11+25+7 ванильных, 22+14+105 модовых ссылок, все `required:false`) |
+| `menu-update` | — | **переводы перенесены**: `build_translations_pack.py` собирает `client/EmpireCraft-Translations-1.0.0-neoforge.zip` — 57 namespace с `ru_ru` из `empirecraft-pack-fixes`; 34 выброшены (мода нет в паке 1.21.1 либо namespace переименован, перевод уже приходит в jar). Сам плагинный сборочный пак (`feudal`, `towny-journeymap`) — Bukkit 1.20.1, остаётся в `bridge` |
+| `ecology-balance` | — | выброшен: `PolicyTest.java` — тестовый стенд политики генерации, не мод |
+| `flora-integration` | 263 | **собран**: `mods/empirecraft-flora-rules-1.0.0.jar` — вместо ASM-патча обычный NeoForge-мод: миксин на `FlaxBlock.randomTick` (лён не спеет вне 5…27 °C или при влажности < 20 на `tfc:farmlands`), миксин на `BasketHarvestHelper.tryHarvest` (сбор корзиной проверяет приват через `Level.mayInteract` + `BlockEvent.BreakEvent`, у двухблочного льна — обе половины), вкладка креатива по тегу `floraexpansion:empirecraft_visible`, семена льна у странствующего торговца (`ItemCost` вместо `ItemStack` в `MerchantOffer`) |
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art content-policy locks survival-overhaul ore-retrogen workshop-balance; do python3 build.py $m; done`.
 
 Проверки данных пака: `python3 generate_connection_tags.py --check` → `CONNECTION_TAGS_PASS`; `handbook` собирается `python3 build-neoforge.py` в `handbook/`.
@@ -67,6 +70,8 @@ python3 build.py provenance
 Отброшено при переносе (нет API в NeoForge 21.1): ремап старых id через `MissingMappingsEvent`
 в `end-removal` и `content-trim`, `RemovedMappings` в `overgeared-trim`. Старые миры с этими
 предметами получат пустые стаки — если это важно, делать через датафикс, а не в моде.
+Из `flora-integration` отброшена подстилка из листьев: миксин был на `ua.empirecraft.leaves.SeasonalLeaves`,
+а мода `leaves` в паке 1.21.1 нет — подстилку теперь даёт сам TFC.
 
 Каталоги датапаков 1.21: `recipes/` → `recipe/`, `tags/items/` → `tags/item/`,
 `tags/blocks/` → `tags/block/`, условия `forge:*` → `neoforge:*`.
