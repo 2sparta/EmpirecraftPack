@@ -60,6 +60,9 @@ python3 build.py provenance
 | `block-connections` | 119 | **готово**: `generate_connection_tags.py` собирает теги `fences`/`fence_gates`/`walls`/`wall_post_override` из ванильных данных и blockstates пака (2+11+25+7 ванильных, 22+14+105 модовых ссылок, все `required:false`) |
 | `menu-update` | — | **переводы перенесены**: `build_translations_pack.py` собирает `client/EmpireCraft-Translations-1.0.0-neoforge.zip` — 57 namespace с `ru_ru` из `empirecraft-pack-fixes`; 34 выброшены (мода нет в паке 1.21.1 либо namespace переименован, перевод уже приходит в jar). Сам плагинный сборочный пак (`feudal`, `towny-journeymap`) — Bukkit 1.20.1, остаётся в `bridge` |
 | `ecology-balance` | — | выброшен: `PolicyTest.java` — тестовый стенд политики генерации, не мод |
+| `trader-fix` | 176 | выброшен: `NativeTrades` — тестовый мод («only installed in disposable native test servers»), проверяет `world-rules.TradePolicy`; в релиз не входит |
+| `titles`, `fauna`, `provisions`, `startup-fixes` | — | Bukkit-плагины (Towny/Feudal), остаются в `bridge` до появления Towny на 1.21.1 |
+| `config` | — | **перенесён**: в `config/` лежат `legendarysurvivaloverhaul-common.toml`, `rusticdelight-common.toml`, `sereneseasons/{fertility,seasons}.toml`; `verify_config.py` сверяет каждый ключ с байткодом соответствующего 1.21.1-jar (6 файлов). Из `farmersrespite-common.toml` убраны `enableBoneMealTeaBush`/`enableBoneMealCoffeeBush` — в 1.21.1 их больше нет. `epicknights/general.json5` и `empirecraft-ship-physics.json` не переносились: базового Epic Knights и Valkyrien Skies в паке нет |
 | `flora-integration` | 263 | **собран**: `mods/empirecraft-flora-rules-1.0.0.jar` — вместо ASM-патча обычный NeoForge-мод: миксин на `FlaxBlock.randomTick` (лён не спеет вне 5…27 °C или при влажности < 20 на `tfc:farmlands`), миксин на `BasketHarvestHelper.tryHarvest` (сбор корзиной проверяет приват через `Level.mayInteract` + `BlockEvent.BreakEvent`, у двухблочного льна — обе половины), вкладка креатива по тегу `floraexpansion:empirecraft_visible`, семена льна у странствующего торговца (`ItemCost` вместо `ItemStack` в `MerchantOffer`) |
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art content-policy locks survival-overhaul ore-retrogen workshop-balance; do python3 build.py $m; done`.
 
@@ -88,12 +91,16 @@ python3 build.py provenance
 
 ## Порядок дальнейшего переноса
 
-Готовы 11 модов (таблица выше). Дальше по возрастанию:
+Готовы моды из таблицы выше. Дальше по возрастанию:
 
 1. `combat-fixes` переносить не нужно: это тестовый стенд (`empirecraft_combat_test`), а не мод — он поднимает сервер и проверяет поведение `armory` и Towny.
 2. Средние: `immersive-crafts` (169), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
 3. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
 4. Корабельный мод флагов — по `SHIP-FLAGS.md`, цепляется к Sable (`dev.ryanhcode.sable.api.*`).
+
+### Immersive Smithing 1.3.1 — оценка объёма
+
+Сборки под 1.21.1 NeoForge нет ни на Modrinth (поиск по `immersive smithing` даёт только чужие моды), ни на CurseForge по прошлой проверке, поэтому серия переносится из jar 1.20.1. Замер по `mods/immersive-smithing-1.3.1.jar`: 434 класса, 5,5 МБ, 151 класс ссылается на `net/minecraftforge`, 74 — на `net/minecraft/client`. Значит это не патч, а полный перенос мода: вручную или декомпилятором, с переписыванием регистрации на `DeferredRegister` NeoForge, сети на `PayloadRegistrar`, а клиентской части — отдельно. Разблокирует `armory`, `forging` и патч `chinese-weapons`.
 
 ## Корабельный стек (замена Valkyrien Skies)
 
@@ -113,7 +120,7 @@ python3 build.py provenance
 |---|---|
 | `chinese-weapons` | `armory` и `forging` — патч их предметов; апстрим `chineseweapons` 1.21.1 в паке |
 | `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует (проверено на CurseForge — только 1.20.1), наш `immersive-smithing/` пересобирается из 1.3.1 под 1.20.1 |
-| `accurate-hitboxes` | апстрим 2.1.1 сменил и пакет (`net.devra` → `net.countered`), и API: нет `BlueprintManager`/`SharedMemoryBridge`/`OrientedBoundingBox` — нужен переписанный патч |
+| `accurate-hitboxes` | патч выброшен: он правил геометрию китов Wonderous Sea (`BetterCombatGeometry`), а этот мод из пака исключён; апстрим `accurate_hitboxes-2.1.1` стоит в паке без патча |
 | `claim-guard`, `world-rules`, `pack-fixes`, `bridge`, `towny-recruits` | `townyforge`/`FleetNative` — бридж на Bukkit, переносится на Towny напрямую |
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.
