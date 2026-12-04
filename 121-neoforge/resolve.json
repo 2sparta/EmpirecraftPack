@@ -1334,7 +1334,7 @@
   "cf_file": "immersive_paintings-neoforge-1.21.1-0.8.1.jar"
  },
  {
-  "jar": "immersive_tanning_1.3.0.jar",
+  "jar": "immersive-tanning-1.4.0-empirecraft.1.jar",
   "key": "immersive_tanning",
   "modrinth": null,
   "curseforge": "immersive-tanning",
@@ -1348,7 +1348,10 @@
    "1.20.1",
    "Forge",
    "Server"
-  ]
+  ],
+  "resolution": "OWN_PORT",
+  "note": "апстрим 1.4.0 (MIT, otectus/ImmersiveTanning) перепортирован на NeoForge 21.1: loot на MapCodec, block-entity save/load с HolderLookup.Provider, codec() у станций, useItemOn/ItemInteractionResult, компоненты предметов, ItemCost в торговле, JEI 19 / Jade 15, pack_format 34",
+  "sha256": "74b49202d12ba898f609d0e0632ebcbc0f8c835eaa0648895f01ae565d2dcba9"
  },
  {
   "jar": "jei-1.20.1-forge-15.56.0.205.jar",
