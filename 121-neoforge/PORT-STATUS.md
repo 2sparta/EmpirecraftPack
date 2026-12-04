@@ -103,6 +103,14 @@ python3 build.py provenance
 
 Сборки под 1.21.1 NeoForge нет ни на Modrinth (поиск по `immersive smithing` даёт только чужие моды), ни на CurseForge по прошлой проверке, поэтому серия переносится из jar 1.20.1. Замер по `mods/immersive-smithing-1.3.1.jar`: 434 класса, 5,5 МБ, 151 класс ссылается на `net/minecraftforge`, 74 — на `net/minecraft/client`. Значит это не патч, а полный перенос мода: вручную или декомпилятором, с переписыванием регистрации на `DeferredRegister` NeoForge, сети на `PayloadRegistrar`, а клиентской части — отдельно. Разблокирует `armory`, `forging` и патч `chinese-weapons`.
 
+**Порт начат** в `neoforge/immersive-smithing` (в репозитории модов, коммит `fdef890`):
+
+- взяты официальные исходники автора `otectus/ImmersiveSmithing` 1.3.1 (GPL-3.0, `LICENSE` на месте) вместо декомпиляции — 267 java-файлов;
+- поднята сборка Gradle + ModDevGradle 2.0.149 на NeoForge 21.1.268 / Java 21, SDK скачивается сама;
+- переписаны все Forge-импорты, `DeferredRegister`/`DeferredHolder`, `BuiltInRegistries`, `ModConfigSpec`, `EventBusSubscriber`, `DistExecutor` (удалён) → `FMLEnvironment.dist`;
+- сеть переведена на payload-API: 15 пакетов стали `CustomPacketPayload` с `Type`/`StreamCodec`, `handle(IPayloadContext)`, регистрация через `RegisterPayloadHandlersEvent`, отправка через `PacketDistributor`;
+- `compileJava` уже доходит до javac: **678 ошибок** осталось (было 898 до правок импортов). Основные группы и порядок дальнейшей работы — в `neoforge/immersive-smithing/PORT-NOTES.md`.
+
 ## Корабельный стек (замена Valkyrien Skies)
 
 | мод | статус |
