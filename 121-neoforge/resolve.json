@@ -2175,5 +2175,13 @@
   "resolution": "OWN_FORK",
   "modrinth": null,
   "note": "справочник Patchouli пересобран под NeoForge 21.1: neoforge.mods.toml, data/<ns>/recipe, компоненты вместо nbt, pack_format 34"
+ },
+ {
+  "jar": "empirecraft-flags-1.0.0.jar",
+  "key": "naval-flags",
+  "kind": "own",
+  "resolution": "OWN_FORK",
+  "modrinth": null,
+  "note": "перенос корабельных флагов с VS на Sable: режимы PIRATE/PEACEFUL/STATE, ширина по корпусу, флаг «честный» только при чистой ткани; привязка к подуровню через SubLevelContainer"
  }
 ]

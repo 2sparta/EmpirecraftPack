@@ -55,6 +55,7 @@ python3 build.py provenance
 | `handbook` | 661 KB | **собран**: `mods/empirecraft-handbook-1.0.9-neoforge.jar` — справочник Patchouli: `neoforge.mods.toml`, `data/<ns>/recipe/handbook.json`, компонент `patchouli:book` вместо nbt, `pack_format` 34; текст книги не переписывался |
 | `medieval-atlas` | 44 | **собран**: `client/EmpireCraft-Medieval-Atlas-1.0.0-neoforge.zip` — арт не менялся, у пакета иконок `pack_format` 15→34 для 1.21.1; тема `.theme2.json` схема 2, JourneyMap 6.0.10 её же и ждёт; все текстуры, на которые ссылается тема, проверены на наличие |
 | `tea-integration` | 131 | **готово**: `kubejs/` — 29 файлов; `tags/items`→`tags/item`, `recipes`→`recipe`, `forge:*`→`c:*`; каждая ссылка на тег/предмет сверена с паком, неразрешимые отброшены (0) |
+| `naval-flags` | 174 | **собран**: `mods/empirecraft-flags-1.0.0.jar` — перенос корабельных флагов с Valkyrien Skies на Sable 2.0.6 (`SubLevelContainer`, `LevelPlot.getSubLevel`), режимы и ширина по корпусу; на 1.21.1 клиентских классов нет, поэтому блок без своей модели |
 | `block-connections` | 119 | **готово**: `generate_connection_tags.py` собирает теги `fences`/`fence_gates`/`walls`/`wall_post_override` из ванильных данных и blockstates пака (2+11+25+7 ванильных, 22+14+105 модовых ссылок, все `required:false`) |
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art content-policy locks survival-overhaul ore-retrogen workshop-balance; do python3 build.py $m; done`.
 
