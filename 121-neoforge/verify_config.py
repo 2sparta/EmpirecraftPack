@@ -15,7 +15,7 @@ OWNERS = {
     "handson_delight.properties": "handson_delight",
     "legendarysurvivaloverhaul-common.toml": "legendarysurvivaloverhaul",
     "rusticdelight-common.toml": "rusticdelight",
-    "sereneseasons": "sereneseasons",
+    "tfc_real_world": "tfc-real-world",
 }
 
 

@@ -234,7 +234,7 @@ Swappable Helms ей не нужен. `medieval_boomsticks` и `hearth_and_home`
 | `fruitsdelight-1.1.3-empirecraft-recipes.1.jar` | 1.2.14+2 | `fruitsdelight-1.2.14+2.jar` |
 | `gardentrails-forge-1.20.1-0.1.14-empirecraft.1.jar` | 0.2.4 | `gardentrails-neoforge-1.21.1-0.2.4.jar` |
 | `geckolib-forge-1.20.1-4.8.4.jar` | 4.9.6 | `geckolib-neoforge-1.21.1-4.9.6.jar` |
-| `GlitchCore-forge-1.20.1-0.0.1.1 (1).jar` | 2.1.0.2 | `GlitchCore-neoforge-1.21.1-2.1.0.2.jar` |
+| `GlitchCore-forge-1.20.1-0.0.1.1 (1).jar` | — | не в паке: нужен был только SereneSeasons |
 | `handcrafted-forge-1.20.1-3.0.6.jar` | 4.0.3 | `handcrafted-neoforge-1.21.1-4.0.3.jar` |
 | `ImmediatelyFast-Forge-1.5.5+1.20.4.jar` | 1.6.15+1.21.1-neoforge | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` |
 | `immersive_melodies-0.8.0+1.20.1-forge.jar` | 0.8.5+1.21.1 | `immersive_melodies-neoforge-0.8.5+1.21.1.jar` |
@@ -262,7 +262,7 @@ Swappable Helms ей не нужен. `medieval_boomsticks` и `hearth_and_home`
 | `resourcefullib-forge-1.20.1-2.1.29.jar` | 3.0.12 | `resourcefullib-neoforge-1.21-3.0.12.jar` |
 | `rhino-forge-2001.2.3-build.10.jar` | 2101.2.8-build.91+Rhino-1.21 | `rhino-2101.2.8-build.91.jar` |
 | `rusticdelight-forge-1.20.1-1.5.1.jar` | 1.7.1 | `rusticdelight-neoforge-1.21-1.7.1.jar` |
-| `SereneSeasons-forge-1.20.1-9.1.0.3.jar` | 10.1.0.9 | `SereneSeasons-neoforge-1.21.1-10.1.0.9.jar` |
+| `SereneSeasons-forge-1.20.1-9.1.0.3.jar` | — | не в паке: климат и сезоны ведёт `tfc_real_world` (см. `TFC-REAL-WORLD.uk.md`) |
 | `siegeworks-forge-0.1.0-beta.11-1.20.1-empirecraft.4.jar` | 0.1.0-beta.11+neoforge.1.21.1 | `siegeworks-neoforge-0.1.0-beta.11+1.21.1.jar` |
 | `sound-physics-remastered-forge-1.20.1-1.5.1.jar` | neoforge-1.21.1-1.5.2 | `sound-physics-remastered-neoforge-1.21.1-1.5.2.jar` |
 | `spark-1.10.53-forge.jar` | 1.10.124-neoforge | `spark-1.10.124-neoforge.jar` |

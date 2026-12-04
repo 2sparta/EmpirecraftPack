@@ -142,19 +142,6 @@
   ]
  },
  {
-  "jar": "GlitchCore-forge-1.20.1-0.0.1.1 (1).jar",
-  "key": "GlitchCore",
-  "modrinth": "glitchcore",
-  "curseforge": "glitchcore",
-  "kind": "third",
-  "mr_version": "2.1.0.2",
-  "mr_file": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
-  "mr_url": "https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
-  "mr_deps": [],
-  "mr_status": "OK",
-  "cf_status": "NONE"
- },
- {
   "jar": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
   "key": "ImmediatelyFast",
   "modrinth": "immediatelyfast",
@@ -241,22 +228,6 @@
    "NeoForge",
    "Server"
   ]
- },
- {
-  "jar": "SereneSeasons-forge-1.20.1-9.1.0.3.jar",
-  "key": "SereneSeasons",
-  "modrinth": "serene-seasons",
-  "curseforge": "serene-seasons",
-  "kind": "third",
-  "mr_version": "10.1.0.9",
-  "mr_file": "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
-  "mr_url": "https://cdn.modrinth.com/data/e0bNACJD/versions/pHEgQQUE/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
-  "mr_deps": [
-   "s3dmwKy5"
-  ],
-  "mr_status": "OK",
-  "cf_status": "OK",
-  "cf_file": "SereneSeasons-neoforge-1.21.1-10.1.0.3.jar"
  },
  {
   "jar": "Swappable Helms 1.0.jar",
@@ -2199,5 +2170,13 @@
   "resolution": "OWN_FORK",
   "modrinth": null,
   "note": "правила мира для 1.21.1: чары и зельеварение закрыты (миксины на EnchantmentMenu.clickMenuButton, BrewingStandBlockEntity.doBrew/isBrewable, рецепты верстака/варильной стойки с neoforge:false), двери Create не ставятся, сохранённые сделки жителей чистятся от выведенных предметов, семена и саженцы у странствующего торговца"
+ },
+ {
+  "jar": "TFC-Real-World-NeoForge-1.21.1-4.2.3.jar",
+  "key": "TFC Real World",
+  "kind": "third",
+  "note": "Генерация мира из реальных карт: континенты, горы, реки, тектоника и климат (профиль FULL_EQUAL_EARTH); заменяет earth-geography, seasonal-world и климатические слои SereneSeasons",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
  }
 ]
