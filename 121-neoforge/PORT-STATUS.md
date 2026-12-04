@@ -94,6 +94,17 @@ python3 build.py provenance
 - `MissingMappingsEvent` в NeoForge 21.1 отсутствует — моды, которые на нём держались (`spawn-native`, часть `end-removal`), требуют другой механики (миграция через `IdMappingEvent`/датафикс, либо отказ от миграции старых миров).
 - SRG-имена вида `m_269226_` в миксинах не работают: NeoForge 21.1 использует официальные имена, миксины надо переписать на читаемые методы.
 
+## Immersive Tanning 1.4.0 — порт
+
+Собран в `neoforge/immersive-tanning` из официальных исходников `otectus/ImmersiveTanning` 1.4.0 (MIT, `LICENSE` сохранён), 167 java-файлов. Компиляция доведена с 185 до 0 ошибок: loot-функции и loot-модификаторы переведены на `MapCodec` (новый `ModLootFunctions`), `BuiltInRegistries` вместо `Registries`, `saveAdditional/loadAdditional(HolderLookup.Provider)` и `getUpdateTag(Provider)` у четырёх блок-энтити, `codec()` у трёх станций, `useItemOn`/`ItemInteractionResult`, `ResourceLocation.parse/fromNamespaceAndPath`, компоненты предметов вместо `DyeableLeatherItem`/`getEquipmentSlot()`, торговцы на `ItemCost`, свой `VanillaGui.nineSlice` вместо `blitNineSliced`, JEI 19 (`RecipeHolder.value()`), Jade 15, лут-удача читается с оружия убийцы, `Stacks` для NBT предметов.
+
+`META-INF/neoforge.mods.toml` написан заново (в шаблоне были `${mod_id}`, `forge_version_range`), `pack.mcmeta` → `pack_format 34`, миксины на `JAVA_21`.
+
+Артефакт: `immersive-tanning-1.4.0-empirecraft.1.jar` — 944 495 байт, sha256 `74b49202…`. В игре не проверялся.
+
+Увага: у `121-neoforge/mods/` лежить попередня збірка того ж імені (sha256 `910755f0…`) зі старим
+шаблонним `META-INF/mods.toml` (`${mod_id}`) — її треба замінити файлом `74b49202…`, інакше мод не завантажиться.
+
 ## Порядок дальнейшего переноса
 
 Готовы моды из таблицы выше. Дальше по возрастанию:
