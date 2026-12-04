@@ -7,6 +7,7 @@
 | мод | решение |
 |---|---|
 | `multiverse-compat` | выброшен: от Multiverse отказались, доп. измерений больше нет |
+| `ceramics-fix` | выброшен: Ceramics в паке не было и не будет |
 | `knockedback` | выброшен из пака. All Rights Reserved, только 1.20.1. **Автор (L33T0V) 04.12.2026 согласился сам сделать порт под 1.21.1 NeoForge** — ждём его сборку, свой порт не пишем |
 | `downedstate` | остаётся, заменяет knockedback до появления порта автора |
 | `vs_sails` | выброшен целиком |
@@ -52,11 +53,11 @@ python3 build.py provenance
 | `workshop-balance` | 473 | **собран**: `dist/empirecraft-workshop-1.0.0.jar`; поверх `siegeworks` beta.11: плавка требует топлива, партии живут в `SavedData` уровня и переживают рестарт, диаметр вводится в меню. `SimpleChannel` → `CustomPayload`/`PayloadRegistrar`, SRG → mojmap |
 | `death-screen` | 209 | **собран**: `mods/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.1.jar`. Апстрим 1.21.1 уже на mojmap и сам проигрывает кассету, поэтому ремап не нужен; ASM-оверлей добавляет поле `empirecraft$sound`, подменяет cue в `tick()` и `ClientFiles.phrase` на нашу обёртку, переносит `profiles.tsv` (61 правило), uk-локаль и звуки `empirecraft/*`. Апстрим-jar из пака убран, иначе дубль modId |
 | `handbook` | 661 KB | **собран**: `mods/empirecraft-handbook-1.0.9-neoforge.jar` — справочник Patchouli: `neoforge.mods.toml`, `data/<ns>/recipe/handbook.json`, компонент `patchouli:book` вместо nbt, `pack_format` 34; текст книги не переписывался |
+| `medieval-atlas` | 44 | **собран**: `client/EmpireCraft-Medieval-Atlas-1.0.0-neoforge.zip` — арт не менялся, у пакета иконок `pack_format` 15→34 для 1.21.1; тема `.theme2.json` схема 2, JourneyMap 6.0.10 её же и ждёт; все текстуры, на которые ссылается тема, проверены на наличие |
 | `block-connections` | 119 | **готово**: `generate_connection_tags.py` собирает теги `fences`/`fence_gates`/`walls`/`wall_post_override` из ванильных данных и blockstates пака (2+11+25+7 ванильных, 22+14+105 модовых ссылок, все `required:false`) |
-| `ceramics-fix` | 144 | **готово**: два KubeJS-скрипта в `kubejs/server_scripts/`; `forge:`→`c:`, `tfc:damage_inputs_shapeless_crafting`→`tfc:advanced_shapeless_crafting`, nbt→components. Рецепт `tfc:unrefined_paper` убран — предмета больше нет в TFC 1.21.1 |
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art content-policy locks survival-overhaul ore-retrogen workshop-balance; do python3 build.py $m; done`.
 
-Проверки данных пака: `python3 generate_connection_tags.py --check` → `CONNECTION_TAGS_PASS`; `python3 verify_kubejs.py` → `KUBEJS_REFERENCE_PASS`. `handbook` собирается `python3 build-neoforge.py` в `handbook/`.
+Проверки данных пака: `python3 generate_connection_tags.py --check` → `CONNECTION_TAGS_PASS`; `handbook` собирается `python3 build-neoforge.py` в `handbook/`.
 
 `death-screen` собирается своим скриптом: `cd death-screen && python3 build-neoforge.py` (оверлей кладёт jar сразу в `121-neoforge/mods/`).
 
@@ -82,7 +83,7 @@ python3 build.py provenance
 Готовы 11 модов (таблица выше). Дальше по возрастанию:
 
 1. `combat-fixes` переносить не нужно: это тестовый стенд (`empirecraft_combat_test`), а не мод — он поднимает сервер и проверяет поведение `armory` и Towny.
-2. Средние: `block-connections` (119), `ceramics-fix` (144), `handbook` (156), `immersive-crafts` (169), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
+2. Средние: `immersive-crafts` (169), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
 3. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
 4. Корабельный мод флагов — по `SHIP-FLAGS.md`, цепляется к Sable (`dev.ryanhcode.sable.api.*`).
 
