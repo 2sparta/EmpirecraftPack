@@ -49,9 +49,8 @@ python3 build.py provenance
 | `survival-overhaul` | 217 | **собран**: `dist/empirecraft-survival-1.3.0.jar`; работает поверх LSO 2.4.7.2 (1.21.1). Миксин на `Config.Baked.bakeCommon` жёстко выключает health overhaul, body damage и кастомную регенерацию, поэтому конфиг их не включит |
 
 | `ore-retrogen` | 281 | **собран**: `dist/empirecraft-ore-retrogen-1.1.0.jar`; capabilities → `AttachmentType` на чанке, конфиг → `ModConfigSpec`, `ChunkEvent`/`ServerTickEvent.Post` вместо Forge-событий |
-Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art; do python3 build.py $m; done`.
-
-Сборка всех: `cd neoforge && python3 build.py provenance && python3 build.py end-removal && python3 build.py content-trim && python3 build.py overgeared-trim`.
+| `workshop-balance` | 473 | **собран**: `dist/empirecraft-workshop-1.0.0.jar`; поверх `siegeworks` beta.11: плавка требует топлива, партии живут в `SavedData` уровня и переживают рестарт, диаметр вводится в меню. `SimpleChannel` → `CustomPayload`/`PayloadRegistrar`, SRG → mojmap |
+Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art content-policy locks survival-overhaul ore-retrogen workshop-balance; do python3 build.py $m; done`.
 
 Отброшено при переносе (нет API в NeoForge 21.1): ремап старых id через `MissingMappingsEvent`
 в `end-removal` и `content-trim`, `RemovedMappings` в `overgeared-trim`. Старые миры с этими
@@ -72,11 +71,12 @@ python3 build.py provenance
 
 ## Порядок дальнейшего переноса
 
-1. `civic-events` (66), `town-menu-art` (102), `chinese-weapons` (133) — следующими.
-2. `content-policy` (239), `survival-overhaul` (217).
-4. Средние: `locks-compat` (440), `steel-lockpicking` (430), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
-5. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
-6. Корабельный мод флагов — по `SHIP-FLAGS.md`, после появления Sable API.
+Готовы 11 модов (таблица выше). Дальше по возрастанию:
+
+1. `combat-fixes` (190), `death-screen` (209) — оба патчат апстрим-моды, есть в паке.
+2. Средние: `block-connections` (119), `ceramics-fix` (144), `handbook` (156), `immersive-crafts` (169), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
+3. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
+4. Корабельный мод флагов — по `SHIP-FLAGS.md`, цепляется к Sable (`dev.ryanhcode.sable.api.*`).
 
 ## Корабельный стек (замена Valkyrien Skies)
 

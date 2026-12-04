@@ -1023,12 +1023,6 @@
   "curseforge": null
  },
  {
-  "jar": "empirecraft-workshop-1.0.0.jar",
-  "kind": "own",
-  "modrinth": null,
-  "curseforge": null
- },
- {
   "jar": "empirecraft-world-rules-1.0.4.jar",
   "kind": "own",
   "modrinth": null,
@@ -2168,5 +2162,14 @@
   "curseforge": "knockedback",
   "resolution": "REMOVED",
   "note": "All Rights Reserved и только 1.20.1; заменён нашим DownedState. Автору написать про порт под 1.21.1 NeoForge"
+ },
+ {
+  "jar": "empirecraft-workshop-1.0.0.jar",
+  "key": "workshop-balance",
+  "kind": "own",
+  "modrinth": null,
+  "curseforge": null,
+  "resolution": "OK",
+  "note": "наш патч поверх siegeworks beta.11: топливо, сохраняемые партии отливки, ввод диаметра в меню; Forge 1.20.1 -> NeoForge 21.1"
  }
 ]
