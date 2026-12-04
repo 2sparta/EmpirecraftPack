@@ -723,7 +723,9 @@
   "cf_latest_versions": [
    "Fabric",
    "1.20.4"
-  ]
+  ],
+  "resolution": "REPLACED",
+  "note": "заменён одним модом empirecraft_locks поверх locks_reforged 1.21.1 (только стальные замки + фикс сундука)"
  },
  {
   "jar": "diegesis-forge-1.20.1-1.0.0-beta.11-empirecraft.1.jar",
@@ -922,7 +924,9 @@
   "jar": "empirecraft-locks-compat-1.0.1.jar",
   "kind": "own",
   "modrinth": null,
-  "curseforge": null
+  "curseforge": null,
+  "resolution": "REPLACED",
+  "note": "заменён одним модом empirecraft_locks поверх locks_reforged 1.21.1 (только стальные замки + фикс сундука)"
  },
  {
   "jar": "empirecraft-menu-art-1.1.0.jar",
@@ -1472,7 +1476,8 @@
   "mr_deps": [],
   "mr_status": "OK",
   "cf_status": "OK",
-  "cf_file": "legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar"
+  "cf_file": "legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar",
+  "note": "база для empirecraft_survival; берём официальную сборку 1.21.1"
  },
  {
   "jar": "letsdo-API-forge-1.2.15-forge.jar",
@@ -1523,8 +1528,8 @@
   "curseforge": "locks-steel-only",
   "kind": "third",
   "cf_status": "NONE",
-  "resolution": "OWN_FORK",
-  "note": "наш перепил Locks: только стальные замки"
+  "resolution": "REPLACED",
+  "note": "заменён одним модом empirecraft_locks поверх locks_reforged 1.21.1 (только стальные замки + фикс сундука)"
  },
  {
   "jar": "medieval_boomsticks-no_stars (8).jar",

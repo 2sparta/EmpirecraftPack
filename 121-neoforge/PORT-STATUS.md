@@ -45,6 +45,8 @@ python3 build.py provenance
 | `civic-events` | 66 | **собран**: `dist/empirecraft-civic-1.1.0.jar`; написан прямо против API Starcatcher 4.4 (`FishApi.getKey(Level, FishProperties)`, `SCDataAttachments.FISHING_BOB`), рефлексия осталась только на Bukkit-плагин |
 | `town-menu-art` | 102 | **собран**: `dist/empirecraft-menu-art-1.2.0.jar`; `DeferredRegister.Items`, JEI 19 |
 | `content-policy` | 239 | **собран**: `dist/empirecraft-content-policy-1.2.0.jar`; замены предметов выброшены (мир пересоздаётся), остались запрет блоков и мобов |
+| `locks` (новый, один мод вместо двух) | ~330 | **собран**: `dist/empirecraft-locks-1.0.0.jar`; поверх `locks_reforged` 1.21.1 — только стальная линия и ключи, прочие замки/отмычки не попадают в креатив и не крафтятся, заблокированный сундук не отдаёт предметы воронкам, включая сундук TFC |
+| `survival-overhaul` | 217 | **собран**: `dist/empirecraft-survival-1.3.0.jar`; работает поверх LSO 2.4.7.2 (1.21.1). Миксин на `Config.Baked.bakeCommon` жёстко выключает health overhaul, body damage и кастомную регенерацию, поэтому конфиг их не включит |
 
 Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art; do python3 build.py $m; done`.
 
@@ -79,9 +81,7 @@ python3 build.py provenance
 
 | мод | чего ждёт |
 |---|---|
-| `chinese-weapons` | `armory` — это патч правил поверх его предметов |
-| `survival-overhaul` | `legendarysurvivaloverhaul` (на 1.21.1 в Modrinth нет) и `armory` (`LayerData`) |
-| `locks-compat`, `steel-lockpicking` | `locks-steel-only` — наш форк Locks, ещё не пересобран под 1.21.1 |
+| `chinese-weapons` | `armory` и `forging` — это патч правил поверх их предметов; апстрим `chineseweapons` 1.21.1 у нас уже есть |
 | `claim-guard`, `world-rules`, `pack-fixes`, `bridge`, `towny-recruits` | `townyforge`/`FleetNative` — бридж на Bukkit, переносится на Towny напрямую |
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.
