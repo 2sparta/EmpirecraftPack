@@ -38,8 +38,24 @@ python3 build.py provenance
 
 | мод | строк | статус |
 |---|---|---|
-| `provenance` | 168 | **собран**: `neoforge/dist/empirecraft-provenance-1.1.0.jar`, PASS |
-| `end-removal` | 163 | в работе: миксины на SRG-именах (`m_135782_`, `m_5776_`, `m_6087_`), их надо переписать на mojmap-имена 1.21.1, иначе класс не соберётся |
+| `provenance` | 168 | **собран**: `dist/empirecraft-provenance-1.1.0.jar` |
+| `end-removal` | 163 | **собран**: `dist/empirecraft-no-end-1.1.0.jar`; SRG-миксин переписан на mojmap (`getItem`), `MissingMappingsEvent` выброшен, теги `tags/items` → `tags/item` |
+| `content-trim` | 55 | **собран**: `dist/empirecraft-content-trim-1.1.0.jar`; осталась блокировка мобов, ремап через `MissingMappingsEvent` выброшен, `recipes` → `recipe` |
+| `overgeared-trim` | 82 | **собран**: `dist/empirecraft-overgeared-trim-1.1.0.jar`; миксин на `RecipeManager.apply` (mojmap-имя вместо `m_5787_`) |
+| `civic-events` | 66 | **собран**: `dist/empirecraft-civic-1.1.0.jar`; написан прямо против API Starcatcher 4.4 (`FishApi.getKey(Level, FishProperties)`, `SCDataAttachments.FISHING_BOB`), рефлексия осталась только на Bukkit-плагин |
+| `town-menu-art` | 102 | **собран**: `dist/empirecraft-menu-art-1.2.0.jar`; `DeferredRegister.Items`, JEI 19 |
+
+Сборка всех: `cd neoforge && for m in provenance end-removal content-trim overgeared-trim civic-events town-menu-art; do python3 build.py $m; done`.
+
+Сборка всех: `cd neoforge && python3 build.py provenance && python3 build.py end-removal && python3 build.py content-trim && python3 build.py overgeared-trim`.
+
+Отброшено при переносе (нет API в NeoForge 21.1): ремап старых id через `MissingMappingsEvent`
+в `end-removal` и `content-trim`, `RemovedMappings` в `overgeared-trim`. Старые миры с этими
+предметами получат пустые стаки — если это важно, делать через датафикс, а не в моде.
+
+Каталоги датапаков 1.21: `recipes/` → `recipe/`, `tags/items/` → `tags/item/`,
+`tags/blocks/` → `tags/block/`, условия `forge:*` → `neoforge:*`.
+
 
 ## Что выяснено по API (важно для следующих модов)
 
@@ -52,9 +68,8 @@ python3 build.py provenance
 
 ## Порядок дальнейшего переноса
 
-1. `end-removal` (163) — переписать миксины, убрать `MissingMappingsEvent`.
-2. `civic-events` (66), `overgeared-trim` (82), `town-menu-art` (102), `chinese-weapons` (133).
-3. `content-trim` (55), `content-policy` (239), `survival-overhaul` (217).
+1. `civic-events` (66), `town-menu-art` (102), `chinese-weapons` (133) — следующими.
+2. `content-policy` (239), `survival-overhaul` (217).
 4. Средние: `locks-compat` (440), `steel-lockpicking` (430), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
 5. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
 6. Корабельный мод флагов — по `SHIP-FLAGS.md`, после появления Sable API.
