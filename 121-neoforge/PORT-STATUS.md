@@ -151,3 +151,15 @@ python3 build.py provenance
 | `world-rules`: `NaturalRenewal`, `PvpMigration` | участковое семплирование и миграция приватов — нужен Towny 1.21.1; ядро правил уже в паке |
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.
+
+## Immersive Jewelry — порт в работе
+
+Апстрим 1.20.1 (otectus/ImmersiveJewelry) в рабочей копии `/tmp/rev/Empirecraft/neoforge/immersive-jewelry`, 325 файлов. Ошибок компиляции: 1147 → 362 за проход.
+
+Закрыто механикой: `net.minecraftforge.*` → `net.neoforged.neoforge.*` по факту наличия классов; `ForgeConfigSpec` → `ModConfigSpec`; `MinecraftForge.EVENT_BUS` → `NeoForge.EVENT_BUS`; `DeferredHolder<T>` → `DeferredHolder<R, T>` (56 мест); `LivingHurtEvent` → `LivingDamageEvent.Pre` (`getNewDamage`/`setNewDamage`); `TickEvent.PlayerTickEvent` → `PlayerTickEvent.Post`; `LootingLevelEvent` (в 1.21 его нет) → `LivingDropsEvent` с добавочным дропом 10% за уровень; `ItemStack.isSameItemSameTags` → `isSameItemSameComponents`; GeckoLib 3 → 4 (`core.animation.*` → `animation.*`, `core.animatable.*` → `animatable.*`); NBT стека через `util/Stacks` (`CUSTOM_DATA`), block-entity `saveAdditional`/`loadAdditional` с `HolderLookup.Provider`; `DistExecutor` → `util/Side.whenClient`.
+
+Сеть: `ModNetwork` переписан на `RegisterPayloadHandlersEvent` + `CustomPacketPayload`/`StreamCodec`/`PacketDistributor`, все 11 пакетов и точки отправки переведены, protocol `5` сохранён.
+
+Выброшено: `client/compat/ponder` (демонстрации) и `client/presentation/anim` (позы playerAnimator) — под NeoForge 1.21.1 ни Ponder, ни playerAnimator не собираются и в паке их нет; `OptionalLibraries` теперь всегда `false`.
+
+Осталось до сборки: `capabilities` (BuiltinSlots и др. — в 1.21 нет `LazyOptional`/`ICapabilityProvider`, нужен `RegisterCapabilitiesEvent`), `ICondition`/`IConditionSerializer` рецептов, `LegacyJewelcraft`, `client/workstation/render/Hands`, `particle/GemParticleOptions`, `effect/builtin/AttributeEffect`, `recipe/ModConditions`. Jar не собран, в игре не проверялся.
