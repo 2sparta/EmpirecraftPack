@@ -17,7 +17,8 @@
 | корабельные флаги | **не выброшены**, система описана в `SHIP-FLAGS.md` и переносится на Sable отдельным модом |
 | `mods-alternatives/*` | все 11 jar перенесены в `mods/` (дубль `ritchiesprojectilelib` удалён) |
 | `empirecraft-earth`, `seasonal-world`, `ore-retrogen` | не портируются: рельеф, климат, тектоника, реки и вулканы идут из `tfc_real_world` (см. `TFC-REAL-WORLD.uk.md`) |
-| `SereneSeasons` + `GlitchCore` | выброшены из пака вместе с `config/sereneseasons` и тегами `kubejs/data/sereneseasons`: климат и сезоны теперь TFC Real World |
+| `SereneSeasons` + `GlitchCore` | выброшены из пака вместе с `config/sereneseasons` и тегами `kubejs/data/sereneseasons`: климат и сезоны теперь TFC Real World; LSO берёт температуру из TFC напрямую |
+| `fauna`, `flora-integration` (региональный спавн) | перенесены в свой мод `mods/empirecraft-wildlife-1.0.0.jar`: спавн по TFC-климату карт и сезону TFC, правила в `wildlife_rules.json` |
 
 После переноса не хватало трёх зависимостей — скачаны и добавлены:
 `astikorcartsredux-1.2.4`, `teallib-1.3.teal`, `TFCRegistryAPI-1.21.x-1.2`.

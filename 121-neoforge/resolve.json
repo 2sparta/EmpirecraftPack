@@ -2178,5 +2178,13 @@
   "note": "Генерация мира из реальных карт: континенты, горы, реки, тектоника и климат (профиль FULL_EQUAL_EARTH); заменяет earth-geography, seasonal-world и климатические слои SereneSeasons",
   "mr_status": "NONE",
   "cf_status": "NONE"
+ },
+ {
+  "jar": "empirecraft-wildlife-1.0.0.jar",
+  "key": "Empirecraft Wildlife",
+  "kind": "own",
+  "note": "Спавн животных и диких растений по TFC-климату (карты TFC Real World) и сезону TFC; замена полигонов earth-geography и таблицы nearby-fauna",
+  "mr_status": "NONE",
+  "cf_status": "NONE"
  }
 ]

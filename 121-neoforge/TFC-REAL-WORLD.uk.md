@@ -25,6 +25,37 @@
 - `empirecraft_world_rules`, `empirecraft_workshop`, `empirecraft_flags`, `empirecraft_handbook` —
   від генерації не залежать.
 
+## Тварини й дикі рослини
+
+Стару механіку «регіон + клімат» (наші `fauna`, `earth-geography` і `flora-integration` з
+`nearby-fauna.json`, полігонами й `plants.csv`) перенесено в новий мод
+`empirecraft-wildlife-1.0.0.jar` (`mods/`, вихідники — `neoforge/wildlife`):
+
+- **Тварини.** Кожні 30 с навколо гравця кидається сезонний шанс із таблиці (33 види з
+  alexsmobs, naturalist, ecologics, spawn), і група з'являється лише там, де TFC-температура
+  й опади попадають у конверт виду. Природні спавни тих самих видів поза конвертом
+  скасовуються (`FinalizeSpawnEvent`), щоб регіони не змішувались. Полігони широти/довготи
+  більше не потрібні: клімат дає `Climate.getInstantTemperature` — тобто карти TFC: Real World.
+- **Рослини.** Дикі культури з `plants.csv` (32 блоки) самі проростають навколо гравця лише у
+  свій клімат і сезон (весна–осінь), на траві/піску/снігу, з перевіркою `canSurvive`.
+- **Сезон** береться з календаря TFC (`Calendars.get(level).getAbsoluteCalendarMonthOfYear()`),
+  тому збігається з тим, що бачить TFC.
+- Правила лежать у `wildlife_rules.json` усередині jar; `config/empirecraft_wildlife.json`
+  повністю їх перекриває. Види/блоки, яких немає в пакеті, відсіюються при завантаженні.
+
+## Сезони й SereneSeasons
+
+- Пори року тепер веде календар TFC (12 місяців, 4 сезони), а сезонна температура —
+  кліматична модель TFC, у яку TFC: Real World підставляє реальні карти. `SereneSeasons`
+  викинуто разом із `GlitchCore`, `config/sereneseasons` і тегами — конфліктних сезонів немає.
+- **LSO (Legendary Survival Overhaul)** від цього не ламається: у нього є вбудована інтеграція
+  з TFC (`TerraFirmaCraftUtil` / `TerraFirmaCraftModifier`) — за наявності TFC він бере
+  температуру світу з TFC, а не з SereneSeasons, і множник `tfcTemperatureMultiplier`
+  лишається типовим (1.0). СеринеСезонс-картки сезонів у LSO просто не з'являються.
+- Інші моди з тегами `data/sereneseasons` (Farmer's Delight, Rustic Delight, Fruits Delight,
+  Garden Trails, Dumplings) містять лише необов'язкові теги — без моду вони ігноруються,
+  жорстких залежностей у їхніх `mods.toml` немає.
+
 ## Конфіг
 
 `config/tfc_real_world/common.toml` — шаблон, який мод копіює у
