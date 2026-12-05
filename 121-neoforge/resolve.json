@@ -2367,7 +2367,7 @@
   "curseforge": null,
   "resolution": "OWN_PORT",
   "note": "порт forging-balance 1.2.1 на NeoForge 21.1: SRG→mojmap по merged-маппінгах 1.20.1, дані в CUSTOM_DATA, DeferredHolder/Registries, LivingDamageEvent.Pre, BuildCreativeModeTabContentsEvent, MobEffectEvent.Applicable.Result, самородки overgeared → tfc:metal/sheet/steel (overgeared у паку немає), рецепти overgeared:forging вирізаны, pack_format 34, neoforge.mods.toml",
-  "sha256": "bde1dee540b5e213107c498a3d79fb2fb7d53d910a020229407612ecc61e0bf4"
+  "sha256": "8705bf0d7a08c4ff17e1dd9d32473ece2dba2c93be961744e1d01425325e6d33"
  },
  {
   "jar": "empirecraft-chinese-1.0.0.jar",
