@@ -2378,5 +2378,15 @@
   "resolution": "OWN_PORT",
   "note": "адаптер Chinese Weapons (BSD-3, авторські моделі не змінюються) до правил Empirecraft на 1.21.1: профілі ламелярної броні та кінської броні, види зброї, якість джевелінів, заборона зачарувань, збірка кінської броні зі шкіри/вовни/нитки. Mixin-цілі звірені з empirecraft-armory-1.3.1 та empirecraft-forging-1.2.1",
   "sha256": "c15bdddd628a7fd6bc59abcde46d08a360fe903da2d55034bc0c2ed8f1a951fb"
+ },
+ {
+  "jar": "empirecraft-tfc-1.0.11.jar",
+  "key": "tfc-integration",
+  "kind": "own",
+  "modrinth": null,
+  "curseforge": null,
+  "resolution": "OWN_PORT",
+  "note": "порт tfc-integration 1.0.11 на NeoForge 21.1/TFC 4.2.16: капабилити чанка → AttachmentType, GlobalLootModifier на MapCodec, ItemStack.parseOptional, почви через SoilBlockType.Variant (порядки ґрунтів 1.21), Fertilizer з net.dries007.tfc.util.data, capability жорна через RegisterCapabilitiesEvent; прибрані міксини під відсутні API (Drinkable/Glass/Farmland/Nest/Calendar, naturalist-ведмеді)",
+  "sha256": "ca5e76ccc9157ba402ffaa01765e31fd737feff6e68539a3e5725fe8aa21c9ae"
  }
 ]

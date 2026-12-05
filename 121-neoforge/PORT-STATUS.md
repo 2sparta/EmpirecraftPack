@@ -343,3 +343,15 @@ Jar ще не збирається.
 Адаптер до правил Empirecraft на NeoForge 21.1, 7 джерел, 0 помилок, sha256 `c15bdddd…`. Mixin-цілі перевірені `javap`: `Profile.of(ItemStack,Recipe)`, `OttomanCombat.weapon(String)`, `GunsmithRules.profile(String)`, `AssemblyRecipe.convert(ResourceLocation,Recipe,HolderLookup.Provider)`, `ItemStack.getTagEnchantments()`.
 
 Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
+
+## tfc-integration → `empirecraft-tfc-1.0.11.jar` 1.0.11
+
+Порт на NeoForge 21.1 / TFC 4.2.16, 23 джерела, 0 помилок, sha256 `ca5e76cc…` (перезбірка з чистого дерева — `91a8b7c3…`, відрізняється лише таймстампами).
+
+- Капабіліті чанка → `AttachmentType<State>` (реєстр `NeoForgeRegistries.Keys.ATTACHMENT_TYPES`, кодек на `RecordCodecBuilder`), прохід руди на `ServerTickEvent.Post`, команда `/empireterrain here` на `RegisterCommandsEvent`.
+- `GlobalLootModifier` → `MapCodec`; `ItemStack.of` → `parseOptional`; теги `tags/blocks|items` → `block|item`, `data/forge/loot_modifiers` → `data/neoforge/loot_modifiers`, `data/empirecraft_tfc/tfc/fertilizers` → `fertilizer`.
+- Ґрунти: `SoilBlockType.Variant` 1.21 має іншу шкалу (порядки ґрунтів), тому палітра мапиться SILT→PODZOL, SILTY_LOAM→MOLLISOL, SANDY_LOAM→ARIDISOL, LOAM→MOLLISOL; `getDriedMudBrick()` → `mudBrick()`.
+- Жорно: capability знято з блок-сутності, `IItemHandler` реєструється через `RegisterCapabilitiesEvent.registerBlockEntity`.
+- Прибрано те, чого 1.21 вже не має: `DrinkableMixin` (Drinkable став записом без thirst, LSO тримає воду в attachment), `GlassPowderMixin` (GlassOperation → дані), `FarmlandMixin` (`IPlantable`/`getHydration` зникли), `Agriculture` (ua.empirecraft.calendar), `RegionalSoils`/`NaturalMaterials` (ua.empirecraft.earth), `BearAppearance` (у naturalist 2.0.7 медведів немає), `ChickenMixin`/`EquineConceptionMixin`/`NestMixin` (немає dragnlivestock/equine), `CalendarAccess`, дані `paleolithic_pigments`.
+- Цілі міксинів звірені `javap`: `QuernBlockEntity.getRotationAngle/Speed/isConnectedToNetwork`, `FarmlandBlockEntity`, `BlockEntityType.isValid`, `ServerLevel.tickChunk`, `RecipeManager.apply(Map,ResourceManager,ProfilerFiller)`, `RiceBlock.mayPlaceOn`, LSO `TerraFirmaCraftUtil.shouldUseTerraFirmaCraftTemp`/`TerraFirmaCraftModifier.getWorldInfluence`.
+- Verification: `build.py tfc` → PASS (обидва шляхи); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.

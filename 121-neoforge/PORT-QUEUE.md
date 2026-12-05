@@ -133,7 +133,7 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 | `potato-client` | 14 | **портовано** (`empirecraft-potato-1.0.0.jar`, sha256 `8c651c2f…`): міксин `OptionInstance.get`, збереження власних налаштувань у `Options.save`, екран `IConfigScreenFactory`, налаштування `config/empirecraft-potato.json` |
 | `armory` | 31 | **портовано** (`empirecraft-armory-1.3.1.jar`, sha256 `7f51ef1c…`): реєстри, payloads, `CUSTOM_DATA`, Recipe API 1.21, 8 міксинів; heat TFC — даними; розблоковує `chinese-weapons` і `immersive-crafts` |
 | `forging-balance` | 30 | **портовано** (`empirecraft-forging-1.2.1.jar`, sha256 `bde1dee5…`): 23 джерела, `CUSTOM_DATA` замість тегів, `DeferredHolder`/`Registries`, `LivingDamageEvent.Pre`, `MobEffectEvent.Applicable.Result`, качество на `Holder<Attribute>`; ресурси `pack_format 34`, `neoforge.mods.toml`; рецепти `overgeared:forging` вирізані (overgeared у паку немає), смуги `overgeared:steel_plate` → `tfc:metal/sheet/steel`; розблоковує `chinese-weapons`, `casting` |
-| `tfc-integration` | 39 | після `armory`: `MaterialPalette` і зв'язка TFC з нашим контентом; розблоковує `kitchen-fixes` |
+| `tfc-integration` | 39 | **портовано** (`empirecraft-tfc-1.0.11.jar`, sha256 `ca5e76cc…`); частина під відсутні API знята — див. PORT-STATUS | після `armory`: `MaterialPalette` і зв'язка TFC з нашим контентом; розблоковує `kitchen-fixes` |
 | `chinese-weapons` | 9 | **заблоковано** `forging-balance` (armory готовий); ліцензія BSD-3 (подтверджено власником паку), jar `chineseweapons` уже в пакі |
 | `immersive-crafts` | 2 | **готово до порту**: міксин у наш Immersive Tanning + ремонт броні, `armory` уже в пакі |
 | `kitchen-fixes` | 11 | **заблоковано** `tfc-integration` (`MaterialPalette`), решта — рецепти/дані |
