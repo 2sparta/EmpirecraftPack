@@ -2342,7 +2342,7 @@
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "note": "замена Towny-плагина на мод: міста, нації, клейми по чанках, захист лома/ставки/використання, /town і /nation, торговий центр; SavedData у світі, JSON-снапшот для карті (integrationSnapshot) і feudal-шар; публічний API townAt/isClaimed/mayBuild; нативна економіка (Markets/EconomyStore): золотий резерв, ЗО/ЗГ, обмін з 2% комісією, внесок і погашення злитками; податок з жителів у касу міста раз на добу, /town tax|treasury|withdraw",
-    "sha256": "b488e9923aa60936646669c7af414ff5122c695c115e148d7aa7fa3a465b4651"
+    "note": "замена Towny-плагина на мод: міста, нації, клейми по чанках, захист лома/ставки/використання, /town і /nation, торговий центр; SavedData у світі, JSON-снапшот для карті (integrationSnapshot) і feudal-шар; публічний API townAt/isClaimed/mayBuild; нативна економіка (Markets/EconomyStore): золотий резерв, ЗО/ЗГ, обмін з 2% комісією, внесок і погашення злитками; податок з жителів у касу міста раз на добу, /town tax|treasury|withdraw; податок збирається за календарною добою TFC (48 хв), зависимість tfc",
+    "sha256": "c03beb9ea55318f4d673f132fea153da4caf061dc769fad98f23d242a7c31e9a"
   }
 ]

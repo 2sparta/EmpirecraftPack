@@ -60,7 +60,8 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 - `ClaimGuard` — `BlockEvent.BreakEvent`, `EntityPlaceEvent`, `PlayerInteractEvent.RightClickBlock/Item`:
   у чужому чанку дію відхилено, оператор (permission 2) обходить.
 - `/town new|claim|unclaim|info|list|add|leave|color|market|delete`, `/nation new|join|leave|info|list`.
-- Податки: `TownStore.Town.tax` (за добу з жителя) і `treasury`; раз на 24000 тиків налог списується
+- Календар: `config/tfc/common.toml` — 48-минутные сутки, 30 днів у місяці (1 реальна доба = 1 місяць).
+- Податки: `TownStore.Town.tax` (за календарну добу TFC з жителя) і `treasury`; раз на 24000 тиків налог списується
   з балансу жителів у касу, `/town tax|treasury|withdraw`.
 - `Markets`/`EconomyStore` — валюта й ринок: резерв золота, `ЗО`/`ЗГ`, обмін з 2 % комісією,
   внесок і погашення злитками; бридж кличе це замість плагіна валют.

@@ -177,11 +177,19 @@ python3 build.py provenance
 - `reserve-deposit` приймає злитки (`tfc:metal/ingot/gold`, інакше `minecraft:gold_ingot`)
   і карбує монети за поточним курсом; `collect`/`refund` палить монети й видає злитки з резерву.
 
-Податки міст: `Town.tax`/`treasury` в тому ж `SavedData`, списання раз на ігрову добу
-(24000 тиків), команди `/town tax|treasury|withdraw`; податок списується з балансу `ЗО`.
+Податки міст: `Town.tax`/`treasury` в тому ж `SavedData`, списання раз на календарну добу TFC
+(`Calendars.get(level).getTotalCalendarDays()`), а не за 24000 тиків, команди `/town tax|treasury|withdraw`; податок списується з балансу `ЗО`.
 
 Що не перенесено: друк приватних валют, політика/облігації, книга ордерів і складні
 інструменти — ці вкладки екрана відповідають повідомленням, що їх у паку немає.
+
+## Календар паку, 05.12.2026
+
+`config/tfc/common.toml`: `defaultCalendarDayLength = 48` (игровые сутки — 48 реальных минут,
+игровой час — 2 минуты) и `defaultMonthLength = 30` (30 суток в месяце, то есть 24 реальных часа
+на игровой месяц). Ключи взяты из `CommonConfig`: «month length (in minutes)… default 24» и
+«number of days in a month… default 8». Оба применяются к новым мирам, поэтому мир пересоздаётся.
+`verify_config.py` знает владельца `tfc` и проверяет, что ключи есть в `TerraFirmaCraft` jar.
 
 ## Заблокировано отсутствием базовых модов на 1.21.1
 

@@ -16,6 +16,7 @@ OWNERS = {
     "legendarysurvivaloverhaul-common.toml": "legendarysurvivaloverhaul",
     "rusticdelight-common.toml": "rusticdelight",
     "tfc_real_world": "tfc-real-world",
+    "tfc": "terrafirmacraft-neoforge",
 }
 
 
