@@ -138,11 +138,11 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 | `immersive-crafts` | 2 | **готово до порту**: міксин у наш Immersive Tanning + ремонт броні, `armory` уже в пакі |
 | `kitchen-fixes` | 11 | **заблоковано** `tfc-integration` (`MaterialPalette`), решта — рецепти/дані |
 | `steel-lockpicking` | 10 | незалежний: екран зламування поверх `locks_reforged` 1.21.1 + наш `locks`; переписати SimpleChannel на payloads, екран на 1.21 API |
-| `trmt-compat` | 3 | незалежний: `Surfaces` + remembered-трави (mixin/патч у `trmt`, jar у пакі) |
+| `trmt-compat` | 3 | **потребує переписування**: `trmt` 0.6 замінив ерозію на `ErosionPersistentState`/`ChunkErosionMap`/`ErosionMapManager`, цільового `trmt$onTick` і `Walking` більше немає; старий патч ще й на SRG (`m_60713_`/`m_60734_`). Потрібен новий дизайн на `BlockCapability`/attachment |
 | `gardentrails-integration` | 1–2 | незалежний: jar-патч `gardentrails-neoforge-1.21.1` (у пакі) — переписати під новий bytecode |
-| `drinks-balance` | 3 | незалежний: jar-патч `letsdo-vinery` (у пакі) — витримка вин під 1.21 |
+| `drinks-balance` | 3 | **потребує переписування**: у `letsdo-vinery-neoforge-1.5.6.jar` класу `core/util/WineYears` вже немає, старіння зроблено інакше; патч на `m_246326_` не застосовний |
 | `weaversparadise-integration` | 7 | **дані перенесено** (`port_121.py` → `weaversparadise-1.6.4.1-empirecraft.5.jar`, поставлено поверх `mods/weaversparadise-1.6.4.jar`, sha256 `2d3a29c4…`): 103 рецепти сучасного/прайд-контенту й `dye_core`, лут `chromatic_bloom`, лут-модифікатор `armor_lootbox_modifier`, шпуля з `gardentrails:silk`. **Відкрито:** скомпільована палітра красильні й лляні предмети з `PatchClasses.java` |
-| `thirtyyearswar-integration` | 2 | незалежний: jar-патч `epic-knights-thirty-years-war` (у пакі) + клієнтський aim overlay на 1.21 |
+| `thirtyyearswar-integration` | 2 | **потребує переписування**: генератор будує рецепти на `overgeared:forging`, а overgeared з паку прибрано; треба перевести на типи `immersive_smithing`, інакше рецепти мертві |
 | `ottoman` | 2 | незалежний: jar-патч `hamzabus_ottoman_mod` 1.0.5 (у пакі), цілі 1.20.1 — переписати |
 | `siegeworks` | 9 (29 java) | незалежний, але великий: патч `siegeworks` 1.21.1 (у пакі) |
 | `create-posters` | 26 | **портовано** (`create-drafting-posters-1.21.1-1.5.0.jar`, sha256 `96c79182…`): Create 6, payload-мережа | наш мод, ліцензія наша; залежить від Create (у пакі), постери/штампи як дані |
