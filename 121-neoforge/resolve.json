@@ -2250,9 +2250,10 @@
     "jar": "empirecraft-locks-1.0.0.jar",
     "key": "Empirecraft Locks",
     "kind": "own",
-    "note": "Только стальные замки поверх locks_reforged: чужие рецепты замков и отмычек вырезаны",
+    "note": "steel-only locks plus shuffled/cooldown picking session merged in; claim check via townyforge",
     "mr_status": "NONE",
-    "cf_status": "NONE"
+    "cf_status": "NONE",
+    "sha256": "e9f67ca3c7bc53bb2550b303ce1ae7cc96bf97ca302a4034ccaf340bd198c0ab"
   },
   {
     "jar": "empirecraft-no-end-1.1.0.jar",

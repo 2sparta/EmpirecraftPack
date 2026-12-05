@@ -186,7 +186,7 @@ Sable + Create Aeronautics), `overgeared-trim` і сам `overgeared` (від н
 | `casting` | 22 | **портовано** (`empirecraft-casting-1.4.0.jar`, sha256 `a35aa498…`): лиття, форми, метали; рецепт замка в `forging` тепер розблокований |
 | `pack-fixes` | 23 | **портовано** (`empirecraft-pack-fixes-1.21.1-1.3.0.jar`, sha256 `514727e8…`): 15 джерел, `neoforge.mods.toml` + `[[mixins]]`, `pack_format 34`; вбудований пак перекладів uk/ru під `builtin/translations` (1341 файл, свій `pack.mcmeta`); флагові рендерери VS/Sable вирізано, `steel_arrow`-правило (overgeared) і `BonemealUse`+2 міксини прибрано, з `ponder-safety.json` вичищено 29 `overgeared:`-id |
 | `kitchen-fixes` | 11 | кухня; залежність `tfc-integration` тепер закрита |
-| `steel-lockpicking` | 10 | **відкладено**: `locks_reforged` 1.21.1 переписаний (`openedRevision`/`openedPolicyEpoch`, `TryPinResultPayload`, `commitUnlock`/`wearPick`, `LocksNetwork.registerPayloads`) — старий `SimpleChannel`-сеанс не переноситься один-в-один; потрібен окремий прохід. `ClaimPermission` замінюється на `TownyForge.mayBuild(player, level, pos)` з `empirecraft-towns-1.0.0.jar` |
+| `steel-lockpicking` | 10 | **портовано в `empirecraft_locks`** (не окремим модом): `SteelPickingMenu extends LockPickingContainer` + `PickingSession` (перемішаний порядок шпильок, кулдаун `10+2*складність` тіків) + міксин `SteelOpenPickingMixin` на `LocksGameEvents.openPicking`; перевірка прав — `Claim.allows` → `TownyForge.mayBuild`. Мережа не потрібна: працюємо на штатних `TryPinPayload`/результатах `locks`. Окремий `SteelLockPickItem` не потрібен — беремо `locks:steel_lock_pick` |
 | `siegeworks` | 9 | патч до однойменного мода |
 | `weaversparadise-integration` | 7 | інтеграція |
 | `drinks-balance` | 3 | напої |
