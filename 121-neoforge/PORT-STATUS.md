@@ -410,4 +410,4 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 ### create-posters — уточнення (цей захід)
 
 - Jar перемаплено SRG→mojmap через SpecialSource (`srg2moj.csrg` зібраний з `joined.tsrg` + `client-mappings.txt`) і декомпільовано Vineflower; імена SRG тепер мапляться лише там, де id однозначний (133 з 160), 27 id лишилися сирими.
-- Поточна збірка: **250 помилок `javac`**, jar не збирається. Головні блоки ті самі: мережа (payloads), `PosterEntity` (spawn-data), меню/екрани Create 6, `SchematicSnapshot`, `ModelAssets`, `SupplementariesModels`.
+- Поточна збірка: **209 помилок `javac`** (DrawingData переписано на компоненти/NBT 1.21), jar не збирається. Головні блоки ті самі: мережа (payloads), `PosterEntity` (spawn-data), меню/екрани Create 6, `SchematicSnapshot`, `ModelAssets`, `SupplementariesModels`.
