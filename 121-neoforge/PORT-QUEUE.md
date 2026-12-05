@@ -125,30 +125,40 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 
 ## Інше, що ще не перенесено (NeoForge-сумісне)
 
-| мод | файлів | нотатка |
+Стан на 05.12.2026 після аналізу джерел у `/tmp/rev/Empirecraft/`. Порядок у таблиці —
+рекомендований порядок робіт: спершу фундамент, далі залежні, потім незалежні.
+
+| мод | файлів | стан / що треба |
 |---|---|---|
-| `tfc-integration` | 39 | зв'язка TFC з нашим контентом (землеробство, матеріали) |
-| `armory` | 31 | зброя/броня; 1 Bukkit-файл — вирізати |
-| `forging-balance` | 30 | баланс кузні, частково перекрито `workshop` |
-| `gameplay-interactions` | 28 | дрібні взаємодії |
-| `create-posters` | 26 | постери Create |
-| `casting` | 22 | лиття |
-| `pack-fixes` | 23 | збірка дрібних фіксів паку |
-| `potato-client` | 14 | клієнтські налаштування слабких ПК |
-| `kitchen-fixes` | 11 | кухня |
-| `steel-lockpicking` | 10 | зламування; перекрито `locks` — перевірити перед портом |
-| `chinese-weapons` | 9 | зброя |
-| `siegeworks` | 9 | патч до мода Siegeworks |
-| `horse-genetics` | 5 | генетика коней |
-| `weaversparadise-integration` | 7 | інтеграція |
-| `drinks-balance` | 3 | напої |
-| `immersive-crafts` | 2 | дрібні рецепти |
-| `ottoman` | 2 | контент османів |
-| `thirtyyearswar-integration` | 2 | інтеграція |
-| `gardentrails-integration`, `trmt-compat`, `spawn-native` | 1–2 | дрібні |
-| `create-posters`, `chinese-weapons` | — | перевірити ліцензії перед вмиканням |
+| `potato-client` | 14 | **портовано** (`empirecraft-potato-1.0.0.jar`, sha256 `8c651c2f…`): міксин `OptionInstance.get`, збереження власних налаштувань у `Options.save`, екран `IConfigScreenFactory`, налаштування `config/empirecraft-potato.json` |
+| `armory` | 31 | **фундамент**: зброя/броня, `CombatProfiles`, профілі атаки; 1 Bukkit-файл вирізати; розблоковує `chinese-weapons` і `immersive-crafts` |
+| `forging-balance` | 30 | після `armory`: баланс кузні, `RangedQuality`; частково перекрито `workshop`; розблоковує `chinese-weapons`, `casting` |
+| `tfc-integration` | 39 | після `armory`: `MaterialPalette` і зв'язка TFC з нашим контентом; розблоковує `kitchen-fixes` |
+| `chinese-weapons` | 9 | **заблоковано** `armory` + `forging-balance`; ліцензія BSD-3 (подтверджено власником паку), jar `chineseweapons` уже в пакі |
+| `immersive-crafts` | 2 | **заблоковано** `armory`: міксин у наш Immersive Tanning (уже портований) + ремонт броні |
+| `kitchen-fixes` | 11 | **заблоковано** `tfc-integration` (`MaterialPalette`), решта — рецепти/дані |
+| `steel-lockpicking` | 10 | незалежний: екран зламування поверх `locks_reforged` 1.21.1 + наш `locks`; переписати SimpleChannel на payloads, екран на 1.21 API |
+| `trmt-compat` | 3 | незалежний: `Surfaces` + remembered-трави (mixin/патч у `trmt`, jar у пакі) |
+| `gardentrails-integration` | 1–2 | незалежний: jar-патч `gardentrails-neoforge-1.21.1` (у пакі) — переписати під новий bytecode |
+| `drinks-balance` | 3 | незалежний: jar-патч `letsdo-vinery` (у пакі) — витримка вин під 1.21 |
+| `weaversparadise-integration` | 7 | незалежний: ін'єкція ресурсів у `weaversparadise` (у пакі) |
+| `thirtyyearswar-integration` | 2 | незалежний: jar-патч `epic-knights-thirty-years-war` (у пакі) + клієнтський aim overlay на 1.21 |
+| `ottoman` | 2 | незалежний: jar-патч `hamzabus_ottoman_mod` 1.0.5 (у пакі), цілі 1.20.1 — переписати |
+| `siegeworks` | 9 (29 java) | незалежний, але великий: патч `siegeworks` 1.21.1 (у пакі) |
+| `create-posters` | 26 | наш мод, ліцензія наша; залежить від Create (у пакі), постери/штампи як дані |
+| `casting` | 22 | після `tfc-integration`: лиття, форми, метали |
+| `gameplay-interactions` | 28 | незалежний, але SRG-важкий; дрібні взаємодії |
+| `pack-fixes` | 23 | останнім: збірка дрібних фіксів, залежить від більшості інших |
+| `spawn-native` | 4 | **не потрібен**: тримався на `MissingMappingsEvent`, якого в NeoForge 1.21.1 немає |
+| `horse-genetics` | 5 | **заблоковано**: немає `dragnlivestock` у пакі — спершу вирішити, чи мод узагалі потрібен |
+| `create-posters`, `chinese-weapons` | — | ліцензії перевірено: `create-posters` — власний мод, `chinese-weapons` — BSD-3 |
+
+**Черговість:** `armory` → `forging-balance` → `tfc-integration` (розблоковують 4 моди) →
+`chinese-weapons`, `immersive-crafts`, `kitchen-fixes`, `casting`; паралельно незалежні
+`steel-lockpicking`, `trmt-compat`, `gardentrails`, `drinks-balance`, `weaversparadise`, `30YW`, `ottoman`.
 
 ## Свідомо не переносимо
 
 `knockedback` (замінено `DownedState`), `sails`, `ship-physics`, `ship-cannons` (замінено
-Sable + Create Aeronautics), `overgeared-trim` (немає мода `overgeared` у пакеті).
+Sable + Create Aeronautics), `overgeared-trim` (немає мода `overgeared` у пакеті),
+`spawn-native` (API `MissingMappingsEvent` відсутнє в 1.21.1).

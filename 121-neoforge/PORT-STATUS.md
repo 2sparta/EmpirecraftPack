@@ -282,3 +282,16 @@ python3 build.py provenance
 Намеренно не переименованы id металлов (`forge:aluminum` и т.п.): их определения лежат в `data/forge/immersive_jewelry/metals/`, id выводятся из неймспейса папки, ссылки в рецептах и NBT консистентны.
 
 Проверено: `verify_pack.py` → `PACK_VERIFY_PASS` (152 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=5`. В игре не проверялось.
+
+## Клієнтський пресет potato-client, 05.12.2026
+
+Порт `potato-client` → `empirecraft-potato-1.0.0.jar` (9 джерел, sha256 `8c651c2f…`, `mods/`).
+Міксини переведені з `m_231551_`/SRG на офіційні імена NeoForge 1.21.1: `OptionInstance.get`
+(підміна лише biomeBlendRadius, mipmapLevels, ao, renderClouds, entityShadows, graphics —
+Fabulous знижується до Fancy, щоб листя не стало непрозорим) і `Options.save` (пишеться
+збережене значення гравця, а не тимчасовий пресет). Екран конфігурації — через
+`IConfigScreenFactory`, `Minecraft.reloadResourcePacks()`, `mouseScrolled(x,y,dx,dy)`,
+`renderBackground(graphics,…)`. `pack_format 34`, миксини `JAVA_21`, `[[mixins]]` у
+`neoforge.mods.toml`. Дистанція, частинки, звук, ввід і HUD не змінюються.
+Проверено: `build.py potato` → PASS; `verify_pack.py` → `PACK_VERIFY_PASS`; `verify_config.py` →
+`CONFIG_KEYS_PASS files=6`. В грі не перевірялося.
