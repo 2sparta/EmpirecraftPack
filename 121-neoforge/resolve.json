@@ -2415,5 +2415,13 @@
     "curseforge": null,
     "sha256": "96c79182c7089da1b9d8603c5854014034ede6bbe7519659ed2d54f16edc418a",
     "note": "порт create-posters 1.5.0 на NeoForge 21.1/Create 6: мережа на CustomPacketPayload + RegisterPayloadHandlersEvent, рухи постера через SynchedEntityData (IEntityAdditionalSpawnData видалено), екран на Button.builder/GuiGraphics, схеми читаються з DataComponents і NbtIo.readCompressed, копікати через BlockState.getBlock"
+  },
+  {
+    "jar": "empirecraft-immersive-crafts-1.1.0.jar",
+    "kind": "OWN_PORT",
+    "modrinth": null,
+    "curseforge": null,
+    "sha256": "20dce30bc4b4e387a12021a9e6b3373f520b058bd39940ecff94ce27b0ba275c",
+    "note": "1.21.1 port: hide mounting, silver frames (tfc silver), gem tags on c:, conditions on neoforge:conditions, mixin recognizes c:leather as harness leather"
   }
 ]
