@@ -155,10 +155,10 @@ python3 build.py provenance
 ## Immersive Jewelry — порт в работе
 
 Апстрим 1.20.1 (otectus/ImmersiveJewelry), 325 файлов, рабочая копия `/tmp/rev/Empirecraft/neoforge/immersive-jewelry`.
-Ошибок компиляции по classpath NeoForge 21.1: 1147 → 362 → 107 → 68.
+Ошибок компиляции по classpath NeoForge 21.1: 1147 → 362 → 107 → 68 → 50.
 
-Закрыто за последний проход: GeckoLib 4 для geo-слоя (`renderCubesOfBone`/`preRender` с одним ARGB-цветом, `handleAnimations` с `partialTick`, `getGameTimer`), торговля на `ItemCost`/`RecipeHolder`, `LivingChangeTargetEvent.getNewAboutToBeSetTarget`, `BonemealEvent.getPlayer`, `RegisterGuiLayersEvent`, `ComponentSerialization.STREAM_CODEC` и `ItemStack.STREAM_CODEC` в пакетах, `RegistryFriendlyByteBuf`, `NbtAccounter` (новый конструктор), `container.registerConfig`, `EnchantmentCategory` убран (1.21 — теги зачарований), `Enchantments.AQUA_AFFINITY` через `getItemEnchantmentLevel`, `Stacks`-доступ к NBT в `JewelryNbt`.
+Закрыто за последний проход: geo-слой GeckoLib 4 (`renderCubesOfBone`/`preRender` с ARGB-цветом, `handleAnimations` с `partialTick`), торговля на `ItemCost`/`ItemCost`+`RecipeHolder`, `LivingChangeTargetEvent.getNewAboutToBeSetTarget`, `BonemealEvent.getPlayer`, `RegisterGuiLayersEvent`, `ComponentSerialization.STREAM_CODEC`, `ItemStack.STREAM_CODEC`, `RegistryFriendlyByteBuf`, `NbtAccounter`, `container.registerConfig`, блоки на `codec()` + `useItemOn`/`ItemInteractionResult`, `AdvancementHolder`, `renderBackground(g,mx,my,pt)`, `EnchantmentCategory` убран, `Enchantments.AQUA_AFFINITY` через `getItemEnchantmentLevel`, `JewelryNbt` через `Stacks`.
 
-Осталось (68): мелкие API-хвосты — `advancement/ModAdvancements`, `client/screen/JewelryScreen`, `client/guide/DesignCard`, `client/workstation/*` (рисовка, каталог), `command/JewelryCommands`, `data/Json`, `loot/TreasureGemsModifier`, `event/CommonEvents`, `migration/LegacyJewelcraft`.
+Осталось (50): мелкие хвосты в `LegacyJewelcraft` (METALS/GEMS), `event/CommonEvents`, `data/Json`/`JewelryDataLoader` (`processConditions`), `command/JewelryCommands`, клиентских `WorkstationClient`/`FolioCatalogue`/`VanillaGui`/`JewelryScreen`/`DesignCard`, `HostedBenchBlockEntity` (`StationState.load/save`).
 
-Jar не собран, ресурсы пака (`recipes`→`recipe`, `tags/items`→`tags/item` и т.п. под pack_format 34) ещё не миграциированы, в игре не проверялось.
+Jar не собран, ресурсы под pack_format 34 (`recipe`, `tags/item`, `loot_table`, `advancement`) не мигрированы, в игре не проверялось.
