@@ -152,13 +152,13 @@ python3 build.py provenance
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.
 
-## Immersive Jewelry — порт в работе
+## Immersive Jewelry — порт
 
-Апстрим 1.20.1 (otectus/ImmersiveJewelry), 325 файлов, рабочая копия `/tmp/rev/Empirecraft/neoforge/immersive-jewelry`.
-Ошибок компиляции по classpath NeoForge 21.1: 1147 → 362 → 107 → 68 → 50.
+Апстрим 1.20.1 (otectus/ImmersiveJewelry, GPL-3.0), 325 файлов, рабочая копия `/tmp/rev/Empirecraft/neoforge/immersive-jewelry`.
+Ошибок компиляции по classpath NeoForge 21.1: 1147 → 362 → 107 → 68 → 50 → 0. Jar: `mods/immersive-jewelry-1.2.0-empirecraft.1.jar`, 272 источника, 1 570 211 байт, sha256 `91385318…`.
 
-Закрыто за последний проход: geo-слой GeckoLib 4 (`renderCubesOfBone`/`preRender` с ARGB-цветом, `handleAnimations` с `partialTick`), торговля на `ItemCost`/`ItemCost`+`RecipeHolder`, `LivingChangeTargetEvent.getNewAboutToBeSetTarget`, `BonemealEvent.getPlayer`, `RegisterGuiLayersEvent`, `ComponentSerialization.STREAM_CODEC`, `ItemStack.STREAM_CODEC`, `RegistryFriendlyByteBuf`, `NbtAccounter`, `container.registerConfig`, блоки на `codec()` + `useItemOn`/`ItemInteractionResult`, `AdvancementHolder`, `renderBackground(g,mx,my,pt)`, `EnchantmentCategory` убран, `Enchantments.AQUA_AFFINITY` через `getItemEnchantmentLevel`, `JewelryNbt` через `Stacks`.
+Ресурсы переведены на 1.21.1: `META-INF/neoforge.mods.toml` (loaderVersion `[4,)`, GPL-3.0, зависимости diegesis/patchouli/geckolib, опционально curios/immersive_smithing/jei), `pack_format 34`, `recipes`/`advancements`/`loot_tables` → `recipe`/`advancement`/`loot_table`, `tags/items` → `tags/item`, `tags/blocks` → `tags/block`, теги `forge:` → `c:`, условия рецептов `conditions` → `neoforge:conditions`, `forge:not`/`tag_empty`/`loot_table_id` → `neoforge:`, глобальный loot-список в `data/neoforge/loot_modifiers/`, результаты рецептов и иконки достижений на `id`, `nbt` → `components.minecraft:custom_data`, 10 design-рецептам добавлен `id` (`immersive_jewelry:designs/…`). Атрибуты `forge:block_reach` → `minecraft:block_interaction_range`, `forge:swim_speed` → `neoforge:swim_speed`.
 
-Осталось (50): мелкие хвосты в `LegacyJewelcraft` (METALS/GEMS), `event/CommonEvents`, `data/Json`/`JewelryDataLoader` (`processConditions`), `command/JewelryCommands`, клиентских `WorkstationClient`/`FolioCatalogue`/`VanillaGui`/`JewelryScreen`/`DesignCard`, `HostedBenchBlockEntity` (`StationState.load/save`).
+Намеренно не переименованы id металлов (`forge:aluminum` и т.п.): их определения лежат в `data/forge/immersive_jewelry/metals/`, id выводятся из неймспейса папки, ссылки в рецептах и NBT консистентны.
 
-Jar не собран, ресурсы под pack_format 34 (`recipe`, `tags/item`, `loot_table`, `advancement`) не мигрированы, в игре не проверялось.
+Проверено: `verify_pack.py` → `PACK_VERIFY_PASS` (152 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=5`. В игре не проверялось.

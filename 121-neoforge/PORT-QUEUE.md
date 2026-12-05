@@ -47,7 +47,7 @@ Towny — це Bukkit-плагін, а пак — чистий NeoForge. Том�
 | мод | файлів | рядків | стан |
 |---|---|---|---|
 | `immersive-tanning` 1.4.0 | 194 | 31 493 | **портовано**: 0 помилок компіляції, jar 944 495 байт, sha256 `74b49202…`. `META-INF/neoforge.mods.toml` переписано, `pack_format 34`, миксини `JAVA_21` |
-| `immersive-jewelry` 1.3.0 | 325 | 38 523 | **оцінено**: механічний прохід (Forge→NeoForge, `DeferredHolder`, `ResourceLocation`, `BuiltInRegistries`) зменшив 1690 → 1461 помилок. Лишилось: `ForgeConfigSpec` (102), генерики `DeferredHolder` (64), forge-події (43+), `MinecraftForge` (27), решта `cannot find symbol` (577). Залежності для компіляції: GeckoLib, Curios, Patchouli, Ponder, PlayerAnimator, Diegesis (остання — `implementation`-залежність автора; наявність під 1.21.1 не перевірена) |
+| `immersive-jewelry` 1.3.0 | 325 | 38 523 | **портовано**: 0 помилок компіляції, jar `mods/immersive-jewelry-1.2.0-empirecraft.1.jar` 1 570 211 байт, sha256 `91385318…`. `neoforge.mods.toml`, `pack_format 34`, дані під `recipe`/`advancement`/`loot_table`/`tags/item`, `neoforge:conditions`, `nbt` → `custom_data`, loot-модифікатори в `data/neoforge/`. Залежності в пакі: Diegesis, Patchouli, GeckoLib, Curios (+ наш Immersive Smithing) |
 
 ## Інше, що ще не перенесено (NeoForge-сумісне)
 

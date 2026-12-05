@@ -1287,21 +1287,13 @@
   ]
  },
  {
-  "jar": "immersive_jewelry_1.3.1.jar",
+  "jar": "immersive-jewelry-1.2.0-empirecraft.1.jar",
   "key": "immersive_jewelry",
+  "kind": "own",
+  "resolution": "OWN_FORK",
   "modrinth": null,
   "curseforge": "immersive-jewelry",
-  "kind": "third",
-  "cf_status": "NONE",
-  "cf_file": null,
-  "cf_count": 0,
-  "cf_latest": "immersive-jewelry-1.3.2.jar",
-  "cf_latest_versions": [
-   "Client",
-   "1.20.1",
-   "Forge",
-   "Server"
-  ]
+  "note": "перенос 1.20.1 Forge → 1.21.1 NeoForge: neoforge.mods.toml, pack_format 34, data/<ns>/recipe и advancement, теги c:, neoforge:conditions, компоненты вместо nbt, loot_modifiers в data/neoforge"
  },
  {
   "jar": "immersive_melodies-0.8.0+1.20.1-forge.jar",
