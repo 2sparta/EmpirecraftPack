@@ -303,5 +303,10 @@ Fabulous знижується до Fancy, щоб листя не стало не
 `RegisterPayloadHandlersEvent` + `CustomPacketPayload` з `VAR_INT` (кнопки меню більше не
 обмежені байтом), `Parts` переписано з NBT на `CUSTOM_DATA` (даних `AttachCapabilitiesEvent`
 і heat-капабіліті в 1.21 немає; тепло TFC тепер задається даними). Компіляція: було 246 помилок,
-стало 133; лишились `WorkshopEntity` (ItemHandler save/load, 39),
-`AssemblyRecipe` (Recipe/MapCodec, 26) і `RestyleRecipes` (16). Jar ще не збирається.
+стало 87. Готово: `WorkshopEntity` (ItemHandler з `HolderLookup.Provider`, NBT → `CUSTOM_DATA`,
+ручна алокація інгредієнтів), `WorkItem`, `Parts`, `ArmorProvenance` (Bukkit-рефлексія Towny
+замінена на рефлексію в наш `townyforge`), `ArmoryNetwork` на payloads, `ResourceLocation.parse/
+fromNamespaceAndPath`. Лишилось: `AssemblyRecipe` (26) і `RestyleRecipes` (16) на новому Recipe API
+(`RecipeInput`, `MapCodec`/`StreamCodec`, `RecipeHolder`), `ArmorRepairMixin` (9),
+`SmithingAssembly` (7), `AssemblyCatalog` (4), клієнт (`WorkshopScreen` 6, `ArmoryClient` 5, JEI 6).
+Jar ще не збирається.
