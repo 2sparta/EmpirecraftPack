@@ -201,3 +201,22 @@ Sable + Create Aeronautics), `overgeared-trim` і сам `overgeared` (від н
 maximilian-набори йдуть через `immersive_smithing:smithing` proto-рецепти, ключі локалізації
 перейменовані з `*.overgeared.*` на `*.empirecraft.*`. Guard-тести 1.20.1, що перевіряли саме
 overgeared-рецепти (`EquipmentRulesTest`, `ForgingMixinTest`), видалені разом із поведінкою, яку вони фіксували.
+
+## Зведений список: що лишилося перенести (2026-12-05)
+
+Один список замість таблиць вище. Порядок — від найбільшої віддачі.
+
+| # | що | стан | обсяг / блокер |
+|---|---|---|---|
+| 1 | `weaversparadise-integration` | дані в паку, контент ні | станція красильні й лляні предмети: у 1.21.1-апстримі немає `DyemakingMenu` (BOTTLE/TEMPLATE/FIRST_PIGMENT) — станцію треба проєктувати заново |
+| 2 | `kitchen-fixes` | не портовано | 15 java; патчить 5 jar'ів: `farmersrespite` 3.0.1, `legendarysurvivaloverhaul` 2.4.7.2, `TerraFirmaCraft` 4.2.16, `diegesis` beta.21, `handson_delight` 1.8.0 |
+| 3 | `siegeworks` | не портовано | 29 java; ASM-патч `siegeworks-neoforge-0.1.0-beta.11+1.21.1.jar` |
+| 4 | `layered-armor` (`empirecraft_armor` 1.1.0) | не портовано, у паку немає | послідовні шари броні (піддоспешник → кольчуга → верхня броня) з окремою міцністю і спільним інвентарем; jar у корені репо — Forge 1.20.1 |
+| 5 | `client-debug` | не портовано | 544 рядки; клієнтський екран налагодження |
+| 6 | `chinese-weapons` патчер | мод у паку, патчер ні | вимкнення ефектів/умінь апстріму, ремап анімованих предметів, вирізання золотої/алмазної броні та ancient gem |
+| 7 | `civic-events` | зібрано, не стоїть | `neoforge/dist/empirecraft-civic-1.1.0.jar` написаний під Starcatcher, а Starcatcher з паку прибрано — переписати або відмовитись |
+| 8 | `towny-recruits` | частково | мод `recruits-1.21.1-1.15.2.jar` у паку; зв'язки «місто наймає загін / утримання / клейми для загонів» немає |
+| 9 | `stamina` | окремого мода немає | роль закриває LSO 2.4.7.2 — перевірити, що наші числа перенесені в конфіг |
+| 10 | `thirtyyearswar-integration` | дані в паку | лишився клієнтський aim-overlay (перевірити, чи він уже в `immersive_smithing`) |
+
+Не ставимо: `ore-retrogen` (зібраний, але рельєф/руди закриває TFC-Real-World), `overgeared-trim`.
