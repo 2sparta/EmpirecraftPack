@@ -2380,5 +2380,21 @@
     "curseforge": null,
     "sha256": "624875506e81998dc5814641848e1dbbcb05503bc102140fd7323d4c2dff35cd",
     "note": "1.21.1 port: hide mounting, silver frames (tfc silver), gem tags on c:, conditions on neoforge:conditions, mixin treats immersive_tanning:finished_leather as harness leather (ModTags, binding leather and scraps excluded)"
+  },
+  {
+    "jar": "empirecraft-aim-1.0.0.jar",
+    "kind": "own",
+    "modrinth": null,
+    "curseforge": null,
+    "sha256": "024c9e9a6c7048e3f786b76d6ac5e88ee2df2b36f7027906548ffc123633f951",
+    "note": "1.21.1 port of the Thirty Years War aim overlay: cancels VanillaGuiLayers.CROSSHAIR for a charged GunItem and draws the pack crosshair plus elevation; RenderGuiLayerEvent.Pre (NeoForge 21.1), client only"
+  },
+  {
+    "jar": "empirecraft-client-debug-1.1.0.jar",
+    "kind": "own",
+    "modrinth": null,
+    "curseforge": null,
+    "sha256": "14e0bacc33ff14b720c7071d6a6c5fed553a67f59b8ab9b138525fdc00a493af",
+    "note": "1.21.1 port: RenderFrameEvent.Pre/Post + ClientTickEvent.Pre/Post (RenderTickEvent removed), Checkbox.builder, OptionsScreen moved to screens.options, ClientLevel.getEntityCount; JFR profile unchanged"
   }
 ]
