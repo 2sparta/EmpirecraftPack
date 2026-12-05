@@ -344,6 +344,16 @@ Jar ще не збирається.
 
 Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
 
+## kitchen-fixes → `empirecraft-kitchen-1.1.0.jar` 1.1.0
+
+Ліміт порцій з 1.20.1 (`PortionRules.MAX_OUTPUT = 4`) відновлено міксином, бо сортів `handson_delight` 1.21.1 у нас немає.
+
+- `ua/empirecraft/kitchen/mixin/PotPortionsMixin` — `@Inject(HEAD)` у `PotCooking.serveTheBatch(RecipeHolder, ItemStack, ItemStack)`, `@Shadow batch`; `batch = min(batch, max(1, 4 / result.getCount()))`. Дескриптор цілі зафіксовано повністю, `remap = false`; метод і поле `batch` звірені з `handson_delight-neoforge-1.21.1-1.8.0.jar` через `javap`.
+- `empirecraft_kitchen.mixins.json`, `[[mixins]]` і `[[dependencies.empirecraft_kitchen]] modId="handson_delight"` (optional) у `neoforge.mods.toml`.
+- Verification: `build.py kitchen-data` → PASS (2 sources, sha256 `5f14740a…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося: застосування міксина видно лише при запуску.
+
+Відкрито: `RecipeBases.visible` — книга котла має показувати рецепт лише під поточну рідину.
+
 ## tfc-integration → `empirecraft-tfc-1.1.0.jar` 1.1.0
 
 Порт на NeoForge 21.1 / TFC 4.2.16, 25 джерел, 0 помилок, sha256 `c91bfa1c…` (попередній 1.0.11 — `6faa6236…`, склад 96 файлів той самий, тому заміна безпечна).
