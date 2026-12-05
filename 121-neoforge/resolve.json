@@ -984,6 +984,16 @@
     "curseforge": null
   },
   {
+    "jar": "empirecraft-siegeworks-0.1.0-beta.11-empirecraft.1.jar",
+    "key": "empirecraft_siegeworks",
+    "kind": "own",
+    "modrinth": null,
+    "curseforge": null,
+    "resolution": "OWN_PORT",
+    "note": "аддон до siegeworks на NeoForge 21.1: TownyGate тепер читає претензії з empirecraft-towns (TownyForge.isClaimed/atWarWith), бомби й уламки не проходять крізь чужі клейми, лагоджений кеш драбин; JEI-плагін і blueprint-дані перенесені, overgeared:* замінено на tfc:metal/ingot|sheet/steel, рецепт бочки переписано на crafting_shaped",
+    "sha256": "3157a6eb6118e5bc35b0c37408fd90b736ac9fd202feb5d65f17f08585763c66"
+  },
+  {
     "jar": "empirecraft-town-menus-3.0.0.jar",
     "key": "empirecraft_town_menus",
     "kind": "own",

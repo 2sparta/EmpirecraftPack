@@ -485,3 +485,12 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - `RecruitBombs` — заглушка: Supplementaries у паку немає, бомби не кидаються.
 - `TownyAccess` ходить у `TownyForge.integrationSnapshot()`; `org.bukkit` только строка рефлексии.
 - `verify_pack.py` → `PACK_VERIFY_PASS` (167 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В игре не проверялось.
+
+### Siegeworks — аддон перенесён
+
+- **`mods/empirecraft-siegeworks-0.1.0-beta.11-empirecraft.1.jar`** (81 600 байт, sha256 `3157a6eb…`, сборка `neoforge/siegeworks/build_nf.py`): 9 java, `javac --release 21` — 0 ошибок.
+- `TownyGate` вместо Bukkit-рефлексии читает претензии из мода городов: `TownyForge.isClaimed(ServerLevel, BlockPos)` и `atWarWith(ServerPlayer, …)`; без стрелка или вне войны взрыв и уламки клейм не рушат.
+- Миксины на mojmap-имена: `Explosion.finalizeExplosion(Z)V` и поле `level` (было `m_46075_`/`f_46012_`), `ProtectedBlocks`, `Debris`, `LadderRestCache` без `remap=false`.
+- `SiegeJei` — `ClientTickEvent.Post`, `BuiltInRegistries.ITEM`, `ResourceLocation.fromNamespaceAndPath`; JEI-плагин объявлен в `META-INF/jei_plugin.json`.
+- Данные: `overgeared:steel_ingot|nugget` → `tfc:metal/ingot/steel` (нагеты пересчитаны 1/9), `overgeared:steel_plate` → `tfc:metal/sheet/steel`; рецепт бочки (`overgeared:forging`) переписан на `minecraft:crafting_shaped` из стальных слитков.
+- `verify_pack.py` → `PACK_VERIFY_PASS` (168 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В игре не проверялось.
