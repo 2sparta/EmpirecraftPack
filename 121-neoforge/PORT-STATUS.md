@@ -350,6 +350,14 @@ Jar ще не збирається.
 - `verify_config.py` — кожен ключ у `config/` існує в байткоді свого jar.
 - `verify_mixins.py` (новий) — для кожного `*.mixins.json` і кожної секції (`mixins`, `client`, `server`) клас справді лежить у тому ж jar; імена в секціях читаються як підпакети (`client.Foo` → `client/Foo`). Зараз: `MIXINS_PASS configs_entries=2961 problems=0`.
 
+## feudal → `empirecraft-feudal-1.2.0.jar` 1.2.0
+
+Замки: перенесено геометричне ядро плагіна (`CastleGeometry` + `CastleInspector`) під 1.21 API, без Bukkit-обв'язки.
+
+- `CastleGeometry.scan` — чистий розрахунок: двір (площа, де підлога суцільна, а два блоки над нею прохідні), кільце мурів навколо двору (кожен блок `stone` або брама у перших двох шарах), периметр, наявність брами, SHA-256-відбиток розкладки.
+- `CastleCommands` — `/castle check [radius] [height]` (типово 12 і 4): читає блоки через `ServerLevel`, `stone` = `base_stone_overworld`/`walls`/`cobblestones`/`stone_bricks` або кам'яний `SoundType`, `gate` = прохідний блок/`fence_gates`/`doors`/`trapdoors`. Код повернення 1, лише якщо мури, периметр і брама на місці.
+- Verification: `build_nf.py` → `empirecraft-feudal-1.2.0.jar: 375490 bytes, sha256 2cec3724…`; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6; `verify_mixins.py` → MIXINS_PASS. У грі не перевірялося: скан залежить від реальної забудови.
+
 ## feudal → `empirecraft-feudal-1.1.0.jar` 1.1.0
 
 Своя текстура вікна міста замість `generic_54.png`.
