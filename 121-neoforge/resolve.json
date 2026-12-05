@@ -801,8 +801,8 @@
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "note": "2/4 феодального плагіна: васальні договори (ContractTerms/ContractBook) на SavedData замість H2-SQL, команди /feudal contract list|show|book|draft|set|sign|end, сторони — міста з townyforge; гільдії: заснування з двома співзасновниками, вступ/відхилення, ролі (LEADER/OFFICER/MEMBER), напрями, каталог, сповіщення при вході, замовлення з ескроу в GOLD (offer/accept/submit/approve/cancel, оплата з казни міста або гаманця, повернення резерву). Ще не перенесено: ринки/аукціони/ярмарки, валюта й курси, етапи/рейтинги замовлень, флот, армія, меню, Discord",
-    "sha256": "e8ca5d3ae6a63eef596f85d30f732f064d6c8820a2209b731eb8f0d37c6201dd"
+    "note": "3/4 феодального плагіна: васальні договори (ContractTerms/ContractBook) на SavedData, гільдії з ролями й замовленнями (ескроу в GOLD), валюта на золотому резерві поверх EconomyStore — /currency create|info|list|deposit|issue|burn|redeem|buy|sell|give, курс і ціна за інтегралом dR/dq = R/M. Ще не перенесено: ринки/аукціони/ярмарки, етапи й рейтинги замовлень, флот, армія, меню, Discord",
+    "sha256": "fb98c1a136ba7edfea0ac2803265bca1bd37ac957339a7ad6da31d1596d219e3"
   },
   {
     "jar": "empirecraft-forging-1.2.1.jar",

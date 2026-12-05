@@ -495,24 +495,25 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - Данные: `overgeared:steel_ingot|nugget` → `tfc:metal/ingot/steel` (нагеты пересчитаны 1/9), `overgeared:steel_plate` → `tfc:metal/sheet/steel`; рецепт бочки (`overgeared:forging`) переписан на `minecraft:crafting_shaped` из стальных слитков.
 - `verify_pack.py` → `PACK_VERIFY_PASS` (168 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В игре не проверялось.
 
-### Feudal — перенесено частково: договори, гільдії
+### Feudal — перенесено частково: договори, гільдії, валюта
 
-- **`mods/empirecraft-feudal-1.0.0.jar`** (246 006 байт, sha256 `e8ca5d3a…`, сборка `neoforge/feudal/build_nf.py`): `javac --release 21` — 0 ошибок.
+- **`mods/empirecraft-feudal-1.0.0.jar`** (254 943 байт, sha256 `fb98c1a1…`, сборка `neoforge/feudal/build_nf.py`): `javac --release 21` — 0 ошибок.
 - Класи початку плагіна, які перенесені як є: `Model`, `ContractTerms`, `ContractBook`, `LocalText` (без Bukkit: каталог `assets/empirecraft_feudal/lang/{en,ru}.json`, 3 317 рядків).
 - Новий шар даних `FeudalContracts extends SavedData` замінює H2-SQL: договір, ревізії (`Revision` з автором і часом), статуси `DRAFT/NOTICE/ACTIVE/ENDED`, підписи обох сторін; серіалізація — NBT у `overworld.getDataStorage()`.
 - Команди: `/feudal contract list|show <id> [rev]|book <id>|draft <місто-сюзерен>|set <id> <поле> <значення>|sign <id>|end <id>`; підписує лише голова міста або прийнятий спадкоємець, сторони — міста з `townyforge`.
 - **Гільдії** (`Guilds extends SavedData`, `GuildCommands`): замість SQL-таблиць `guilds/guild_members/guild_requests` — один NBT-документ `empirecraft_feudal_guilds` у `overworld.getDataStorage()`. Заснування з двома співзасновниками (`FORMING` → `ACTIVE` після згоди обох), заявки на вступ, ролі `LEADER/OFFICER/MEMBER`, до 3 напрямів із `DIRECTIONS` (ships, building, transport, smithing, weaving, farming, cooking, resources), каталог, сповіщення при вході (`PlayerEvent.PlayerLoggedInEvent`).
 - **Замовлення гільдій**: ескроу в `GOLD` (`EconomyStore.debit/credit`), оплата з казни міста, якщо замовник — голова, інакше з гаманця; життєвий цикл `OPEN → WORKING → REVIEW → DONE`, `CANCELLED` з поверненням резерву, `DISPUTE` за простроченням; `responseBy`/`due` перевіряються при кожній команді й вході. Команди: `/guild found|desc|tag|founding|apply|review|leave|kick|officer|demote|leader|list|info|notices` та `/guild order offer|accept|submit|approve|cancel|list|inbox`.
-- Спрощено порівняно з плагіном: у замовленні один етап (без `stages`), без рейтингів і перевірки предметів на здачу; арбітраж лише як статус `DISPUTE` за простроченням.
+- **Валюта** (`Currencies`, `CurrencyCommands`): окремого реєстру немає — монети живуть у балансах `EconomyStore` (code, назва, емітент-місто, обіг, золотий резерв), тож друга касова книга не заводиться. Курс — `reserve/supply`; `buy` бере ціну з інтеграла `dR/dq = R/M` (`exp`/`ln` ряди), `sell` — з оберненого; `buy`/`sell` не карбують монет, а переганяють їх між казною емітента й гравцем. Команди `/currency` (`/cu`): `create|info|list|deposit|issue|burn|redeem|buy|sell|give`; емісію й резерв змінює лише голова міста-емітента.
+- Спрощено порівняно з плагіном: у замовленні один етап (без `stages`), без рейтингів і перевірки предметів на здачу; арбітраж лише як статус `DISPUTE` за простроченням. У валюті немає біржового відділу ринку, аукціонного й кредитного контуру — вони входять у блок ринків.
 - Залежності не змінювались: neoforge `[21.1,)`, minecraft `[1.21.1]`, `townyforge`.
 - `verify_pack.py` → `PACK_VERIFY_PASS` (169 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В грі не запускалось.
 
-#### Що з feudal ще не перенесено (88 класів → 7 у моді)
+#### Що з feudal ще не перенесено (88 класів → 9 у моді)
 
 | блок | файлів | що треба |
 |---|---|---|
 | ринки, аукціони, ярмарки, графіки | ~18 | SQL-таблиці → NBT, меню → NeoForge screen |
-| валюта (карбованець, обмін, курси) | ~12 | `GoldInventoryBridge`/`VaultBridge` → інвентар гравця, команди |
+| обмінний відділ валюти (FX-курси, аукціони валюти) | ~10 | похідні від ринків: стакан, лоти, комісії |
 | флот і кораблі | 6 | реєстрація кораблів на Sable замість Towny |
 | армія (набір, політика, найманці) | 6 | `Recruit*Guard` → `towny-recruits` |
 | меню міст, скіни, іконки | 6 | Bukkit inventory → Minecraft menu |

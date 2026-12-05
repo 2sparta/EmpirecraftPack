@@ -25,8 +25,8 @@ Towny — це Bukkit-плагін, а пак — чистий NeoForge. Том�
 | система | Bukkit-файлів | статус |
 |---|---|---|
 | `feudal` (126 файлів) | 50 | **міста/нації/клейми/податки/васалітет/валюта/дипломатія/спадкування/союзи/титули/ранги/провізія/рада/замовлення/облігації** в `townyforge`; **договори й гільдії** — `empirecraft-feudal-1.0.0.jar` (`/feudal contract …`, `/guild …`, SavedData замість H2); армії — ні |
-| `feudal` — портовано | — | договори (`/feudal contract`), гільдії та замовлення (`/guild …`) на SavedData |
-| `feudal` — лишилось | — | ринки/аукціони/ярмарки (`Market*`, `Auction*`, `Fairs`, `Charts` — SQL), валюта (`Currency*`, `TradeCurrencies`, `GoldInventoryBridge`), етапи/рейтинги замовлень гільдій, флот/кораблі (`Fleet*`, `Ship*`), армія (`Army*`, `Recruit*Guard`), меню (`TownMenu*`, `MenuSkin`/`MenuIcons`), Discord (`DiscordBot`) |
+| `feudal` — портовано | — | договори (`/feudal contract`), гільдії та замовлення (`/guild …`) на SavedData, валюта на золотому резерві (`/currency …`, крива `R/M` поверх `EconomyStore`) |
+| `feudal` — лишилось | — | ринки/аукціони/ярмарки (`Market*`, `Auction*`, `Fairs`, `Charts` — SQL), обмінний відділ валюти (`CurrencyMarket`/`CurrencyExchange`/`TradeCurrencies`, `GoldInventoryBridge`), етапи/рейтинги замовлень гільдій, флот/кораблі (`Fleet*`, `Ship*`), армія (`Army*`, `Recruit*Guard`), меню (`TownMenu*`, `MenuSkin`/`MenuIcons`), Discord (`DiscordBot`) |
 | `towny-recruits` (116) | 8 + Towny API | **перенесено**: `townyrecruits-1.5.0-empirecraft.1.jar`; місто наймає загін через `TownyForge.integrationSnapshot()`, зв'язка `instanceof TownyAccess` замінена на снапшот |
 | `claim-guard` (27) | 12 + Towny API | **перекрито** `townyforge`: лом, ставка, використання блока в чужому чанку |
 | `chat-channels` (10) | 1 | плагін ChatPlus, не переноситься |
