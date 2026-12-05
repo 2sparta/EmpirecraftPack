@@ -111,7 +111,7 @@ python3 build.py provenance
 
 1. `combat-fixes` переносить не нужно: это тестовый стенд (`empirecraft_combat_test`), а не мод — он поднимает сервер и проверяет поведение `armory` и Towny.
 2. Средние: `immersive-crafts` (169), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
-3. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
+3. Крупные: `armory`, `casting`, `pack-fixes` (7498 минус перенесённые `bridge` и `towny-recruits`).
 4. Корабельный мод флагов — по `SHIP-FLAGS.md`, цепляется к Sable (`dev.ryanhcode.sable.api.*`).
 
 ### Immersive Smithing 1.3.1 — оценка объёма
@@ -267,7 +267,7 @@ python3 build.py provenance
 | `chinese-weapons` | `armory` и `forging` — патч их предметов; апстрим `chineseweapons` 1.21.1 в паке |
 | `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует (проверено на CurseForge — только 1.20.1); наш порт `mods/immersive-smithing-1.3.1-empirecraft.1.jar` собран под NeoForge 21.1 и проходит `verify_pack.py`, в игре не проверялся |
 | `accurate-hitboxes` | патч выброшен: он правил геометрию китов Wonderous Sea (`BetterCombatGeometry`), а этот мод из пака исключён; апстрим `accurate_hitboxes-2.1.1` стоит в паке без патча |
-| `pack-fixes`, `towny-recruits` | `pack-fixes` ждёт своей очереди; рекруты есть модом, связки с городом нет. `claim-guard` и `bridge` закрыты: `empirecraft-towns` + `empirecraft-townymap` в паке |
+| `pack-fixes` | `pack-fixes` ждёт своей очереди; `towny-recruits` перенесён (`townyrecruits-1.5.0-empirecraft.1.jar`) и читает города из `townyforge`/`empirecraft-towns`. `claim-guard` и `bridge` закрыты: `empirecraft-towns` + `empirecraft-townymap` в паке |
 | `world-rules`: `NaturalRenewal`, `PvpMigration` | участковое семплирование и миграция приватов — теперь возможны поверх `townyforge` (`TownStore.townAt`); ядро правил уже в паке |
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.
@@ -474,3 +474,14 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - **`empirecraft-client-debug-1.1.0.jar`** (sha256 `14e0bacc…`, `neoforge/client-debug`): звіти JFR + метрики кадрів/тіків; `RenderFrameEvent.Pre/Post` і `ClientTickEvent.Pre/Post` замість `RenderTickEvent`, `Checkbox.builder`, `screens.options.OptionsScreen`, `ClientLevel.getEntityCount`.
 - **`civic-events` знято**: єдина функція — рибальські турніри міст через `FishApi`/`FishingBobEntity` Starcatcher, а Starcatcher з паку прибрано.
 - **`empirecraft-stamina-1.4.0.jar`** (sha256 `9804a521…`, `neoforge/stamina`, 1547 рядків у 11 файлах): дві шкали — короткий «подих» на біг/плавання/стрибки/удари й довга втома, що з’їдає стелю до відпочинку. Порт: `ModConfigSpec`, `Net` на payload’ах (`RegisterPayloadHandlersEvent`, `StreamCodec`), `PlayerTickEvent.Post`, `LivingIncomingDamageEvent`, `LivingShieldBlockEvent` (у 21.1 `ShieldBlockEvent` перейменовано), `AttackEntityEvent`, `ArrowLooseEvent`, `ItemTooltipEvent`, `PlayerInteractEvent.LeftClickBlock`; HUD через `RegisterGuiLayersEvent` + `LayeredDraw.Layer` (немає `RegisterGuiOverlaysEvent`), `ClientTickEvent.Post` з `neoforge.client.event`; модифікатори атрибутів на `ResourceLocation`-id. `LivingJumpEvent` у 21.1 невідмінюваний — стрибок гасить `JUMP_STRENGTH` −60 %, доки ціна стрибка не сплачена. Міксини переведені з SRG на mojmap (`Gui.render(GuiGraphics, DeltaTracker)`, `SoundEngine.calculateVolume/calculatePitch`). voicechat-інтеграція збережена: jar `voicechat-neoforge-1.21.1-2.6.27` у класшляху збірки, `@ForgeVoicechatPlugin` і `OpenALSoundEvent.Post` працюють як були.
+
+### Towny Recruits 1.5.0 — порт завершён
+
+- **`mods/townyrecruits-1.5.0-empirecraft.1.jar`** (637 637 байт, sha256 `3289afd8…`, `neoforge/towny-recruits/build_nf.py`): 75 файлов `mojmap-base`, `javac --release 21` по NeoForge 21.1 — 0 ошибок (старт: 131, исходный декомпиль: 1706).
+- Сеть: `TacticalNetwork.Request/Preview` и `ArmyMapNetwork.MapPayload` на `CustomPacketPayload` + `RegisterPayloadHandlersEvent`, отправка через `PacketDistributor.sendToServer`, обработчики на `IPayloadContext`.
+- Данные: `ArmyData`/`MilitaryData` на `SavedData.Factory` с `(tag, HolderLookup.Provider)`; знамёна читаются из `DataComponents.BANNER_PATTERNS` (`BannerPatternLayers`), спавн-яйцо — из `DataComponents.CUSTOM_DATA`.
+- Клиент: `EntityEvent.Size` через `setNewSize(EntityDimensions)`/`withEyeHeight`, `Tesselator.getInstance().begin(...)` + `BufferUploader.drawWithShader`, `NativeImage` из `com.mojang.blaze3d.platform`, `Tooltip.create`, `InputEvent.MouseScrollingEvent.getScrollDeltaY()`, `ClientTickEvent.Post`, JourneyMap API 2.0.
+- Стрельба: `CrossbowItem.setCharged` больше нет — заряд пишется компонентом `CHARGED_PROJECTILES`; `getMobArrow(..., weapon)`, `customArrow(arrow, ammo, weapon)`, `getChargeDuration(stack, entity)`. Пірсинг стріл мобів втрачено: `AbstractArrow.setPierceLevel` у 1.21 приватний.
+- `RecruitBombs` — заглушка: Supplementaries у паку немає, бомби не кидаються.
+- `TownyAccess` ходить у `TownyForge.integrationSnapshot()`; `org.bukkit` только строка рефлексии.
+- `verify_pack.py` → `PACK_VERIFY_PASS` (167 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В игре не проверялось.
