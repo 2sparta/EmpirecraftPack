@@ -495,6 +495,13 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - Данные: `overgeared:steel_ingot|nugget` → `tfc:metal/ingot/steel` (нагеты пересчитаны 1/9), `overgeared:steel_plate` → `tfc:metal/sheet/steel`; рецепт бочки (`overgeared:forging`) переписан на `minecraft:crafting_shaped` из стальных слитков.
 - `verify_pack.py` → `PACK_VERIFY_PASS` (168 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В игре не проверялось.
 
+### Layered Armor — перенесено на 1.21.1
+
+- **`mods/empirecraft-armor-1.2.1.jar`** (71 208 байт, sha256 `ecdfc2c3…`, MIT): піддоспешник → кольчуга → верхній шар носяться одночасно. Внутрішні шари зберігаються в `DataComponents.CUSTOM_DATA` зовнішнього предмета (`ItemStack.CODEC` + `RegistryOps`, провайдер реєстрів ставиться з `ServerStartedEvent` на сервері та `ClientPlayerNetworkEvent.LoggingIn` на клієнті), тому дубля інвентаря немає.
+- Кожен шар має власний знос (`hurtAndBreak(int, LivingEntity, EquipmentSlot)`), зачарування враховуються: захист — міксин на `EnchantmentHelper.getDamageProtection` (підміняє `getArmorSlots()` розширеним списком), атрибути — `ItemAttributeModifierEvent` з `EquipmentSlotGroup` і стабільними id `empirecraft_armor:layer/<слот>/<шар>/<оригінал>`.
+- Клієнт: панель шарів у звичайному інвентарі, стан синхронізується payload'ами `Toggle`/`State` (`RegisterPayloadHandlersEvent`, протокол `3`). Curios 9: `getCuriosInventory(...).orElse(null)`, `getItemStackSlots(stack, level)`, `serializeNBT(HolderLookup.Provider)`. Окремий мовний ресурспак прибрано — `lang` уже в jar.
+- Не перевірено в грі: міксини на `InventoryMenu`/`Inventory`/`LivingEntity` перевірені лише компіляцією.
+
 ### Feudal — перенесено частково: договори, гільдії, валюта, ринки, аукціони, біржа (AMM + книга ордерів), ярмарки, флот, правила війни
 
 - **`mods/empirecraft-feudal-1.0.0.jar`** (367 238 байт, sha256 `36b4dcce…`, сборка `neoforge/feudal/build_nf.py`): `javac --release 21` — 0 ошибок.
