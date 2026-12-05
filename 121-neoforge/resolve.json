@@ -475,7 +475,7 @@
     "cf_file": "chatplus-neoforge-2.8.1.jar"
   },
   {
-    "jar": "chineseweapons-forge-1.20.1-1.2.1.6-empirecraft.2.jar",
+    "jar": "chineseweapons-neoforge-1.21.1-1.2.2.2.jar",
     "key": "chineseweapons",
     "modrinth": null,
     "curseforge": "chinese-weapons",
@@ -488,7 +488,9 @@
       "1.21.1",
       "NeoForge",
       "Server"
-    ]
+    ],
+    "sha256": "f72df3e9adf04ea133f176f2ee2cf3a11def92b89d90ae7c94c022621843c471",
+    "note": "upstream 1.21.1 jar with item tags moved to tags/item for 1.21"
   },
   {
     "jar": "chipped-forge-1.20.1-3.0.7-empirecraft.3.jar",
@@ -1211,8 +1213,8 @@
     "resolution": "PATCHED",
     "mr_file": "hamzabus_ottoman_mod-1.0.5-neoforge-1.21.1.jar",
     "mr_version": "1.0.5",
-    "note": "наш ASM-патч поверх 1.0.5: сталь → tfc:metal/ingot/steel / empirecraft_armory:steel_nugget, ottoman_shield_blocking → ottoman_shield, процедура щит-блокінгу вимкнена",
-    "sha256": "e8a297e28c72e64007704ad5391f205c578c1d57172a52164c3a1e72ebb54c16"
+    "note": "repacked: global loot list moved to data/neoforge",
+    "sha256": "83ced0327efadded3aef606e5cf62f0f7c88c9e1a229d65d16935125a1f18c29"
   },
   {
     "jar": "handcrafted-forge-1.20.1-3.0.6.jar",
@@ -2261,10 +2263,10 @@
     "jar": "empirecraft-no-end-1.1.0.jar",
     "key": "Empirecraft No End",
     "kind": "own",
-    "note": "Энд отключён: рамка портала не активируется, эндер-предметы убраны",
+    "note": "repacked to 1.21 data layout (152 recipe stubs -> recipe/, result.id, neoforge:conditions)",
     "mr_status": "NONE",
     "cf_status": "NONE",
-    "sha256": "31b02f475554789e2a8611ef997ea85362fd1afa8be10791e5a4312bd18fd098"
+    "sha256": "1396871176095a983993766b2d9b291eb7af50a91121003d6889621f48f68b02"
   },
   {
     "jar": "empirecraft-content-policy-1.2.0.jar",
