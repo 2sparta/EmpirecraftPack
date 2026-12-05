@@ -398,3 +398,11 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - У 1.21 upstream більше не перевизначає `hurtEnemy`/`postHurtEnemy` у `TopuzItem`, тому mace-патч не потрібен.
 - 15 JSON переписано з `hamzabus_ottoman_mod:steel_ingot|steel_nugget|ottoman_shield_blocking` на нові id.
 - Перевірки: `javac` проти NeoForge 21.1 + upstream jar — 0 помилок; `verify_pack.py` → PACK_VERIFY_PASS. У грі не перевірялося.
+
+## create-posters — у роботі (не зібрано)
+
+Стан на цей захід: 207 помилок `javac` замість 233, jar не зібрано.
+
+- Джерело замінено: замість саморобної декомпіляції тепер `vineflower-1.10.1` по `create-drafting-posters-1.20.1-1.4.0.jar`, далі `sweep.py` + `deanonymize.py` (таблиця SRG→mojmap зібрана з `sails/build/joined.tsrg` і `client-mappings.txt`).
+- Таблиця мапиться за іменем, а не за (клас, id), тому частина полів/методів отримала чужі імена: `entityData` → `makeBoundingBox`, `setDirection` → `interact`, `spawnAtLocation` → `thunderHit`, `entityData.set` → `packDirty`, `getInt` → `copy`, `getCompound` → `accept`, `put*` → `lambda$static$0`, `containerId` → `getStateId`. Їх треба виправити точково або перемапити jar через SpecialSource (спроба впала на класлоадері).
+- Ще не переписано під 1.21: `PosterNetwork` (SimpleChannel → payloads/`RegisterPayloadHandlersEvent`), `PosterEntity` (`IEntityAdditionalSpawnData`/`NetworkHooks` видалені — потрібен `StartTracking` + власний sync-пакет), `PosterScreen`/`PosterClient` (меню Create 6), `SchematicSnapshot`/`SchematicDrawing` (`BlockStateBase.getMenuProvider`, `ListTag` API), `ModelAssets` (`IModFileInfo` переїхав), `SupplementariesModels` (мод прибрано з паку — вирізати).
