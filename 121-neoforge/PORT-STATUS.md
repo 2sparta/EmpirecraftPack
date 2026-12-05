@@ -344,6 +344,15 @@ Jar ще не збирається.
 
 Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
 
+## kitchen-fixes → `empirecraft-kitchen-1.2.0.jar` 1.2.0
+
+Обидва правила `kitchen-fixes`, яких немає в апстрімному `handson_delight` 1.21.1, відновлено міксинами (сорсів 1.21.1-версії в нас немає, тому тільки міксини).
+
+- `PotPortionsMixin` — `@Inject(HEAD)` у `PotCooking.serveTheBatch(RecipeHolder, ItemStack, ItemStack)`, `@Shadow batch`; `batch = min(batch, max(1, 4 / result.getCount()))` (було `PortionRules.MAX_OUTPUT = 4`).
+- `KettleBasesMixin` — `@Redirect` на `KitchenKettle.handson$recipes()` у `KettleBook.pages`; лишає лише варіння, чия `base()` збігається з `handson$fluid()` (порожній котел рахується як вода, як і в 1.20.1 — `RecipeBases.visible`). Клас у секції `client` конфігу міксинів, `@Mixin(targets=…)`, бо `KettleBook` package-private.
+- `empirecraft_kitchen.mixins.json`, `[[mixins]]`, optional-залежність на `handson_delight` у `neoforge.mods.toml`.
+- Verification: `build.py kitchen-data` → PASS (3 sources, sha256 `2019fd0f…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося: застосування міксинів видно лише при запуску.
+
 ## kitchen-fixes → `empirecraft-kitchen-1.1.0.jar` 1.1.0
 
 Ліміт порцій з 1.20.1 (`PortionRules.MAX_OUTPUT = 4`) відновлено міксином, бо сортів `handson_delight` 1.21.1 у нас немає.
