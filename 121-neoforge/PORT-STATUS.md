@@ -344,6 +344,13 @@ Jar ще не збирається.
 
 Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
 
+## townforge → `empirecraft-towns-1.1.0.jar` 1.1.0
+
+Внесок у касу міста. У порті було `view` і `withdraw`, а покласти золото було нічим (у плагіні це `/t treasury deposit`).
+
+- `TownCommands.deposit` — `/town deposit <сума>`: списує ЗО з балансу гравця через `EconomyStore.debit` і додає в `town.treasury`, потім `setDirty()`; перевіряє, що гравець у місті і що в гаманці вистачає.
+- Verification: `build.py townforge` → PASS (13 sources, sha256 `da5f6ce2…`), склад jar (28 файлів) той самий, що в паковому 1.0.0; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
 ## weavers-templates → `empirecraft-weavers-1.2.0.jar` 1.2.0
 
 Назви бутельок палітри. `dyeType` палітри не зареєстрований у `DyeTypeRegistry` апстріму (реєстрація тягне клієнтські `RenderType`), тому ім'я ставиться компонентом на самому стеку.
