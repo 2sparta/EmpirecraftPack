@@ -406,3 +406,8 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - Джерело замінено: замість саморобної декомпіляції тепер `vineflower-1.10.1` по `create-drafting-posters-1.20.1-1.4.0.jar`, далі `sweep.py` + `deanonymize.py` (таблиця SRG→mojmap зібрана з `sails/build/joined.tsrg` і `client-mappings.txt`).
 - Таблиця мапиться за іменем, а не за (клас, id), тому частина полів/методів отримала чужі імена: `entityData` → `makeBoundingBox`, `setDirection` → `interact`, `spawnAtLocation` → `thunderHit`, `entityData.set` → `packDirty`, `getInt` → `copy`, `getCompound` → `accept`, `put*` → `lambda$static$0`, `containerId` → `getStateId`. Їх треба виправити точково або перемапити jar через SpecialSource (спроба впала на класлоадері).
 - Ще не переписано під 1.21: `PosterNetwork` (SimpleChannel → payloads/`RegisterPayloadHandlersEvent`), `PosterEntity` (`IEntityAdditionalSpawnData`/`NetworkHooks` видалені — потрібен `StartTracking` + власний sync-пакет), `PosterScreen`/`PosterClient` (меню Create 6), `SchematicSnapshot`/`SchematicDrawing` (`BlockStateBase.getMenuProvider`, `ListTag` API), `ModelAssets` (`IModFileInfo` переїхав), `SupplementariesModels` (мод прибрано з паку — вирізати).
+
+### create-posters — уточнення (цей захід)
+
+- Jar перемаплено SRG→mojmap через SpecialSource (`srg2moj.csrg` зібраний з `joined.tsrg` + `client-mappings.txt`) і декомпільовано Vineflower; імена SRG тепер мапляться лише там, де id однозначний (133 з 160), 27 id лишилися сирими.
+- Поточна збірка: **250 помилок `javac`**, jar не збирається. Головні блоки ті самі: мережа (payloads), `PosterEntity` (spawn-data), меню/екрани Create 6, `SchematicSnapshot`, `ModelAssets`, `SupplementariesModels`.
