@@ -2394,7 +2394,7 @@
     "note": "\u043e\u0442\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u043c\u0441\u044f \u0446\u0435\u043b\u0438\u043a\u043e\u043c; \u043f\u0430\u0440\u0443\u0441\u0430 \u0438 \u043a\u043e\u0440\u043f\u0443\u0441 \u2014 Create: Aeronautics / Sable"
   },
   {
-    "jar": "weaversparadise-1.6.4.jar",
+    "jar": "weaversparadise-1.6.4-empirecraft.6.jar",
     "key": "weaversparadise",
     "modrinth": "weavers-paradise",
     "curseforge": "weavers-paradise",
@@ -2409,8 +2409,8 @@
     "mr_status": "OK",
     "cf_status": "OK",
     "cf_file": "weaversparadise-1.6.4.jar",
-    "sha256": "2d3a29c469ea80894ec07e1ec7f930cb17509956c2f70514110e68f12b999e93",
-    "note": "patched in place over upstream 1.6.4 (1.21.1): 103 modern/pride recipes and chromatic bloom loot removed, armor lootbox modifier dropped, silk spool from gardentrails:silk; compiled dye palette and linen items not ported yet"
+    "sha256": "5336fa59f9d146af07931ff57184d8a26b4b27d5d548f31e9f8dc1897b637f7a",
+    "note": "\u0410\u043f\u0441\u0442\u0440\u0456\u043c 1.6.4 \u043f\u0430\u0442\u0447\u0435\u043d\u043e \u043f\u0456\u0434 Empirecraft (MIT/ARR-\u043a\u043e\u043d\u0442\u0435\u043d\u0442 \u0432\u0438\u0440\u0456\u0437\u0430\u043d\u043e \u0437 \u0440\u0435\u0446\u0435\u043f\u0442\u0456\u0432): 6 \u0440\u0435\u0446\u0435\u043f\u0442\u0456\u0432 \u043f\u0440\u0438\u0431\u0440\u0430\u043d\u043e, 132 \u043b\u0438\u0448\u0438\u043b\u043e\u0441\u044c; modern/pride/jeans \u0431\u0456\u043b\u044c\u0448\u0435 \u043d\u0435 \u043a\u0440\u0430\u0444\u0442\u044f\u0442\u044c\u0441\u044f. Java-\u0445\u0443\u043a spool silk \u043d\u0435 \u0437\u0430\u0441\u0442\u043e\u0441\u043e\u0432\u0430\u043d\u043e (--skip-hooks), \u0441\u0442\u0430\u043d\u043e\u043a \u0443 \u0430\u043f\u0441\u0442\u0440\u0456\u043c-\u0432\u0438\u0433\u043b\u044f\u0434\u0456."
   },
   {
     "jar": "wonderoussea-1.0.4-empirecraft.2-forge-1.20.1.jar",
