@@ -424,3 +424,14 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - Копікати: `BlockState.getBlock() instanceof IMultiStateCopycatBlock`, `Vec3i.getX()`.
 - `SchematicSnapshot`/`BlockVisuals` переписані на чисті generics; текстури — `NativeImage.setPixelRGBA` + `TextureManager.release`.
 - Перевірки: `build.py posters` → PASS (146 КБ jar); `verify_pack.py` → PACK_VERIFY_PASS. У грі не перевірялося.
+
+### Дата-пак під 1.21: суцільна перевірка розкладки
+
+Прогін по всіх jar у `mods/` на залишки 1.20 (`recipes/`, `tags/items/`, `advancements/`, `loot_tables/`, `data/forge/loot_modifiers/global`):
+
+- `immersive-tanning-1.4.0-empirecraft.1.jar` (sha256 `abb8cdfb…`) — рецепти не грузилися взагалі: 95 файлів `recipes/` → `recipe/`, `tags/items` → `tags/item`, `result.item` → `result.id`, `conditions` → `neoforge:conditions`, `forge:`-теги → `c:`, глобальний лут-список → `data/neoforge`. Перевірено: 0 файлів зі старою розкладкою, 0 битих JSON.
+- `empirecraft-no-end-1.1.0.jar` — 152 рецепти-заглушки `amendments/recipes/` → `amendments/recipe/` (умови `neoforge:false` теж переписані).
+- `hamzabus_ottoman_mod-1.0.5-neoforge-1.21.1.jar` — глобальний лут-список → `data/neoforge/loot_modifiers/`.
+- `chineseweapons-neoforge-1.21.1-1.2.2.2.jar` — `data/minecraft/tags/items/` → `tags/item/`.
+- Скрипт: `neoforge/repack_data_121.py` (працює по місцю, без видалення файлів).
+- Лишилися чужі jar зі старою розкладкою (не наші): FarmersDelight (2), chipped (3), rusticdelight (3), citadel (3, `loot_tables`), epic-knights (11, `magistuarmory/loot_tables`), farmersrespite (19 `advancements`), alexsmobs (33, `data/forge/loot_modifiers`).
