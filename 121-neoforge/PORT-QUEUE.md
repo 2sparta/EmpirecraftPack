@@ -75,6 +75,12 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
   `/realm stage` — чек-лист (міста, герцогства, ринки, мешканці, скарбниця столиці, централізація),
   `/realm advance confirm` — підвищення володарем столиці лише коли всі пункти зелені; титул
   правителя й `feudalMap` беруть назву рангу.
+- Васалітет (`ContractService`/`ContractTerms`/`ContractMenus`): `Fealty` — договір між націями,
+  данина з казни столиці васала до казни столиці сюзерена кожні N реальних діб (тик у `TownyForge`),
+  три прострочення → `BROKEN`; права `alliance/diplomacy/war/vassals` зі значеннями
+  `ALLOW | CONSENT | DENY`. `CONSENT` на війни забороняє васалу оголошувати війну самостійно,
+  `DENY` — забороняє взагалі. Команди `/fealty offer|accept|end|terms|list`, розрив — володарем
+  будь-якої зі сторін; згода васала на власних васалів перевіряється правом `vassals`.
 - Союзи (`PoliticalUnions`): `Union` зі статутом, лідером, членами й запрошеннями;
   `/union found|invite|join|leave|dissolve|list`; членам одного союзу заборонено оголошувати війну.
 - Спадкування: `Town.heir` + `heirAccepted` + `lastSeen`; `/town heir <гравець>` (мер),
