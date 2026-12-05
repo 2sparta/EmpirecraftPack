@@ -495,9 +495,9 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - Данные: `overgeared:steel_ingot|nugget` → `tfc:metal/ingot/steel` (нагеты пересчитаны 1/9), `overgeared:steel_plate` → `tfc:metal/sheet/steel`; рецепт бочки (`overgeared:forging`) переписан на `minecraft:crafting_shaped` из стальных слитков.
 - `verify_pack.py` → `PACK_VERIFY_PASS` (168 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В игре не проверялось.
 
-### Feudal — перенесено частково: договори, гільдії, валюта, ринки, аукціони, біржа, ярмарки
+### Feudal — перенесено частково: договори, гільдії, валюта, ринки, аукціони, біржа, ярмарки, флот
 
-- **`mods/empirecraft-feudal-1.0.0.jar`** (304 011 байт, sha256 `7491ea56…`, сборка `neoforge/feudal/build_nf.py`): `javac --release 21` — 0 ошибок.
+- **`mods/empirecraft-feudal-1.0.0.jar`** (318 564 байт, sha256 `e2a953f1…`, сборка `neoforge/feudal/build_nf.py`): `javac --release 21` — 0 ошибок.
 - Класи початку плагіна, які перенесені як є: `Model`, `ContractTerms`, `ContractBook`, `LocalText` (без Bukkit: каталог `assets/empirecraft_feudal/lang/{en,ru}.json`, 3 317 рядків).
 - Новий шар даних `FeudalContracts extends SavedData` замінює H2-SQL: договір, ревізії (`Revision` з автором і часом), статуси `DRAFT/NOTICE/ACTIVE/ENDED`, підписи обох сторін; серіалізація — NBT у `overworld.getDataStorage()`.
 - Команди: `/feudal contract list|show <id> [rev]|book <id>|draft <місто-сюзерен>|set <id> <поле> <значення>|sign <id>|end <id>`; підписує лише голова міста або прийнятий спадкоємець, сторони — міста з `townyforge`.
@@ -516,7 +516,6 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 | блок | файлів | що треба |
 |---|---|---|
 | обмінний відділ валюти (FX-курси, аукціони валюти) | ~10 | похідні від ринків: стакан, лоти, комісії |
-| флот і кораблі | 6 | реєстрація кораблів на Sable замість Towny |
 | армія (набір, політика, найманці) | 6 | `Recruit*Guard` → `towny-recruits` |
 | меню міст, скіни, іконки | 6 | Bukkit inventory → Minecraft menu |
 | Discord-бот | 3 | зовнішній сервіс, лишається поза модом |
