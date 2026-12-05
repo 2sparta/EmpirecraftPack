@@ -295,3 +295,13 @@ Fabulous знижується до Fancy, щоб листя не стало не
 `neoforge.mods.toml`. Дистанція, частинки, звук, ввід і HUD не змінюються.
 Проверено: `build.py potato` → PASS; `verify_pack.py` → `PACK_VERIFY_PASS`; `verify_config.py` →
 `CONFIG_KEYS_PASS files=6`. В грі не перевірялося.
+
+## Арморі (armory), у роботі 05.12.2026
+
+Перенос `armory` на NeoForge 21.1 почато в `/tmp/rev/Empirecraft/neoforge/armory`: імпорти
+переведено на `net.neoforged`, реєстри — на `DeferredHolder`/`Registries`, мережа — на
+`RegisterPayloadHandlersEvent` + `CustomPacketPayload` з `VAR_INT` (кнопки меню більше не
+обмежені байтом), `Parts` переписано з NBT на `CUSTOM_DATA` (даних `AttachCapabilitiesEvent`
+і heat-капабіліті в 1.21 немає; тепло TFC тепер задається даними). Компіляція: було 246 помилок,
+стало 133; лишились `WorkshopEntity` (ItemHandler save/load, 39),
+`AssemblyRecipe` (Recipe/MapCodec, 26) і `RestyleRecipes` (16). Jar ще не збирається.
