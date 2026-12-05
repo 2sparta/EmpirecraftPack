@@ -324,3 +324,15 @@ Jar ще не збирається.
 `GunsmithManual` кличе його рефлексією. TFC-тепло деталей не підключено: у 1.21 воно задається
 даними на предмет. Перевірено: `build.py armory` → PASS; `verify_pack.py` → `PACK_VERIFY_PASS`;
 `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В грі не перевірялося.
+
+## forging-balance 1.2.1 → `empirecraft-forging-1.2.1.jar`
+
+Порт завершено 2026-12-05. 23 джерела, 0 помилок компіляції, sha256 `bde1dee540b5e213107c498a3d79fb2fb7d53d910a020229407612ecc61e0bf4`.
+
+- SRG-імена 1.20.1 перекладено в mojmap 1.21.1 через з'єднання `mcp_config-1.20.1-mappings-merged.txt` (obf→srg, дескриптори обфусційовані) з `server-1.20.1-mappings.txt` (mojmap↔obf); таблиця `48 063` записи.
+- Дані предметів тепер у `DataComponents.CUSTOM_DATA` (`Nbt`), `ItemStack` більше не має `setItem`: `EquipmentContent.clean` повертає новий стек, виклики через `slot.set`/`setItemSlot`.
+- Події: `LivingDamageEvent.Pre` (`setNewDamage`), `BuildCreativeModeTabContentsEvent` (`getParentEntries`/`remove`), `PlayerTickEvent.Post`, `MobEffectEvent.Applicable.Result.DO_NOT_APPLY`.
+- `EquipmentQuality.apply` бере слота з `ItemAttributeModifiers.Entry.slot()` — в 1.21 у події немає `getSlotType()`.
+- Рецепти `overgeared:forging` вирізані, бо мода `overgeared` у паку немає; смуги `overgeared:steel_plate` замінено на `tfc:metal/sheet/steel`. `empirecraft_casting:matchlock` ще не існує — рецепт замка стане доступним після порту `casting`.
+- Клендарні міксини (`ArquebusPowderMixin`, `GunNameMixin`) перенацілені на `BuiltInRegistries.ITEM.get(...)`.
+- Перевірки: `build.py forging` → PASS; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
