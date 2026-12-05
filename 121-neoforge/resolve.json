@@ -549,7 +549,7 @@
     ]
   },
   {
-    "jar": "downedstate-1.0.0.jar",
+    "jar": "downedstate-neoforge-1.21.1-1.0.0.jar",
     "key": "downedstate",
     "modrinth": null,
     "curseforge": "downedstate",
@@ -559,12 +559,13 @@
     "cf_count": 0,
     "cf_latest": "downedstate-1.0.0.jar",
     "cf_latest_versions": [
+      "NeoForge",
+      "1.21.1",
       "Client",
-      "1.20.1",
-      "Forge",
       "Server"
     ],
-    "note": "\u0437\u0430\u043c\u0435\u043d\u044f\u0435\u0442 knockedback"
+    "note": "MIT, NeoForge 21.1, 1.21.1: \u0441\u0442\u0430\u043d \u00ab\u0437\u0431\u0438\u0442\u0438\u0439\u00bb, \u043f\u043e\u0432\u0437\u0430\u043d\u043d\u044f, \u0442\u0430\u0439\u043c\u0435\u0440 \u043a\u0440\u043e\u0432\u043e\u0442\u0435\u0447\u0456, \u0437\u0434\u0430\u0442\u0438\u0441\u044f, \u043a\u043e\u043e\u043f-\u0440\u0435\u0432\u0430\u0439\u0432 \u0456 \u0442\u0430\u043a\u0442\u0438\u0447\u043d\u0435 \u0432\u043e\u043b\u043e\u0447\u0456\u043d\u043d\u044f. \u0417\u0430\u043c\u0456\u043d\u044e\u0454 bleedout: \u043e\u0431\u0438\u0434\u0432\u0430 \u043f\u0435\u0440\u0435\u0445\u043e\u043f\u043b\u044e\u044e\u0442\u044c LivingDeathEvent \u0456 \u0440\u0435\u0432\u0430\u0439\u0432, \u0440\u0430\u0437\u043e\u043c \u043f\u0440\u0430\u0446\u044e\u0432\u0430\u0442\u0438 \u043d\u0435 \u043c\u043e\u0436\u0443\u0442\u044c.",
+    "sha256": "8c2e8b771a1ac12b9e8e6cf01da8c637d1031a3a2753389ad584dbca71370c3f"
   },
   {
     "jar": "DragNs_Livestock_Overhaul-1.20.1-3.9.4.jar",
@@ -801,7 +802,7 @@
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "note": "Феодальний плагін: договори, гільдії із замовленнями, валюта на золотому резерві, ринки з аукціонами й ярмарками, валютна біржа з графіками, флот на Sable, правила війни (ArmyPolicy: союз/васал/спільне володіння й пакт про ненапад блокують PvP, війна дозволяє; /army check|wars|rules). Ще не перенесено: книга заявок і лоти валюти, етапи й рейтинги замовлень, загони рекрутів, казначейство армії, меню, Discord",
+    "note": "\u0424\u0435\u043e\u0434\u0430\u043b\u044c\u043d\u0438\u0439 \u043f\u043b\u0430\u0433\u0456\u043d: \u0434\u043e\u0433\u043e\u0432\u043e\u0440\u0438, \u0433\u0456\u043b\u044c\u0434\u0456\u0457 \u0456\u0437 \u0437\u0430\u043c\u043e\u0432\u043b\u0435\u043d\u043d\u044f\u043c\u0438, \u0432\u0430\u043b\u044e\u0442\u0430 \u043d\u0430 \u0437\u043e\u043b\u043e\u0442\u043e\u043c\u0443 \u0440\u0435\u0437\u0435\u0440\u0432\u0456, \u0440\u0438\u043d\u043a\u0438 \u0437 \u0430\u0443\u043a\u0446\u0456\u043e\u043d\u0430\u043c\u0438 \u0439 \u044f\u0440\u043c\u0430\u0440\u043a\u0430\u043c\u0438, \u0432\u0430\u043b\u044e\u0442\u043d\u0430 \u0431\u0456\u0440\u0436\u0430 \u0437 \u0433\u0440\u0430\u0444\u0456\u043a\u0430\u043c\u0438, \u0444\u043b\u043e\u0442 \u043d\u0430 Sable, \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u0432\u0456\u0439\u043d\u0438 (ArmyPolicy: \u0441\u043e\u044e\u0437/\u0432\u0430\u0441\u0430\u043b/\u0441\u043f\u0456\u043b\u044c\u043d\u0435 \u0432\u043e\u043b\u043e\u0434\u0456\u043d\u043d\u044f \u0439 \u043f\u0430\u043a\u0442 \u043f\u0440\u043e \u043d\u0435\u043d\u0430\u043f\u0430\u0434 \u0431\u043b\u043e\u043a\u0443\u044e\u0442\u044c PvP, \u0432\u0456\u0439\u043d\u0430 \u0434\u043e\u0437\u0432\u043e\u043b\u044f\u0454; /army check|wars|rules). \u0429\u0435 \u043d\u0435 \u043f\u0435\u0440\u0435\u043d\u0435\u0441\u0435\u043d\u043e: \u043a\u043d\u0438\u0433\u0430 \u0437\u0430\u044f\u0432\u043e\u043a \u0456 \u043b\u043e\u0442\u0438 \u0432\u0430\u043b\u044e\u0442\u0438, \u0435\u0442\u0430\u043f\u0438 \u0439 \u0440\u0435\u0439\u0442\u0438\u043d\u0433\u0438 \u0437\u0430\u043c\u043e\u0432\u043b\u0435\u043d\u044c, \u0437\u0430\u0433\u043e\u043d\u0438 \u0440\u0435\u043a\u0440\u0443\u0442\u0456\u0432, \u043a\u0430\u0437\u043d\u0430\u0447\u0435\u0439\u0441\u0442\u0432\u043e \u0430\u0440\u043c\u0456\u0457, \u043c\u0435\u043d\u044e, Discord",
     "sha256": "62a64cc8c334c9d640c43326db1813f459e453625d3f7f5241500ab37acbe5a0"
   },
   {
@@ -1000,7 +1001,7 @@
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "note": "аддон до siegeworks на NeoForge 21.1: TownyGate тепер читає претензії з empirecraft-towns (TownyForge.isClaimed/atWarWith), бомби й уламки не проходять крізь чужі клейми, лагоджений кеш драбин; JEI-плагін і blueprint-дані перенесені, overgeared:* замінено на tfc:metal/ingot|sheet/steel, рецепт бочки переписано на crafting_shaped",
+    "note": "\u0430\u0434\u0434\u043e\u043d \u0434\u043e siegeworks \u043d\u0430 NeoForge 21.1: TownyGate \u0442\u0435\u043f\u0435\u0440 \u0447\u0438\u0442\u0430\u0454 \u043f\u0440\u0435\u0442\u0435\u043d\u0437\u0456\u0457 \u0437 empirecraft-towns (TownyForge.isClaimed/atWarWith), \u0431\u043e\u043c\u0431\u0438 \u0439 \u0443\u043b\u0430\u043c\u043a\u0438 \u043d\u0435 \u043f\u0440\u043e\u0445\u043e\u0434\u044f\u0442\u044c \u043a\u0440\u0456\u0437\u044c \u0447\u0443\u0436\u0456 \u043a\u043b\u0435\u0439\u043c\u0438, \u043b\u0430\u0433\u043e\u0434\u0436\u0435\u043d\u0438\u0439 \u043a\u0435\u0448 \u0434\u0440\u0430\u0431\u0438\u043d; JEI-\u043f\u043b\u0430\u0433\u0456\u043d \u0456 blueprint-\u0434\u0430\u043d\u0456 \u043f\u0435\u0440\u0435\u043d\u0435\u0441\u0435\u043d\u0456, overgeared:* \u0437\u0430\u043c\u0456\u043d\u0435\u043d\u043e \u043d\u0430 tfc:metal/ingot|sheet/steel, \u0440\u0435\u0446\u0435\u043f\u0442 \u0431\u043e\u0447\u043a\u0438 \u043f\u0435\u0440\u0435\u043f\u0438\u0441\u0430\u043d\u043e \u043d\u0430 crafting_shaped",
     "sha256": "3157a6eb6118e5bc35b0c37408fd90b736ac9fd202feb5d65f17f08585763c66"
   },
   {
@@ -2304,7 +2305,7 @@
     "modrinth": null,
     "curseforge": null,
     "sha256": "3289afd8bc5908316dcdf4d4c32416904c535b55130b091df98a111c307a8a1b",
-    "note": "порт Towny Recruits 1.5.0 на NeoForge 21.1: мережа на CustomPacketPayload/RegisterPayloadHandlersEvent, SavedData з HolderLookup.Provider, банер-патерни через DataComponents.BANNER_PATTERNS, заряд арбалета через CHARGED_PROJECTILES, EntityEvent.Size під 1.21, JourneyMap API 2.0; Supplementaries i medieval_boomsticks прибрано (бомби-заглушка)"
+    "note": "\u043f\u043e\u0440\u0442 Towny Recruits 1.5.0 \u043d\u0430 NeoForge 21.1: \u043c\u0435\u0440\u0435\u0436\u0430 \u043d\u0430 CustomPacketPayload/RegisterPayloadHandlersEvent, SavedData \u0437 HolderLookup.Provider, \u0431\u0430\u043d\u0435\u0440-\u043f\u0430\u0442\u0435\u0440\u043d\u0438 \u0447\u0435\u0440\u0435\u0437 DataComponents.BANNER_PATTERNS, \u0437\u0430\u0440\u044f\u0434 \u0430\u0440\u0431\u0430\u043b\u0435\u0442\u0430 \u0447\u0435\u0440\u0435\u0437 CHARGED_PROJECTILES, EntityEvent.Size \u043f\u0456\u0434 1.21, JourneyMap API 2.0; Supplementaries i medieval_boomsticks \u043f\u0440\u0438\u0431\u0440\u0430\u043d\u043e (\u0431\u043e\u043c\u0431\u0438-\u0437\u0430\u0433\u043b\u0443\u0448\u043a\u0430)"
   },
   {
     "jar": "TreeChop-1.20.1-forge-0.19.0-fixed.jar",
