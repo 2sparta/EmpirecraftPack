@@ -2388,5 +2388,14 @@
     "resolution": "OWN_PORT",
     "note": "порт tfc-integration 1.0.11 на NeoForge 21.1/TFC 4.2.16: капабилити чанка → AttachmentType, GlobalLootModifier на MapCodec, ItemStack.parseOptional, почви через SoilBlockType.Variant (порядки ґрунтів 1.21), Fertilizer з net.dries007.tfc.util.data, capability жорна через RegisterCapabilitiesEvent; прибрані міксини під відсутні API (Drinkable/Glass/Farmland/Nest/Calendar, naturalist-ведмеді)",
     "sha256": "6faa623607824da4076b019329f19d8954beb9f14e7da4c3db6160423e6e0319"
+  },
+  {
+    "jar": "empirecraft-interactions-1.2.0.jar",
+    "key": "gameplay-interactions",
+    "kind": "own",
+    "resolution": "OWN_PORT",
+    "modrinth": null,
+    "curseforge": null,
+    "sha256": "5a39ffc0d2dc264a56914d5012e4d784ad2ee8220b93a54dbd7f660bf29ebb56"
   }
 ]

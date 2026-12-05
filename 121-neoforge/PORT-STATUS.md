@@ -376,3 +376,14 @@ Jar ще не збирається.
 - Ресурси: `port_resources.py` ганяє старі генератори по 1.20-паку і перекладає результат на 1.21 — `recipe/`, `loot_table/`, `advancement/`, `tags/item|block|fluid`, `data/forge/` → `data/c/`, `forge:` → `c:`; `blueprint_tooltypes` прибрано.
 - Вирізано 102 файли, що посилалися на `overgeared` або моди, яких немає в паку (`createbigcannons`, `magistuarmory`, `epic_knights__japanese_armory`, `sulfur_gunpowder` тощо). `ArmorItem` замість зниклого `HorseArmorItem` у `FoodPolicy`.
 - Перевірки: `build.py casting` → PASS (у т.ч. з чистого `cp -r casting/src`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
+## gameplay-interactions → `empirecraft-interactions-1.2.0.jar` 1.2.0
+
+NeoForge 21.1, 24 джерела, 0 помилок, sha256 `5a39ffc0…` (чиста перезбірка з `gameplay-interactions/src`).
+
+- `Glassware` переписано: `Capabilities.FluidHandler.ITEM` замість TFC-капабіліті, «кип'яченість» зберігається в `minecraft:custom_data` пляшки (у 1.21 немає NBT на `FluidStack`), `FluidStack` будується з `getFluidHolder()` + `getComponentsPatch()`.
+- `BoilGlassWaterRecipe` — власний `Recipe<SingleRecipeInput>` з `MapCodec`/`StreamCodec`, знятими з `RecipeSerializer.SMELTING_RECIPE`; тип лишається `minecraft:smelting`.
+- Farmer's Respite 3.0.1: пакет `com.farmersrespite`, `getAllRecipesFor` повертає `RecipeHolder`, тому сервування береться через `holder.value()`.
+- Вилучено `TableAccess`, `TableOwnershipMixin`, `AnimalThreats`, `AnimalFamiliarity`: у паку немає `empirecraft_claim_guard` і `empirecraft_fauna`. Разом з ними пішли правила агресії тварин і перевірка власника столу — це треба буде повернути, якщо ці моди з'являться.
+- Ресурси: `recipes/` → `recipe/`, результат як `{"id":…}`, `tags/fluids` → `tags/fluid`, `pack_format 34`, `neoforge.mods.toml` (mctabletop, magistuarmory, axiomata, tfc, farmersrespite, legendarysurvivaloverhaul).
+- Перевірки: `build.py interactions` → PASS з чистого дерева; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS. У грі не перевірялося.

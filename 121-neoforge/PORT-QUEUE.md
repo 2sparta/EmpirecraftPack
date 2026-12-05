@@ -147,7 +147,7 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 | `siegeworks` | 9 (29 java) | незалежний, але великий: патч `siegeworks` 1.21.1 (у пакі) |
 | `create-posters` | 26 | наш мод, ліцензія наша; залежить від Create (у пакі), постери/штампи як дані |
 | `casting` | 22 | **портовано** (`empirecraft-casting-1.4.0.jar`, sha256 `a35aa498…`): 20 джерел, `DeferredRegister`/`Registries`, `IMold`+`HeatCapability` з `component.*`, ресурси перегенеровано під `pack_format 34`; рецепти/теги `overgeared` та відсутніх у паку модів вирізано |
-| `gameplay-interactions` | 28 | незалежний, але SRG-важкий; дрібні взаємодії |
+| `gameplay-interactions` | 24 | **портовано** (`empirecraft-interactions-1.2.0.jar`, sha256 `5a39ffc0…`): без `claim_guard`/`fauna` | незалежний, але SRG-важкий; дрібні взаємодії |
 | `pack-fixes` | 23 | останнім: збірка дрібних фіксів, залежить від більшості інших |
 | `spawn-native` | 4 | **не потрібен**: тримався на `MissingMappingsEvent`, якого в NeoForge 1.21.1 немає |
 | `horse-genetics` | 5 | **знято з черги рішенням власника** — не переносимо |
@@ -181,7 +181,7 @@ Sable + Create Aeronautics), `overgeared-trim` і сам `overgeared` (від н
 
 | мод | файлів | нотатка |
 |---|---|---|
-| `gameplay-interactions` | 28 | дрібні взаємодії |
+| `gameplay-interactions` | 24 | **портовано** (`empirecraft-interactions-1.2.0.jar`, sha256 `5a39ffc0…`): без `claim_guard`/`fauna` | дрібні взаємодії |
 | `create-posters` | 26 | наш мод; постери Create |
 | `casting` | 22 | **портовано** (`empirecraft-casting-1.4.0.jar`, sha256 `a35aa498…`): лиття, форми, метали; рецепт замка в `forging` тепер розблокований |
 | `pack-fixes` | 23 | збірка дрібних фіксів, останнім |
