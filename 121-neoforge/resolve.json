@@ -2323,7 +2323,7 @@
     "curseforge": null,
     "resolution": "OWN_PORT",
     "note": "перенос Bukkit-плагина bridge/empirecraft_townymap на NeoForge 21.1: JourneyMap API 2.0 (Context в client.display, OverlayShapeProps-рекорд), TFC Climate.getAverageRainfall и ICalendar.getAbsoluteCalendarMonthOfYear, Sable вместо Valkyrien Skies (SubLevel по UUID), payload-сеть NeoForge, NBT через NbtAccounter/DataComponents, миксины ChatPlus без refmap",
-    "sha256": "66bb540033375b162f4ef5bcce94f16289759aae3f92421217bdf05539e7cb97"
+    "sha256": "710307440e2ba4560f795e0fe965de8e30ab81cac5fb94aac5c09aaffe9bb44e"
   },
   {
     "jar": "empirecraft-town-menus-3.0.0.jar",
@@ -2342,7 +2342,7 @@
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "note": "замена Towny-плагина на мод: міста, нації, клейми по чанках, захист лома/ставки/використання, /town і /nation, торговий центр; SavedData у світі, JSON-снапшот для карті (integrationSnapshot) і feudal-шар (естейти KINGDOM/BARONY, точки capital/trade, id t:/n:); публічний API для інших модів: townAt/isClaimed/mayBuild(level,pos,uuid)",
-    "sha256": "df2717ea88261c0d8e197484e1006e4bc551c0e08cf7c9942c5528c7b37cd0d4"
+    "note": "замена Towny-плагина на мод: міста, нації, клейми по чанках, захист лома/ставки/використання, /town і /nation, торговий центр; SavedData у світі, JSON-снапшот для карті (integrationSnapshot) і feudal-шар; публічний API townAt/isClaimed/mayBuild; нативна економіка (Markets/EconomyStore): золотий резерв, ЗО/ЗГ, обмін з 2% комісією, внесок і погашення злитками",
+    "sha256": "f269bfce82fe8a3c37e4945ae4c26962b584f8f59e79113ca2c319a9088427ce"
   }
 ]
