@@ -24,7 +24,8 @@ Towny — це Bukkit-плагін, а пак — чистий NeoForge. Том�
 
 | система | Bukkit-файлів | статус |
 |---|---|---|
-| `feudal` (126 файлів) | 50 | **міста/нації/клейми/податки/васалітет/валюта/дипломатія/спадкування/союзи/титули/ранги/провізія/рада/замовлення/облігації** в `townyforge`; армії — ні |
+| `feudal` (126 файлів) | 50 | **міста/нації/клейми/податки/васалітет/валюта/дипломатія/спадкування/союзи/титули/ранги/провізія/рада/замовлення/облігації** в `townyforge`; **договори** — `empirecraft-feudal-1.0.0.jar` (`/feudal contract …`, SavedData замість H2); армії — ні |
+| `feudal` — лишилось | — | ринки/аукціони/ярмарки (`Market*`, `Auction*`, `Fairs`, `Charts` — SQL), валюта (`Currency*`, `TradeCurrencies`, `GoldInventoryBridge`), гільдії (`Guild*`), флот/кораблі (`Fleet*`, `Ship*`), армія (`Army*`, `Recruit*Guard`), меню (`TownMenu*`, `MenuSkin`/`MenuIcons`), Discord (`DiscordBot`) |
 | `towny-recruits` (116) | 8 + Towny API | **перенесено**: `townyrecruits-1.5.0-empirecraft.1.jar`; місто наймає загін через `TownyForge.integrationSnapshot()`, зв'язка `instanceof TownyAccess` замінена на снапшот |
 | `claim-guard` (27) | 12 + Towny API | **перекрито** `townyforge`: лом, ставка, використання блока в чужому чанку |
 | `chat-channels` (10) | 1 | плагін ChatPlus, не переноситься |
