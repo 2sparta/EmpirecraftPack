@@ -2236,10 +2236,10 @@
     "jar": "empirecraft-content-policy-1.2.0.jar",
     "key": "Empirecraft Content Policy",
     "kind": "own",
-    "note": "Запрет постановки/открытия/спавна лишних блоков и мобов; замены предметов не нужны — мир новый",
+    "note": "1.21.1: recipe blockers use neoforge:conditions/neoforge:false, c: tags, biome modifiers under neoforge/",
     "mr_status": "NONE",
     "cf_status": "NONE",
-    "sha256": "d8d59ffb3180eff0cda415ec43c3edbb5f64e3fa305ecce1210b92bcdccb5285"
+    "sha256": "974a84fa5aba3fff4246c2e4f6e97096e1ae63f464b37074bc1be13c940b5cbc"
   },
   {
     "jar": "empirecraft-content-trim-1.1.0.jar",
