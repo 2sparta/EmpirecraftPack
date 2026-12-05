@@ -445,3 +445,9 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - Сумісність із `immersive_jewelry`: `nbt` у результаті → `components.minecraft:custom_data.immersive_jewelry` (`Metal: forge:silver`, `Fallback: 1`), id металів лишились `forge:*` — так їх читає портований `immersive_jewelry`.
 - Міксин `LeatherStockMixin` (LeatherData.get) тепер дивиться на конвенційний `c:leather` замість неіснуючого `empirecraft_immersive:finished_leather` — у 1.20.1-версії цей тег теж ніде не був оголошений, тобто гілка була мертва.
 - `neoforge.mods.toml`: required `immersive_tanning`, optional `immersive_jewelry` і `tfc`.
+
+### Starcatcher вилучено з паку
+
+- `mods/starcatcher-4.4-NEOFORGE-1.21.1.jar` і `mods/empirecraft-civic-1.1.0.jar` (civic — це лише рибальські турніри на API Starcatcher: `CivicEvents` + `TournamentCatchMixin`, обидва класи залежали від `starcatcher`) більше не входять до збірки.
+- `resolve.json`: записи `starcatcher` (базовий і `starcatcher_delight`), а також `empirecraft-civic-1.1.0.jar` видалені.
+- `client/EmpireCraft-Translations-1.0.0-neoforge.zip`: прибрано `assets/starcatcher/lang/ru_ru.json` (57 файлів лишилось).

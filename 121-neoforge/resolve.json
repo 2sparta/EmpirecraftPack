@@ -1872,42 +1872,6 @@
     "cf_status": "NONE"
   },
   {
-    "jar": "starcatcher-3.3.10-FORGE-1.20.1.jar",
-    "key": "starcatcher",
-    "modrinth": "starcatcher",
-    "curseforge": "starcatcher",
-    "kind": "third",
-    "mr_version": "4.4-NEOFORGE-1.21.1",
-    "mr_file": "starcatcher-4.4-NEOFORGE-1.21.1.jar",
-    "mr_url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/RUmcTvmP/starcatcher-4.4-NEOFORGE-1.21.1.jar",
-    "mr_deps": [
-      "L95W3cqk",
-      "niDbB1Li",
-      "K0NYarUG"
-    ],
-    "mr_status": "OK",
-    "cf_status": "OK",
-    "cf_file": "starcatcher-4.4-NEOFORGE-1.21.1.jar"
-  },
-  {
-    "jar": "starcatcher_delight-3.2.1-FORGE-1.20.1.jar",
-    "key": "starcatcher",
-    "modrinth": "starcatcher",
-    "curseforge": "starcatcher",
-    "kind": "third",
-    "mr_version": "4.4-NEOFORGE-1.21.1",
-    "mr_file": "starcatcher-4.4-NEOFORGE-1.21.1.jar",
-    "mr_url": "https://cdn.modrinth.com/data/h2jXvxNR/versions/RUmcTvmP/starcatcher-4.4-NEOFORGE-1.21.1.jar",
-    "mr_deps": [
-      "L95W3cqk",
-      "niDbB1Li",
-      "K0NYarUG"
-    ],
-    "mr_status": "OK",
-    "cf_status": "OK",
-    "cf_file": "starcatcher-4.4-NEOFORGE-1.21.1.jar"
-  },
-  {
     "jar": "structure_layout_optimizer-forge-1.0.11.jar",
     "key": "structure_layout_optimizer",
     "modrinth": "structure-layout-optimizer",
@@ -2298,14 +2262,6 @@
     "key": "Empirecraft Provenance",
     "kind": "own",
     "note": "Происхождение предмета в тултипе (кто скрафтил/где добыт)",
-    "mr_status": "NONE",
-    "cf_status": "NONE"
-  },
-  {
-    "jar": "empirecraft-civic-1.1.0.jar",
-    "key": "Empirecraft Civic Fishing",
-    "kind": "own",
-    "note": "Результаты городских рыболовных турниров уходят в серверный мост; нужен starcatcher",
     "mr_status": "NONE",
     "cf_status": "NONE"
   },
