@@ -355,3 +355,12 @@ Jar ще не збирається.
 - Прибрано те, чого 1.21 вже не має: `DrinkableMixin` (Drinkable став записом без thirst, LSO тримає воду в attachment), `GlassPowderMixin` (GlassOperation → дані), `FarmlandMixin` (`IPlantable`/`getHydration` зникли), `Agriculture` (ua.empirecraft.calendar), `RegionalSoils`/`NaturalMaterials` (ua.empirecraft.earth), `BearAppearance` (у naturalist 2.0.7 медведів немає), `ChickenMixin`/`EquineConceptionMixin`/`NestMixin` (немає dragnlivestock/equine), `CalendarAccess`, дані `paleolithic_pigments`.
 - Цілі міксинів звірені `javap`: `QuernBlockEntity.getRotationAngle/Speed/isConnectedToNetwork`, `FarmlandBlockEntity`, `BlockEntityType.isValid`, `ServerLevel.tickChunk`, `RecipeManager.apply(Map,ResourceManager,ProfilerFiller)`, `RiceBlock.mayPlaceOn`, LSO `TerraFirmaCraftUtil.shouldUseTerraFirmaCraftTemp`/`TerraFirmaCraftModifier.getWorldInfluence`.
 - Verification: `build.py tfc` → PASS (обидва шляхи); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
+## Прибирання overgeared (2026-12-05)
+
+`overgeared` більше не використовується: роль перебрала `immersive_smithing`.
+
+- `forging`: знято набір `STEEL_ARMOR`, стріли `overgeared:*`, гілки рецептів `overgeared:item_to_tooltype`/`overgeared:fletching`, чотири вбудовані рецепти `overgeared:forging` (вони ж ламали перезавантаження рецептів, бо ресурсів у jar уже не було); ключі локалізації `*.overgeared.*` → `*.empirecraft.*`. Jar sha256 `838dbf32…`.
+- `tfc-integration`: `RecipePolicy` більше не знає типів `overgeared:cast_*`/`rock_knapping`, `LegacyMolds` — сталеві/мідні злитки TFC. Jar sha256 `56cd1804…`.
+- Guard-тести 1.20.1 (`EquipmentRulesTest`, `ForgingMixinTest`) видалені: вони фіксували саме overgeared-поведінку, якої більше немає.
+- Перевірки: `build.py forging`/`build.py tfc` → PASS; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6.

@@ -2366,8 +2366,8 @@
   "modrinth": null,
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "note": "порт forging-balance 1.2.1 на NeoForge 21.1: SRG→mojmap по merged-маппінгах 1.20.1, дані в CUSTOM_DATA, DeferredHolder/Registries, LivingDamageEvent.Pre, BuildCreativeModeTabContentsEvent, MobEffectEvent.Applicable.Result, самородки overgeared → tfc:metal/sheet/steel (overgeared у паку немає), рецепти overgeared:forging вирізаны, pack_format 34, neoforge.mods.toml",
-  "sha256": "8705bf0d7a08c4ff17e1dd9d32473ece2dba2c93be961744e1d01425325e6d33"
+  "note": "порт forging-balance 1.2.1 на NeoForge 21.1: SRG→mojmap, CUSTOM_DATA замість тегів, DeferredHolder/Registries, LivingDamageEvent.Pre, BuildCreativeModeTabContentsEvent, MobEffectEvent.Applicable.Result; overgeared прибрано повністю — його роль на immersive_smithing (сталеві листи tfc:metal/sheet/steel, maximilian через immersive_smithing:smithing proto-рецепти); pack_format 34, neoforge.mods.toml",
+  "sha256": "838dbf3278d30a3e2743a8e894cfc61b8a4a549845fb05ca021002a3c4d9636c"
  },
  {
   "jar": "empirecraft-chinese-1.0.0.jar",
@@ -2387,6 +2387,6 @@
   "curseforge": null,
   "resolution": "OWN_PORT",
   "note": "порт tfc-integration 1.0.11 на NeoForge 21.1/TFC 4.2.16: капабилити чанка → AttachmentType, GlobalLootModifier на MapCodec, ItemStack.parseOptional, почви через SoilBlockType.Variant (порядки ґрунтів 1.21), Fertilizer з net.dries007.tfc.util.data, capability жорна через RegisterCapabilitiesEvent; прибрані міксини під відсутні API (Drinkable/Glass/Farmland/Nest/Calendar, naturalist-ведмеді)",
-  "sha256": "ca5e76ccc9157ba402ffaa01765e31fd737feff6e68539a3e5725fe8aa21c9ae"
+  "sha256": "56cd1804ebea1abe657486d673d84b8dbf37f90b9879bad1cb817e2229ed3c1c"
  }
 ]

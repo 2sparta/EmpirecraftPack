@@ -150,7 +150,7 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 | `gameplay-interactions` | 28 | незалежний, але SRG-важкий; дрібні взаємодії |
 | `pack-fixes` | 23 | останнім: збірка дрібних фіксів, залежить від більшості інших |
 | `spawn-native` | 4 | **не потрібен**: тримався на `MissingMappingsEvent`, якого в NeoForge 1.21.1 немає |
-| `horse-genetics` | 5 | **заблоковано**: немає `dragnlivestock` у пакі — спершу вирішити, чи мод узагалі потрібен |
+| `horse-genetics` | 5 | **знято з черги рішенням власника** — не переносимо |
 | `create-posters`, `chinese-weapons` | — | ліцензії перевірено: `create-posters` — власний мод, `chinese-weapons` — BSD-3 |
 
 **Черговість:** ~~`armory`~~ (готово) → `forging-balance` → `tfc-integration` (розблоковують 4 моди) →
@@ -160,7 +160,7 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 ## Свідомо не переносимо
 
 `knockedback` (замінено `DownedState`), `sails`, `ship-physics`, `ship-cannons` (замінено
-Sable + Create Aeronautics), `overgeared-trim` (немає мода `overgeared` у пакеті),
+Sable + Create Aeronautics), `overgeared-trim` і сам `overgeared` (від нього відмовилися; роль перебрала `immersive_smithing`), `horse-genetics`,
 `spawn-native` (API `MissingMappingsEvent` відсутнє в 1.21.1).
 
 ## chinese-weapons → `empirecraft-chinese-1.0.0.jar` (BSD-3)
@@ -168,3 +168,38 @@ Sable + Create Aeronautics), `overgeared-trim` (немає мода `overgeared`
 - Портовано адаптерний шар (7 джерел, mixin-цілі звірені `javap` з `empirecraft-armory-1.3.1`/`empirecraft-forging-1.2.1`): профілі броні `Profile.of`, види зброї `OttomanCombat.weapon`, `GunsmithRules.profile`, `AssemblyRecipe.convert` (кінська броня зі `Tags.Items.LEATHERS`/`ItemTags.WOOL`/нитки), якість джевелінів, заборона зачарувань на `ItemStack.isEnchantable/isEnchanted/getTagEnchantments`.
 - `HorseArmorItem` у 1.21 відсутній — кінська броня розпізнається за id (`*horse_armor*`).
 - НЕ портовано: ASM-патчер `tools/Patch.java` з 1.20.1 (вимкнення ефектів/умінь апстріму, ремап анімованих предметів, політика ресурсів: вирізання золотої/діамантової броні, ancient gem). Це окрема робота проти байткоду апстріму 1.21.1 — до неї вміння китайської зброї лишаються ввімкненими.
+
+## Що лишилося переносити (оновлено після armory/forging/chinese/tfc-integration)
+
+Готово й стоїть у `mods/`: `armory` 1.3.1, `forging-balance` 1.2.1, `chinese-weapons` 1.0.0,
+`tfc-integration` 1.0.11, `potato-client`, `workshop`, `locks`, `flags`, `flora-rules`, `world-rules`,
+`immersive-smithing`, `content-policy`, `content-trim`, `survival`, `provenance`, `civic`, `menu-art`,
+`handbook`, `towns`, `town-menus`, `townymap`, `wildlife`, `stamina`, `death-screen`, `layered-armor`,
+`block-connections`, `accurate-hitboxes`, `no-end`.
+
+Лишилося (файли Java у джерелі):
+
+| мод | файлів | нотатка |
+|---|---|---|
+| `gameplay-interactions` | 28 | дрібні взаємодії |
+| `create-posters` | 26 | наш мод; постери Create |
+| `casting` | 22 | лиття; розблоковує рецепт замка в `forging` |
+| `pack-fixes` | 23 | збірка дрібних фіксів, останнім |
+| `kitchen-fixes` | 11 | кухня; залежність `tfc-integration` тепер закрита |
+| `steel-lockpicking` | 10 | спершу звірити з портованим `locks`, можливо зайве |
+| `siegeworks` | 9 | патч до однойменного мода |
+| `weaversparadise-integration` | 7 | інтеграція |
+| `drinks-balance` | 3 | напої |
+| `immersive-crafts` | 2 | дрібні рецепти |
+| `ottoman` | 2 | контент османів |
+| `thirtyyearswar-integration` | 2 | інтеграція |
+| `gardentrails-integration`, `trmt-compat` | 1–2 | дрібні |
+
+Поза чергою: `horse-genetics` (знято), `spawn-native` (немає API), `overgeared`/`overgeared-trim`
+(відмовилися).
+
+Стан `overgeared` після прибирання: у `empirecraft-forging-1.2.1.jar` і `empirecraft-tfc-1.0.11.jar`
+не лишилося жодного згадування (0 входжень у джерелах); сталеві листи — `tfc:metal/sheet/steel`,
+maximilian-набори йдуть через `immersive_smithing:smithing` proto-рецепти, ключі локалізації
+перейменовані з `*.overgeared.*` на `*.empirecraft.*`. Guard-тести 1.20.1, що перевіряли саме
+overgeared-рецепти (`EquipmentRulesTest`, `ForgingMixinTest`), видалені разом із поведінкою, яку вони фіксували.
