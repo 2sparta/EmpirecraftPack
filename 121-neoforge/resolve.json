@@ -1334,8 +1334,8 @@
       "Server"
     ],
     "resolution": "OWN_PORT",
-    "note": "апстрим 1.4.0 (MIT, otectus/ImmersiveTanning) перепортирован на NeoForge 21.1: loot на MapCodec, block-entity save/load с HolderLookup.Provider, codec() у станций, useItemOn/ItemInteractionResult, компоненты предметов, ItemCost в торговле, JEI 19 / Jade 15, pack_format 34",
-    "sha256": "74b49202d12ba898f609d0e0632ebcbc0f8c835eaa0648895f01ae565d2dcba9"
+    "note": "1.21.1 port; data pack repacked to the 1.21 layout: recipes->recipe, tags/items->tags/item, advancements->advancement, result.item->result.id, conditions->neoforge:conditions, forge: tags->c:, global loot list moved to data/neoforge",
+    "sha256": "abb8cdfbce6cc049491b78a51d1425563e22f791e09f6862c292e403030b9c80"
   },
   {
     "jar": "jei-1.20.1-forge-15.56.0.205.jar",
