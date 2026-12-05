@@ -2,19 +2,19 @@
   "replace": true,
   "values": [
     {
-      "id": "#forge:ingots",
+      "id": "#c:ingots",
       "required": false
     },
     {
-      "id": "#forge:nuggets",
+      "id": "#c:nuggets",
       "required": false
     },
     {
-      "id": "#forge:gems",
+      "id": "#c:gems",
       "required": false
     },
     {
-      "id": "#forge:obsidian",
+      "id": "#c:obsidian",
       "required": false
     },
     {

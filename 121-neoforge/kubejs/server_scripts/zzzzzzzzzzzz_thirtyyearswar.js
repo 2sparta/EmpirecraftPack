@@ -13,7 +13,7 @@ const EC_TYW_RECIPES = {
         "item": "thirtyyearswar:baroque_apron_skirt"
       },
       "L": {
-        "tag": "forge:leather"
+        "tag": "c:leather"
       },
       "S": {
         "tag": "magistuarmory:leather_strips"
@@ -35,7 +35,7 @@ const EC_TYW_RECIPES = {
         "item": "thirtyyearswar:baroque_breeches"
       },
       "L": {
-        "tag": "forge:leather"
+        "tag": "c:leather"
       },
       "S": {
         "tag": "magistuarmory:leather_strips"
@@ -57,7 +57,7 @@ const EC_TYW_RECIPES = {
         "item": "thirtyyearswar:baroque_riders_breeches"
       },
       "L": {
-        "tag": "forge:leather"
+        "tag": "c:leather"
       },
       "S": {
         "tag": "magistuarmory:leather_strips"
@@ -79,7 +79,7 @@ const EC_TYW_RECIPES = {
         "item": "thirtyyearswar:baroque_skirt"
       },
       "L": {
-        "tag": "forge:leather"
+        "tag": "c:leather"
       },
       "S": {
         "tag": "magistuarmory:leather_strips"
@@ -128,7 +128,7 @@ const EC_TYW_RECIPES = {
         "item": "thirtyyearswar:woollen_cloth"
       },
       "C": {
-        "tag": "forge:leather"
+        "tag": "c:leather"
       }
     }
   },
@@ -189,7 +189,7 @@ const EC_TYW_RECIPES = {
         "item": "thirtyyearswar:baroque_coat"
       },
       "B": {
-        "tag": "forge:leather"
+        "tag": "c:leather"
       }
     }
   },
@@ -210,7 +210,7 @@ const EC_TYW_RECIPES = {
         "item": "thirtyyearswar:baroque_coat"
       },
       "B": {
-        "tag": "forge:leather"
+        "tag": "c:leather"
       }
     }
   },
@@ -230,10 +230,10 @@ const EC_TYW_RECIPES = {
         "item": "thirtyyearswar:baroque_slouch_hat"
       },
       "B": {
-        "tag": "forge:feathers"
+        "tag": "c:feathers"
       },
       "C": {
-        "tag": "forge:dyes/black"
+        "tag": "c:dyes/black"
       }
     }
   },
@@ -715,7 +715,7 @@ const EC_TYW_RECIPES = {
         "item": "thirtyyearswar:baroque_buff_waistcoat"
       },
       "B": {
-        "tag": "forge:dyes/red"
+        "tag": "c:dyes/red"
       }
     }
   },

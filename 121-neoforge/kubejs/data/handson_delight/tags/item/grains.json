@@ -10,7 +10,7 @@
       "required": false
     },
     {
-      "id": "#forge:crops/rice",
+      "id": "#c:crops/rice",
       "required": false
     },
     {
@@ -18,7 +18,7 @@
       "required": false
     },
     {
-      "id": "#forge:grain",
+      "id": "#c:grain",
       "required": false
     },
     {
@@ -26,7 +26,7 @@
       "required": false
     },
     {
-      "id": "#forge:seeds",
+      "id": "#c:seeds",
       "required": false
     },
     {
