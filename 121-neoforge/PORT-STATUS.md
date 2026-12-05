@@ -177,6 +177,10 @@ python3 build.py provenance
 - `reserve-deposit` приймає злитки (`tfc:metal/ingot/gold`, інакше `minecraft:gold_ingot`)
   і карбує монети за поточним курсом; `collect`/`refund` палить монети й видає злитки з резерву.
 
+Васалітет: `Province` (графство/герцогство) з центром і членами, `/realm`, естейт `p:<uuid>`
+у feudal-шарі карти. Не перенесено з `feudal`: спадкування (`RealmService`/`KingdomTree`),
+дипломатія та союзи (`PoliticalUnions`), армії.
+
 Податки міст: `Town.tax`/`treasury` в тому ж `SavedData`, списання раз на календарну добу TFC
 (`Calendars.get(level).getTotalCalendarDays()`), а не за 24000 тиків, команди `/town tax|treasury|withdraw`; податок списується з балансу `ЗО`.
 
