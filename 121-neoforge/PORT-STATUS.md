@@ -435,3 +435,13 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - `chineseweapons-neoforge-1.21.1-1.2.2.2.jar` — `data/minecraft/tags/items/` → `tags/item/`.
 - Скрипт: `neoforge/repack_data_121.py` (працює по місцю, без видалення файлів).
 - Лишилися чужі jar зі старою розкладкою (не наші): FarmersDelight (2), chipped (3), rusticdelight (3), citadel (3, `loot_tables`), epic-knights (11, `magistuarmory/loot_tables`), farmersrespite (19 `advancements`), alexsmobs (33, `data/forge/loot_modifiers`).
+
+### immersive-crafts → `empirecraft-immersive-crafts-1.1.0.jar`
+
+Порт `immersive-crafts` на 1.21.1 (sha256 `20dce30b…`, коміт `12892c8`): 11 рецептів і 14 тегів.
+
+- `recipes/` → `recipe/`, `tags/items` → `tags/item`, `result.item` → `result.id`, `conditions` → `neoforge:conditions`, `forge:`-значення → `c:` (тека `data/forge/tags/items/gems` → `data/c/tags/item/gems`).
+- `magistuarmory:silver_ingot` → `tfc:metal/ingot/silver` (мод magistuarmory в паку немає, срібло — TFC).
+- Сумісність із `immersive_jewelry`: `nbt` у результаті → `components.minecraft:custom_data.immersive_jewelry` (`Metal: forge:silver`, `Fallback: 1`), id металів лишились `forge:*` — так їх читає портований `immersive_jewelry`.
+- Міксин `LeatherStockMixin` (LeatherData.get) тепер дивиться на конвенційний `c:leather` замість неіснуючого `empirecraft_immersive:finished_leather` — у 1.20.1-версії цей тег теж ніде не був оголошений, тобто гілка була мертва.
+- `neoforge.mods.toml`: required `immersive_tanning`, optional `immersive_jewelry` і `tfc`.
