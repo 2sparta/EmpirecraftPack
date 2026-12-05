@@ -141,7 +141,7 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 | `trmt-compat` | 3 | незалежний: `Surfaces` + remembered-трави (mixin/патч у `trmt`, jar у пакі) |
 | `gardentrails-integration` | 1–2 | незалежний: jar-патч `gardentrails-neoforge-1.21.1` (у пакі) — переписати під новий bytecode |
 | `drinks-balance` | 3 | незалежний: jar-патч `letsdo-vinery` (у пакі) — витримка вин під 1.21 |
-| `weaversparadise-integration` | 7 | незалежний: ін'єкція ресурсів у `weaversparadise` (у пакі) |
+| `weaversparadise-integration` | 7 | **дані перенесено** (`port_121.py` → `weaversparadise-1.6.4.1-empirecraft.5.jar`, поставлено поверх `mods/weaversparadise-1.6.4.jar`, sha256 `2d3a29c4…`): 103 рецепти сучасного/прайд-контенту й `dye_core`, лут `chromatic_bloom`, лут-модифікатор `armor_lootbox_modifier`, шпуля з `gardentrails:silk`. **Відкрито:** скомпільована палітра красильні й лляні предмети з `PatchClasses.java` |
 | `thirtyyearswar-integration` | 2 | незалежний: jar-патч `epic-knights-thirty-years-war` (у пакі) + клієнтський aim overlay на 1.21 |
 | `ottoman` | 2 | незалежний: jar-патч `hamzabus_ottoman_mod` 1.0.5 (у пакі), цілі 1.20.1 — переписати |
 | `siegeworks` | 9 (29 java) | незалежний, але великий: патч `siegeworks` 1.21.1 (у пакі) |
