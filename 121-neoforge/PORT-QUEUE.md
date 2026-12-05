@@ -184,9 +184,9 @@ Sable + Create Aeronautics), `overgeared-trim` і сам `overgeared` (від н
 | `gameplay-interactions` | 24 | **портовано** (`empirecraft-interactions-1.2.0.jar`, sha256 `5a39ffc0…`): без `claim_guard`/`fauna` | дрібні взаємодії |
 | `create-posters` | 26 | **портовано** (`create-drafting-posters-1.21.1-1.5.0.jar`, sha256 `96c79182…`): Create 6, payload-мережа | наш мод; постери Create |
 | `casting` | 22 | **портовано** (`empirecraft-casting-1.4.0.jar`, sha256 `a35aa498…`): лиття, форми, метали; рецепт замка в `forging` тепер розблокований |
-| `pack-fixes` | 23 | збірка дрібних фіксів, останнім |
+| `pack-fixes` | 23 | **портовано** (`empirecraft-pack-fixes-1.21.1-1.3.0.jar`, sha256 `514727e8…`): 15 джерел, `neoforge.mods.toml` + `[[mixins]]`, `pack_format 34`; вбудований пак перекладів uk/ru під `builtin/translations` (1341 файл, свій `pack.mcmeta`); флагові рендерери VS/Sable вирізано, `steel_arrow`-правило (overgeared) і `BonemealUse`+2 міксини прибрано, з `ponder-safety.json` вичищено 29 `overgeared:`-id |
 | `kitchen-fixes` | 11 | кухня; залежність `tfc-integration` тепер закрита |
-| `steel-lockpicking` | 10 | спершу звірити з портованим `locks`, можливо зайве |
+| `steel-lockpicking` | 10 | **відкладено**: `locks_reforged` 1.21.1 переписаний (`openedRevision`/`openedPolicyEpoch`, `TryPinResultPayload`, `commitUnlock`/`wearPick`, `LocksNetwork.registerPayloads`) — старий `SimpleChannel`-сеанс не переноситься один-в-один; потрібен окремий прохід. `ClaimPermission` замінюється на `TownyForge.mayBuild(player, level, pos)` з `empirecraft-towns-1.0.0.jar` |
 | `siegeworks` | 9 | патч до однойменного мода |
 | `weaversparadise-integration` | 7 | інтеграція |
 | `drinks-balance` | 3 | напої |
