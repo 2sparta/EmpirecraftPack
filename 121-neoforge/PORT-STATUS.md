@@ -387,3 +387,14 @@ NeoForge 21.1, 24 джерела, 0 помилок, sha256 `5a39ffc0…` (чис
 - Вилучено `TableAccess`, `TableOwnershipMixin`, `AnimalThreats`, `AnimalFamiliarity`: у паку немає `empirecraft_claim_guard` і `empirecraft_fauna`. Разом з ними пішли правила агресії тварин і перевірка власника столу — це треба буде повернути, якщо ці моди з'являться.
 - Ресурси: `recipes/` → `recipe/`, результат як `{"id":…}`, `tags/fluids` → `tags/fluid`, `pack_format 34`, `neoforge.mods.toml` (mctabletop, magistuarmory, axiomata, tfc, farmersrespite, legendarysurvivaloverhaul).
 - Перевірки: `build.py interactions` → PASS з чистого дерева; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS. У грі не перевірялося.
+
+## ottoman → `hamzabus_ottoman_mod-1.0.5-neoforge-1.21.1.jar` (наш патч)
+
+Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a297e2…` (скрипт `/tmp/rev/Empirecraft/neoforge/port_ottoman.py`).
+
+- `SteelAliases.register` тепер повертає `DeferredItem` і створюється через `DeferredItem.createItem`: `steel_ingot` → `tfc:metal/ingot/steel`, `steel_nugget` → `empirecraft_armory:steel_nugget`, `ottoman_shield_blocking` → `hamzabus_ottoman_mod:ottoman_shield`.
+- Патч байткоду перецілено на `DeferredRegister$Items.register` з дескриптором `DeferredItem`; `MissingMappingsEvent` прибрано (у 1.21 його немає).
+- `OttomanShieldItem` — звичайний `ShieldItem` з ремонтом стальним злитком TFC; процедуру `OttomanShieldBlockingItemInInventoryTick` вимкнено.
+- У 1.21 upstream більше не перевизначає `hurtEnemy`/`postHurtEnemy` у `TopuzItem`, тому mace-патч не потрібен.
+- 15 JSON переписано з `hamzabus_ottoman_mod:steel_ingot|steel_nugget|ottoman_shield_blocking` на нові id.
+- Перевірки: `javac` проти NeoForge 21.1 + upstream jar — 0 помилок; `verify_pack.py` → PACK_VERIFY_PASS. У грі не перевірялося.

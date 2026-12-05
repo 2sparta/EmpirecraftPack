@@ -1200,16 +1200,17 @@
     "note": "по решению владельца"
   },
   {
-    "jar": "hamzabus_ottoman_mod-1.0.4-forge-empirecraft.2.jar",
+    "jar": "hamzabus_ottoman_mod-1.0.5-neoforge-1.21.1.jar",
     "key": "hamzabus_ottoman_mod",
     "modrinth": null,
     "curseforge": "hamzabus-ottoman-mod",
     "kind": "third",
     "cf_status": "NONE",
-    "resolution": "OK",
+    "resolution": "PATCHED",
     "mr_file": "hamzabus_ottoman_mod-1.0.5-neoforge-1.21.1.jar",
     "mr_version": "1.0.5",
-    "note": "прислан вручную"
+    "note": "наш ASM-патч поверх 1.0.5: сталь → tfc:metal/ingot/steel / empirecraft_armory:steel_nugget, ottoman_shield_blocking → ottoman_shield, процедура щит-блокінгу вимкнена",
+    "sha256": "e8a297e28c72e64007704ad5391f205c578c1d57172a52164c3a1e72ebb54c16"
   },
   {
     "jar": "handcrafted-forge-1.20.1-3.0.6.jar",
