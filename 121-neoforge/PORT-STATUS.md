@@ -631,3 +631,8 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - Спрощено: замість `ArmyController` з живими юнітами — отряд-реєстр і найманці в ньому, тож бойова сила рахується як голови, а не окремі моби. `MarketAgreements`/`MarketTreaties` не переносились окремо — договори міст уже покриває `ContractBook`, а поставки тепер закриває `MarketLedger`. Пошти, рибальства й закупівель плагіна немає.
 - `verify_pack.py` → `PACK_VERIFY_PASS`, `verify_config.py` → `CONFIG_KEYS_PASS files=6`, `verify_mixins.py` → `MIXINS_PASS configs_entries=2961 problems=0`. У грі не запускалось.
 
+## feudal 1.3.1 — нові механіки в меню міста
+
+Те, що з'явилось у 1.3.0, тепер відкривається і зі скрині міста: на головній сторінці — `Військо` (`/army levy list`) і `Рекрути` (`/recruits list`), на сторінці ринку — `Кредит міста` (`/market loan list`), `Поставки` (`/market deal list`) і `Дошка` (`/market notice list`), на сторінці біржі — `Книга ордерів` (`/fx order list`). Етапи й рейтинги замовлень гільдій уже були в порті (`/guild order stage`, `/guild order rate`), тож у списку «лишилось» їх знято.
+
+
