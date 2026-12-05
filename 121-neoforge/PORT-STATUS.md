@@ -346,7 +346,7 @@ Jar ще не збирається.
 
 ## townforge → `empirecraft-towns-1.1.0.jar` 1.1.0
 
-Внесок у касу міста. У порті було `view` і `withdraw`, а покласти золото було нічим (у плагіні це `/t treasury deposit`).
+Внесок у касу міста. У порті був перегляд каси (`/town treasury`) і `withdraw`, а покласти золото було нічим (у плагіні це `/t treasury deposit`).
 
 - `TownCommands.deposit` — `/town deposit <сума>`: списує ЗО з балансу гравця через `EconomyStore.debit` і додає в `town.treasury`, потім `setDirty()`; перевіряє, що гравець у місті і що в гаманці вистачає.
 - Verification: `build.py townforge` → PASS (13 sources, sha256 `da5f6ce2…`), склад jar (28 файлів) той самий, що в паковому 1.0.0; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
