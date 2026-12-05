@@ -360,7 +360,7 @@ Jar ще не збирається.
 
 `overgeared` більше не використовується: роль перебрала `immersive_smithing`.
 
-- `forging`: знято набір `STEEL_ARMOR`, стріли `overgeared:*`, гілки рецептів `overgeared:item_to_tooltype`/`overgeared:fletching`, чотири вбудовані рецепти `overgeared:forging` (вони ж ламали перезавантаження рецептів, бо ресурсів у jar уже не було); ключі локалізації `*.overgeared.*` → `*.empirecraft.*`. Jar sha256 `838dbf32…`.
-- `tfc-integration`: `RecipePolicy` більше не знає типів `overgeared:cast_*`/`rock_knapping`, `LegacyMolds` — сталеві/мідні злитки TFC. Jar sha256 `56cd1804…`.
+- `forging`: знято набір `STEEL_ARMOR`, стріли `overgeared:*`, гілки рецептів `overgeared:item_to_tooltype`/`overgeared:fletching`, чотири вбудовані рецепти `overgeared:forging` (вони ж ламали перезавантаження рецептів, бо ресурсів у jar уже не було); ключі локалізації `*.overgeared.*` → `*.empirecraft.*`. Jar sha256 `71039f64…`.
+- `tfc-integration`: `RecipePolicy` більше не знає типів `overgeared:cast_*`/`rock_knapping`, `LegacyMolds` — сталеві/мідні злитки TFC. Jar sha256 `6faa6236…`.
 - Guard-тести 1.20.1 (`EquipmentRulesTest`, `ForgingMixinTest`) видалені: вони фіксували саме overgeared-поведінку, якої більше немає.
 - Перевірки: `build.py forging`/`build.py tfc` → PASS; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6.
