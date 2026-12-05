@@ -2257,7 +2257,8 @@
     "kind": "own",
     "note": "Энд отключён: рамка портала не активируется, эндер-предметы убраны",
     "mr_status": "NONE",
-    "cf_status": "NONE"
+    "cf_status": "NONE",
+    "sha256": "31b02f475554789e2a8611ef997ea85362fd1afa8be10791e5a4312bd18fd098"
   },
   {
     "jar": "empirecraft-content-policy-1.2.0.jar",
@@ -2265,7 +2266,8 @@
     "kind": "own",
     "note": "Запрет постановки/открытия/спавна лишних блоков и мобов; замены предметов не нужны — мир новый",
     "mr_status": "NONE",
-    "cf_status": "NONE"
+    "cf_status": "NONE",
+    "sha256": "d8d59ffb3180eff0cda415ec43c3edbb5f64e3fa305ecce1210b92bcdccb5285"
   },
   {
     "jar": "empirecraft-content-trim-1.1.0.jar",
