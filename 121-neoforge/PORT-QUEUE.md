@@ -60,11 +60,13 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 - `ClaimGuard` — `BlockEvent.BreakEvent`, `EntityPlaceEvent`, `PlayerInteractEvent.RightClickBlock/Item`:
   у чужому чанку дію відхилено, оператор (permission 2) обходить.
 - `/town new|claim|unclaim|info|list|add|leave|color|market|delete`, `/nation new|join|leave|info|list`.
+- Податки: `TownStore.Town.tax` (за добу з жителя) і `treasury`; раз на 24000 тиків налог списується
+  з балансу жителів у касу, `/town tax|treasury|withdraw`.
 - `Markets`/`EconomyStore` — валюта й ринок: резерв золота, `ЗО`/`ЗГ`, обмін з 2 % комісією,
   внесок і погашення злитками; бридж кличе це замість плагіна валют.
   Ліміт клеймів — 4 на жителя (мінімум 4), новий чанк має межувати з містом, останній не знімається.
 
-Не перенесено: податки, васалітет (герцогства/графства — естейт завжди KINGDOM→BARONY), війни, титули,
+Не перенесено: васалітет (герцогства/графства — естейт завжди KINGDOM→BARONY), війни, титули,
 зв'язка з `recruits`, а з економіки — друк валют, політика/облігації та книга ордерів.
 
 ## Моди, розблоковані Immersive Smithing (GPL-3.0, автор otectus)
