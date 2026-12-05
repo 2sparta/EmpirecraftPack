@@ -177,6 +177,9 @@ python3 build.py provenance
 - `reserve-deposit` приймає злитки (`tfc:metal/ingot/gold`, інакше `minecraft:gold_ingot`)
   і карбує монети за поточним курсом; `collect`/`refund` палить монети й видає злитки з резерву.
 
+Титули: `Titles` виводить ранг із фактичного естейта (Король/Герцог/Граф/Барон/Житель),
+префікс додається до `ServerChatEvent`, є `/town title`; окремих таблиць `grants` немає.
+
 Союзи націй (`PoliticalUnions`): `Union` зі статутом, лідером, членами й запрошеннями,
 `/union found|invite|join|leave|dissolve|list`, війна між членами одного союзу відхиляється.
 Голосувань, бюджетів і виходів із відстрочкою (`political_union_votes/debts`) поки немає.
