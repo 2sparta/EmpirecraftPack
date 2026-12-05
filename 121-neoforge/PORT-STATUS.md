@@ -344,6 +344,14 @@ Jar ще не збирається.
 
 Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
 
+## tfc-integration → `empirecraft-tfc-1.1.0.jar` 1.1.0
+
+Порт на NeoForge 21.1 / TFC 4.2.16, 25 джерел, 0 помилок, sha256 `c91bfa1c…` (попередній 1.0.11 — `6faa6236…`, склад 96 файлів той самий, тому заміна безпечна).
+
+- Камінці/камінь поза TFC-генератором: `RockFallback` добирає породу з `MaterialPalette` (той самий сід 0, що й ґрунти/глина) і збирає `RockSettings` з `TFCBlocks.ROCK_BLOCKS`, пісок/пісковик — `SandBlockType.WHITE` (палітра теж дає `white`); 10-те й 11-те поля запису (`karst`, `mafic`) — `Optional.empty()`.
+- `RockDataMixin`: `@Inject(RETURN, cancellable)` у `RockData.getRock(III)` — якщо повернулося `null` або без `raw`/`hardened`, підставляється порода з палітри. Запис реєстру міксинів оновлено.
+- Verification: `build.py tfc` → PASS; `verify_pack.py` → PACK_VERIFY_PASS (173 jar); `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
 ## tfc-integration → `empirecraft-tfc-1.0.11.jar` 1.0.11
 
 Порт на NeoForge 21.1 / TFC 4.2.16, 23 джерела, 0 помилок, sha256 `ca5e76cc…` (перезбірка з чистого дерева — `91a8b7c3…`, відрізняється лише таймстампами).

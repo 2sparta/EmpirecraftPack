@@ -135,7 +135,7 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 | `potato-client` | 14 | **портовано** (`empirecraft-potato-1.0.0.jar`, sha256 `8c651c2f…`): міксин `OptionInstance.get`, збереження власних налаштувань у `Options.save`, екран `IConfigScreenFactory`, налаштування `config/empirecraft-potato.json` |
 | `armory` | 31 | **портовано** (`empirecraft-armory-1.3.1.jar`, sha256 `7f51ef1c…`): реєстри, payloads, `CUSTOM_DATA`, Recipe API 1.21, 8 міксинів; heat TFC — даними; розблоковує `chinese-weapons` і `immersive-crafts` |
 | `forging-balance` | 30 | **портовано** (`empirecraft-forging-1.2.1.jar`, sha256 `bde1dee5…`): 23 джерела, `CUSTOM_DATA` замість тегів, `DeferredHolder`/`Registries`, `LivingDamageEvent.Pre`, `MobEffectEvent.Applicable.Result`, качество на `Holder<Attribute>`; ресурси `pack_format 34`, `neoforge.mods.toml`; рецепти `overgeared:forging` вирізані (overgeared у паку немає), смуги `overgeared:steel_plate` → `tfc:metal/sheet/steel`; розблоковує `chinese-weapons`, `casting` |
-| `tfc-integration` | 39 | **портовано** (`empirecraft-tfc-1.0.11.jar`, sha256 `ca5e76cc…`); частина під відсутні API знята — див. PORT-STATUS | після `armory`: `MaterialPalette` і зв'язка TFC з нашим контентом; розблоковує `kitchen-fixes` |
+| `tfc-integration` | 39 | **портовано** (`empirecraft-tfc-1.1.0.jar`, sha256 `c91bfa1c…`); частина під відсутні API знята, камінці поза TFC-генератором добираються з `MaterialPalette` — див. PORT-STATUS | `kitchen-fixes`-залежність закрита |
 | `chinese-weapons` | 9 | **заблоковано** `forging-balance` (armory готовий); ліцензія BSD-3 (подтверджено власником паку), jar `chineseweapons` уже в пакі |
 | `immersive-crafts` | 2 | **портовано** (`empirecraft-immersive-crafts-1.1.0.jar`, sha256 `62487550…`): рецепти hide mounting і silver frames у 1.21-розкладці (`result.id`, `components.minecraft:custom_data`, `neoforge:conditions`), gem-теги на `c:`, міксин `LeatherStockMixin` визначає `immersive_tanning:finished_leather` як harness-шкіру (binding leather і scraps виключені) |
 | `kitchen-fixes` | 11 | **аудит 1.21.1:** каструля вже виправлена в апстрімі — `handson_delight-neoforge-1.21.1-1.8.0.jar` містить той самий `PotCooking` (`BY_HAND`/`BONUS`/`AWAY`/`HERE`), тобто обмеження порції на цикл і бонус якості вже в моді; Diegesis у паку `1.0.0-beta.21` проти патченої beta.11. **Лишилось перевірити/перенести:** (тепло LSO зроблено окремим `mods/empirecraft-heat-1.0.0.jar`), кеш чайника Farmer's Respite 3.0.1, канонічне `naturalist:cooked_egg` (зроблено окремим `mods/empirecraft-kitchen-1.0.0.jar`: TFC-профіль їжі для яйця Naturalist), краш камінців TFC 4.2.16 |
@@ -198,7 +198,7 @@ Sable + Create Aeronautics), `overgeared-trim` і сам `overgeared` (від н
 Поза чергою: `horse-genetics` (знято), `spawn-native` (немає API), `overgeared`/`overgeared-trim`
 (відмовилися).
 
-Стан `overgeared` після прибирання: у `empirecraft-forging-1.2.1.jar` і `empirecraft-tfc-1.0.11.jar`
+Стан `overgeared` після прибирання: у `empirecraft-forging-1.2.1.jar` і `empirecraft-tfc-1.1.0.jar`
 не лишилося жодного згадування (0 входжень у джерелах); сталеві листи — `tfc:metal/sheet/steel`,
 maximilian-набори йдуть через `immersive_smithing:smithing` proto-рецепти, ключі локалізації
 перейменовані з `*.overgeared.*` на `*.empirecraft.*`. Guard-тести 1.20.1, що перевіряли саме

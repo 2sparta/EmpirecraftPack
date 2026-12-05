@@ -973,20 +973,14 @@
     "cf_status": "NONE"
   },
   {
-    "jar": "empirecraft-tfc-1.0.11.jar",
+    "jar": "empirecraft-tfc-1.1.0.jar",
     "key": "tfc-integration",
     "kind": "own",
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "note": "\u043f\u043e\u0440\u0442 tfc-integration 1.0.11 \u043d\u0430 NeoForge 21.1/TFC 4.2.16: \u043a\u0430\u043f\u0430\u0431\u0438\u043b\u0438\u0442\u0438 \u0447\u0430\u043d\u043a\u0430 \u2192 AttachmentType, GlobalLootModifier \u043d\u0430 MapCodec, ItemStack.parseOptional, \u043f\u043e\u0447\u0432\u0438 \u0447\u0435\u0440\u0435\u0437 SoilBlockType.Variant (\u043f\u043e\u0440\u044f\u0434\u043a\u0438 \u0491\u0440\u0443\u043d\u0442\u0456\u0432 1.21), Fertilizer \u0437 net.dries007.tfc.util.data, capability \u0436\u043e\u0440\u043d\u0430 \u0447\u0435\u0440\u0435\u0437 RegisterCapabilitiesEvent; \u043f\u0440\u0438\u0431\u0440\u0430\u043d\u0456 \u043c\u0456\u043a\u0441\u0438\u043d\u0438 \u043f\u0456\u0434 \u0432\u0456\u0434\u0441\u0443\u0442\u043d\u0456 API (Drinkable/Glass/Farmland/Nest/Calendar, naturalist-\u0432\u0435\u0434\u043c\u0435\u0434\u0456)",
-    "sha256": "6faa623607824da4076b019329f19d8954beb9f14e7da4c3db6160423e6e0319"
-  },
-  {
-    "jar": "empirecraft-tfc-integration-1.0.11.jar",
-    "kind": "own",
-    "modrinth": null,
-    "curseforge": null
+    "note": "\u043f\u043e\u0440\u0442 tfc-integration 1.0.11 \u043d\u0430 NeoForge 21.1/TFC 4.2.16: \u043a\u0430\u043f\u0430\u0431\u0438\u043b\u0438\u0442\u0438 \u0447\u0430\u043d\u043a\u0430 \u2192 AttachmentType, GlobalLootModifier \u043d\u0430 MapCodec, ItemStack.parseOptional, \u043f\u043e\u0447\u0432\u0438 \u0447\u0435\u0440\u0435\u0437 SoilBlockType.Variant (\u043f\u043e\u0440\u044f\u0434\u043a\u0438 \u0491\u0440\u0443\u043d\u0442\u0456\u0432 1.21), Fertilizer \u0437 net.dries007.tfc.util.data, capability \u0436\u043e\u0440\u043d\u0430 \u0447\u0435\u0440\u0435\u0437 RegisterCapabilitiesEvent; \u043f\u0440\u0438\u0431\u0440\u0430\u043d\u0456 \u043c\u0456\u043a\u0441\u0438\u043d\u0438 \u043f\u0456\u0434 \u0432\u0456\u0434\u0441\u0443\u0442\u043d\u0456 API (Drinkable/Glass/Farmland/Nest/Calendar, naturalist-\u0432\u0435\u0434\u043c\u0435\u0434\u0456). 1.1.0: RockFallback + RockDataMixin \u2014 \u043a\u0430\u043c\u0456\u043d\u044c/\u043a\u0430\u043c\u0456\u043d\u0446\u0456 \u0432 \u0447\u0430\u043d\u043a\u0430\u0445 \u0431\u0435\u0437 TFC-\u0433\u0435\u043d\u0435\u0440\u0430\u0442\u043e\u0440\u0430 \u0431\u0435\u0440\u0443\u0442\u044c\u0441\u044f \u0437 MaterialPalette",
+    "sha256": "c91bfa1c4f66bf9fdbd3b5f2a1abc648a0379611e711e8e4c8bb1aec6d67cd05"
   },
   {
     "jar": "empirecraft-titles-resources-1.0.0.jar",
