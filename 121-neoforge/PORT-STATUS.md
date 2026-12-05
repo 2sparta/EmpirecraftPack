@@ -146,7 +146,8 @@ python3 build.py provenance
 `ua.empirecraft.townyforge.TownyForge` (`integrationSnapshot()`/`feudalMap()`); провайдера
 не существовало ни в паке, ни в исходниках. Написан мод `mods/empirecraft-towns-1.0.0.jar`
 (джерела `neoforge/townforge`, MIT, 4 класи): `SavedData` міст/націй/клеймів, захист
-лома/ставки/використання, `/town` і `/nation`, JSON-снапшот того ж контракту, що чекає `ForgeData`.
+лома/ставки/використання, `/town` і `/nation`, JSON-снапшот того ж контракту, що чекає `ForgeData`, і feudal-шар
+(`estates` KINGDOM/BARONY + точки `capital`/`trade`) під `FeudalData`.
 
 Поряд з ним у пак поставлено те, що раніше чекало на бридж:
 `mods/empirecraft-townymap-1.14.1-neoforge.jar` (68 джерел, 358 181 байт, sha256 `66bb5400…`)
