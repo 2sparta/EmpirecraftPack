@@ -135,12 +135,12 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 | `forging-balance` | 30 | **портовано** (`empirecraft-forging-1.2.1.jar`, sha256 `bde1dee5…`): 23 джерела, `CUSTOM_DATA` замість тегів, `DeferredHolder`/`Registries`, `LivingDamageEvent.Pre`, `MobEffectEvent.Applicable.Result`, качество на `Holder<Attribute>`; ресурси `pack_format 34`, `neoforge.mods.toml`; рецепти `overgeared:forging` вирізані (overgeared у паку немає), смуги `overgeared:steel_plate` → `tfc:metal/sheet/steel`; розблоковує `chinese-weapons`, `casting` |
 | `tfc-integration` | 39 | **портовано** (`empirecraft-tfc-1.0.11.jar`, sha256 `ca5e76cc…`); частина під відсутні API знята — див. PORT-STATUS | після `armory`: `MaterialPalette` і зв'язка TFC з нашим контентом; розблоковує `kitchen-fixes` |
 | `chinese-weapons` | 9 | **заблоковано** `forging-balance` (armory готовий); ліцензія BSD-3 (подтверджено власником паку), jar `chineseweapons` уже в пакі |
-| `immersive-crafts` | 2 | **готово до порту**: міксин у наш Immersive Tanning + ремонт броні, `armory` уже в пакі |
+| `immersive-crafts` | 2 | **портовано** (`empirecraft-immersive-crafts-1.1.0.jar`, sha256 `62487550…`): рецепти hide mounting і silver frames у 1.21-розкладці (`result.id`, `components.minecraft:custom_data`, `neoforge:conditions`), gem-теги на `c:`, міксин `LeatherStockMixin` визначає `immersive_tanning:finished_leather` як harness-шкіру (binding leather і scraps виключені) |
 | `kitchen-fixes` | 11 | **заблоковано** `tfc-integration` (`MaterialPalette`), решта — рецепти/дані |
 | `steel-lockpicking` | 10 | незалежний: екран зламування поверх `locks_reforged` 1.21.1 + наш `locks`; переписати SimpleChannel на payloads, екран на 1.21 API |
-| `trmt-compat` | 3 | **потребує переписування**: `trmt` 0.6 замінив ерозію на `ErosionPersistentState`/`ChunkErosionMap`/`ErosionMapManager`, цільового `trmt$onTick` і `Walking` більше немає; старий патч ще й на SRG (`m_60713_`/`m_60734_`). Потрібен новий дизайн на `BlockCapability`/attachment |
-| `gardentrails-integration` | 1–2 | **точні блокери 0.2.4**: реєстр предметів — публічні поля `Supplier<Item>` замість LDC+invokedynamic у `registerAll`; `IBlockClimbingPlant` переведено на `ItemInteractionResult` (`harvestPlant`/`removePlant`), цілей `m_7370_`/`m_214148_` немає; `LegacyContent` треба на NeoForge-події (`EventBusSubscriber`, `BuiltInRegistries`, `is`/`getValue`/`getBlock`) |
-| `drinks-balance` | 3 | **потребує переписування**: у `letsdo-vinery-neoforge-1.5.6.jar` класу `core/util/WineYears` вже немає, старіння зроблено інакше; патч на `m_246326_` не застосовний |
+| `trmt-compat` | 3 | **портовано** (`trmt-0.6-1.21.1-neoforge-empirecraft.1.jar`, sha256 `7351e804…`): `Patch121` переписує `BlockState.is`/`getBlock` у `ServerPlayerEntityMixin` (33/12) і `MobEntityMixin` (25/9) на `ua.empirecraft.trmt.Surfaces`; tfc та empirecraft_tfc поверхні рахуються як ванільні grass/dirt/sand. Окремі RememberedPath-блоки не потрібні: колір еродованої трави TRMT 0.6 бере з `BiomeColors` |
+| `gardentrails-integration` | 1–2 | **портовано** (`gardentrails-neoforge-1.21.1-0.2.4-empirecraft.1.jar`, sha256 `59c64d0b…`): `PatchGarden121` підмінює `register`/`registerWithItem`/`registerWithFlowerPotItem` (рис, кукурудза, виноград, саке, стріли → `RetiredItem`/порожній блок) і фільтрує `lambda$addOrderedItems$1`; дані (рецепти, лут, worldgen, теги, досягнення) вирізані, `neoforge:conditions` для grappling_hook і silk_lead |
+| `drinks-balance` | 3 | **портовано** (`letsdo-vinery-neoforge-1.5.6-empirecraft.1.jar`, sha256 `72800abf…`): `NativePatch121` виводить `chorus_wine`/`clark_wine` з реєстру й креативної вкладки, дані (рецепти, теги, досягнення, моделі) вирізані. Дозрівання лишилося штатним — компонент `WineYear` + конфіг |
 | `weaversparadise-integration` | 7 | **дані перенесено** (`port_121.py` → `weaversparadise-1.6.4.1-empirecraft.5.jar`, поставлено поверх `mods/weaversparadise-1.6.4.jar`, sha256 `2d3a29c4…`): 103 рецепти сучасного/прайд-контенту й `dye_core`, лут `chromatic_bloom`, лут-модифікатор `armor_lootbox_modifier`, шпуля з `gardentrails:silk`. **Відкрито:** скомпільована палітра красильні й лляні предмети з `PatchClasses.java` |
 | `thirtyyearswar-integration` | 2 | **портовано для даних** (`generate_121.py` → `kubejs/server_scripts/zzzzzzzzzzzz_thirtyyearswar.js` + `kubejs/data/`): 61 рецепт (22 `empirecraft_casting:quality_shaped`, 17 shaped, 17 `minecraft:smithing_transform`, 4 shapeless, 1 `create:cutting`), 23 старі `overgeared:forging` прибрано — ковку 30YW тепер генерує сам `immersive_smithing` (compat + `ThirtyYearsWarGunMixin`); `tfc:damage_inputs_shapeless_crafting` → `minecraft:crafting_shapeless` (типу немає в TFC 1.21); теги урону в `tags/item`, TFC `item_heat` у `data/empirecraft_thirtyyearswar/tfc/item_heat/`, сторінки гайду в `kubejs/assets/empirecraft_guidebook` |
 | `ottoman` | 2 | незалежний: jar-патч `hamzabus_ottoman_mod` 1.0.5 (у пакі), цілі 1.20.1 — переписати |
@@ -185,15 +185,13 @@ Sable + Create Aeronautics), `overgeared-trim` і сам `overgeared` (від н
 | `create-posters` | 26 | **портовано** (`create-drafting-posters-1.21.1-1.5.0.jar`, sha256 `96c79182…`): Create 6, payload-мережа | наш мод; постери Create |
 | `casting` | 22 | **портовано** (`empirecraft-casting-1.4.0.jar`, sha256 `a35aa498…`): лиття, форми, метали; рецепт замка в `forging` тепер розблокований |
 | `pack-fixes` | 23 | **портовано** (`empirecraft-pack-fixes-1.21.1-1.3.0.jar`, sha256 `514727e8…`): 15 джерел, `neoforge.mods.toml` + `[[mixins]]`, `pack_format 34`; вбудований пак перекладів uk/ru під `builtin/translations` (1341 файл, свій `pack.mcmeta`); флагові рендерери VS/Sable вирізано, `steel_arrow`-правило (overgeared) і `BonemealUse`+2 міксини прибрано, з `ponder-safety.json` вичищено 29 `overgeared:`-id |
-| `kitchen-fixes` | 11 | кухня; залежність `tfc-integration` тепер закрита |
-| `steel-lockpicking` | 10 | **портовано в `empirecraft_locks`** (не окремим модом): `SteelPickingMenu extends LockPickingContainer` + `PickingSession` (перемішаний порядок шпильок, кулдаун `10+2*складність` тіків) + міксин `SteelOpenPickingMixin` на `LocksGameEvents.openPicking`; перевірка прав — `Claim.allows` → `TownyForge.mayBuild`. Мережа не потрібна: працюємо на штатних `TryPinPayload`/результатах `locks`. Окремий `SteelLockPickItem` не потрібен — беремо `locks:steel_lock_pick` |
-| `siegeworks` | 9 | патч до однойменного мода |
-| `weaversparadise-integration` | 7 | інтеграція |
-| `drinks-balance` | 3 | напої |
-| `immersive-crafts` | 2 | дрібні рецепти |
-| `ottoman` | 2 | контент османів |
-| `thirtyyearswar-integration` | 2 | інтеграція |
-| `gardentrails-integration`, `trmt-compat` | 1–2 | дрібні |
+| `kitchen-fixes` | 11 | кухня; залежність `tfc-integration` тепер закрита, але патч зачіпає 5 jar'ів (farmersrespite, LSO, TFC, diegesis, handson_delight) — окремий великий захід |
+| `siegeworks` | 9 | патч до однойменного мода — окремий великий захід |
+| `weaversparadise-integration` | 7 | **дані портовано**; палітру красильні й лляні предмети **не перенесено**: у 1.21.1-апстримі немає `DyemakingMenu` (BOTTLE/TEMPLATE/FIRST_PIGMENT), станцію красильні треба проєктувати заново |
+| `immersive-crafts` | 2 | дрібні рецепти (mixin у Tanning + ремонт броні, `armory` у паку) |
+| `ottoman` | 2 | **портовано** ще раніше: `mods/hamzabus_ottoman_mod-1.0.5-neoforge-1.21.1.jar` уже містить `empirecraft/SteelAliases` (`DeferredItem`, `ResourceLocation.parse`, TFC steel) і `item/OttomanShieldItem`; рецепти в 1.21-розкладці |
+| `thirtyyearswar-integration` | 2 | **портовано для даних** (див. вище) |
+| `gardentrails-integration`, `trmt-compat`, `drinks-balance` | 1–3 | **портовано** (див. вище) |
 
 Поза чергою: `horse-genetics` (знято), `spawn-native` (немає API), `overgeared`/`overgeared-trim`
 (відмовилися).

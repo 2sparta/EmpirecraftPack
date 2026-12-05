@@ -862,12 +862,6 @@
     "curseforge": null
   },
   {
-    "jar": "empirecraft-immersive-crafts-1.0.0.jar",
-    "kind": "own",
-    "modrinth": null,
-    "curseforge": null
-  },
-  {
     "jar": "empirecraft-interactions-1.2.1.jar",
     "kind": "own",
     "modrinth": null,
@@ -1166,18 +1160,21 @@
     "cf_file": "fruitsdelight-1.2.14-2.jar"
   },
   {
-    "jar": "gardentrails-forge-1.20.1-0.1.14-empirecraft.1.jar",
+    "jar": "gardentrails-neoforge-1.21.1-0.2.4-empirecraft.1.jar",
     "key": "gardentrails",
     "modrinth": "garden-trails",
     "curseforge": "garden-trails",
-    "kind": "third",
+    "kind": "own",
+    "resolution": "OWN_PATCH",
     "mr_version": "0.2.4",
     "mr_file": "gardentrails-neoforge-1.21.1-0.2.4.jar",
     "mr_url": "https://cdn.modrinth.com/data/oEUTaykr/versions/z6aW3Swm/gardentrails-neoforge-1.21.1-0.2.4.jar",
     "mr_deps": [],
     "mr_status": "OK",
     "cf_status": "OK",
-    "cf_file": "gardentrails-neoforge-1.21.1-0.2.4.jar"
+    "cf_file": "gardentrails-neoforge-1.21.1-0.2.4.jar",
+    "sha256": "59c64d0b1d765cfc810a03399bc663ac16736ff5fda3ac21e9e61b436fd332ce",
+    "note": "патч поверх upstream 0.2.4 (1.21.1): рис, кукурудза, виноград, саке та легасі-стріли виведені з реєстрації (RetiredItem/порожній блок), прибрані з креативної вкладки, вирізані рецепти, лут, worldgen, теги й критерії досягнень; умови neoforge:mod_loaded для grappling_hook і silk_lead"
   },
   {
     "jar": "geckolib-forge-1.20.1-4.8.4.jar",
@@ -1443,17 +1440,18 @@
     "note": "прислан вручную"
   },
   {
-    "jar": "letsdo-vinery-forge-1.4.41-empirecraft-drinks.1.jar",
+    "jar": "letsdo-vinery-neoforge-1.5.6-empirecraft.1.jar",
     "key": "letsdo-vinery",
     "modrinth": "letsdo-vinery",
     "curseforge": "letsdo-vinery",
-    "kind": "third",
+    "kind": "own",
     "mr_status": "NONE",
     "cf_status": "NONE",
-    "resolution": "OK",
+    "resolution": "OWN_PATCH",
     "mr_file": "letsdo-vinery-neoforge-1.5.6.jar",
     "mr_version": "1.5.6",
-    "note": "прислан вручную; нужен doapi+architectury"
+    "sha256": "72800abf054d9c004755954fc42eeceaec42c6e3543195c7c0ff0384c1695170",
+    "note": "прислан вручную; нужен doapi+architectury. Патч: chorus_wine и clark_wine виведені з реєстрації, креативної вкладки, рецептів, тегів, досягнень і моделей; дозрівання вина лишилося штатним (компонент WineYear + конфіг)"
   },
   {
     "jar": "libtooltips-2.3.2-FORGE-1.20.1.jar",
@@ -1930,13 +1928,16 @@
     "note": "прислан вручную"
   },
   {
-    "jar": "trmt-0.5.1b-1.20.1-forge-empirecraft.3.jar",
+    "jar": "trmt-0.6-1.21.1-neoforge-empirecraft.1.jar",
     "key": "trmt",
     "modrinth": "trmt",
     "curseforge": "trmt",
-    "kind": "third",
+    "kind": "own",
+    "resolution": "OWN_PATCH",
     "mr_status": "NONE",
-    "cf_status": "NONE"
+    "cf_status": "NONE",
+    "sha256": "7351e80456832b3dbd96df9c016368dff7cc183b2ce3427a8057f3b28cfe8dde",
+    "note": "патч поверх upstream 0.6 (1.21.1): tfc та empirecraft_tfc поверхні трактуються як ванільні grass/dirt/sand у ходьбі TRMT; окремі RememberedPath-блоки не потрібні — колір еродованої трави TRMT бере з BiomeColors"
   },
   {
     "jar": "valkyrienskies-120-2.4.11-empirecraft.1.jar",
@@ -2377,7 +2378,7 @@
     "kind": "OWN_PORT",
     "modrinth": null,
     "curseforge": null,
-    "sha256": "20dce30bc4b4e387a12021a9e6b3373f520b058bd39940ecff94ce27b0ba275c",
-    "note": "1.21.1 port: hide mounting, silver frames (tfc silver), gem tags on c:, conditions on neoforge:conditions, mixin recognizes c:leather as harness leather"
+    "sha256": "624875506e81998dc5814641848e1dbbcb05503bc102140fd7323d4c2dff35cd",
+    "note": "1.21.1 port: hide mounting, silver frames (tfc silver), gem tags on c:, conditions on neoforge:conditions, mixin treats immersive_tanning:finished_leather as harness leather (ModTags, binding leather and scraps excluded)"
   }
 ]
