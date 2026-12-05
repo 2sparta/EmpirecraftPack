@@ -81,6 +81,11 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
   `ALLOW | CONSENT | DENY`. `CONSENT` на війни забороняє васалу оголошувати війну самостійно,
   `DENY` — забороняє взагалі. Команди `/fealty offer|accept|end|terms|list`, розрив — володарем
   будь-якої зі сторін; згода васала на власних васалів перевіряється правом `vassals`.
+- Провизи́я й голод (`ProvisionService`/`ProvisionClock`/`FamineAuthority`): у міста `foodReserve`
+  і `hungryDays`; щодоби комора витрачає `чанки × сезонний тариф` (80/40/64/120) у тику
+  `TownyForge`; `/provision deposit` здає їжу з руки (харчова цінність × 100 од. за предмет),
+  `/provision status` показує запас і ціну доби. Порожня комора: після 2 днів `/town add`
+  відмовляє й мешканці отримують `Slowness`; місто ніколи не видаляється.
 - Союзи (`PoliticalUnions`): `Union` зі статутом, лідером, членами й запрошеннями;
   `/union found|invite|join|leave|dissolve|list`; членам одного союзу заборонено оголошувати війну.
 - Спадкування: `Town.heir` + `heirAccepted` + `lastSeen`; `/town heir <гравець>` (мер),
