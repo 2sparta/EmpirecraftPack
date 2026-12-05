@@ -344,6 +344,17 @@ Jar ще не збирається.
 
 Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
 
+## weavers-templates → `empirecraft-weavers-1.1.0.jar` 1.1.0
+
+Наше меню красильні (слоти BOTTLE/TEMPLATE/FIRST_PIGMENT) поверх апстрімної станції 1.21.1.
+
+- `Dyes` — правила слотів: шаблон, дев'ять пігментів (для візерунків нижній ряд — другий пігмент), бутель із тегу `weaversparadise:dyemaking_bottles` (тег лежав у мертвій розкладці `tags/items/`, тому наш jar дає `data/weaversparadise/tags/item/dyemaking_bottles.json`); готовий результат — `weaversparadise:bottled_dye` з `CUSTOM_DATA` (`dyeType`, `colorRed/Green/BlueOne|Two`).
+- `DyemakingMenu` — 13 слотів станції (звірено з `getContainerSize` = 13 у `DyemakingBlockEntity`), прев'ю з видачею і списанням пігментів/бутеля, `quickMoveStack`, `stillValid` по BlockEntity.
+- `DyemakingBlockMixin` — `@Redirect` на `ServerPlayer.openMenu(MenuProvider, BlockPos)` у `useWithoutItem` (апстрім кличе `openMenu` напряму, повз `getMenuProvider`) з `buffer.writeBlockPos(pos)`, плюс заміна `getMenuProvider`. Меню типу — `IMenuTypeExtension.create`, екран `DyemakingScreen` малює `weaversparadise:textures/gui/weaversparadise.png` 176×222.
+- Verification: `build.py weavers` → PASS (8 sources, sha256 `ed9c1061…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося: позиції слотів, застосування міксинів і вигляд екрана видно лише при запуску.
+
+Відкрито: назви й тултіпи бутельок палітри — `dyeType` не зареєстрований у `DyeTypeRegistry` апстріму, тому бутелька показує загальну назву з кольором тегу.
+
 ## weavers-templates → `empirecraft-weavers-1.0.0.jar` 1.0.0
 
 Шаблони середньовічної палітри назад у грі: у 1.21.1-jar `weaversparadise` ассети й ленги шаблонів є, але предмети не зареєстровані, а рецепти лишились у мертвій розкладці `recipes/` (1.21 читає `recipe/`), тож у грі їх не було.
