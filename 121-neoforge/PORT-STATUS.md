@@ -154,11 +154,11 @@ python3 build.py provenance
 
 ## Immersive Jewelry — порт в работе
 
-Апстрим 1.20.1 (otectus/ImmersiveJewelry) в рабочей копии `/tmp/rev/Empirecraft/neoforge/immersive-jewelry`, 325 файлов.
-Ошибок компиляции: 1147 → 107.
+Апстрим 1.20.1 (otectus/ImmersiveJewelry), 325 файлов, рабочая копия `/tmp/rev/Empirecraft/neoforge/immersive-jewelry`.
+Ошибок компиляции по classpath NeoForge 21.1: 1147 → 362 → 107 → 68.
 
-Закрыто: forge→neoforged, `ModConfigSpec`, `DeferredHolder<R,T>`, GeckoLib 3→4 (включая `MathValue` вместо `mclib.IValue`), события 1.21 (`LivingDamageEvent.Pre`, `PlayerTickEvent.Post`, `ServerTickEvent.Post`, `ClientTickEvent.Post`, `CriticalHitEvent.isCriticalHit/setDamageMultiplier`, `LivingDropsEvent` вместо Looting-уровня), NBT стека через `util/Stacks` (`CUSTOM_DATA`, `HolderLookup.Provider`), `util/Side` вместо `DistExecutor`, сеть на payload'ах (`ModNetwork`, 11 пакетов, protocol 5), builtin-слоты на `EntityCapability` + `RegisterCapabilitiesEvent`, `IMenuTypeExtension`, `BuiltInRegistries.POINT_OF_INTEREST_TYPE`/`VILLAGER_PROFESSION`, loot-модификаторы на `MapCodec`, условия рецептов на `condition_codecs`, `JewelryDesignRecipe`/сериализатор на `Recipe<CraftingInput>` + `MapCodec`/`StreamCodec` (id рецепта теперь в самом JSON), `GemParticleOptions` на `ParticleType`-codec, `Hands` под рендер 1.21 (`ByteBufferBuilder`, новый `VertexConsumer`, `PlayerSkin`), GUI-слой через `RegisterGuiLayersEvent`.
+Закрыто за последний проход: GeckoLib 4 для geo-слоя (`renderCubesOfBone`/`preRender` с одним ARGB-цветом, `handleAnimations` с `partialTick`, `getGameTimer`), торговля на `ItemCost`/`RecipeHolder`, `LivingChangeTargetEvent.getNewAboutToBeSetTarget`, `BonemealEvent.getPlayer`, `RegisterGuiLayersEvent`, `ComponentSerialization.STREAM_CODEC` и `ItemStack.STREAM_CODEC` в пакетах, `RegistryFriendlyByteBuf`, `NbtAccounter` (новый конструктор), `container.registerConfig`, `EnchantmentCategory` убран (1.21 — теги зачарований), `Enchantments.AQUA_AFFINITY` через `getItemEnchantmentLevel`, `Stacks`-доступ к NBT в `JewelryNbt`.
 
-Выброшено: Ponder-демонстрации и playerAnimator-позы (нет сборок под NeoForge 1.21.1), алиасы/`MissingMappingsEvent` в `LegacyJewelcraft` (в NeoForge их нет, мир пересоздаётся).
+Осталось (68): мелкие API-хвосты — `advancement/ModAdvancements`, `client/screen/JewelryScreen`, `client/guide/DesignCard`, `client/workstation/*` (рисовка, каталог), `command/JewelryCommands`, `data/Json`, `loot/TreasureGemsModifier`, `event/CommonEvents`, `migration/LegacyJewelcraft`.
 
-Осталось до сборки: клиентский geo-слой (`RigRenderer`, `RigGeoBone` и т.п.) и мелкие API-хвосты в меню/торговле/`StationState`. Jar не собран, в игре не проверялся.
+Jar не собран, ресурсы пака (`recipes`→`recipe`, `tags/items`→`tags/item` и т.п. под pack_format 34) ещё не миграциированы, в игре не проверялось.
