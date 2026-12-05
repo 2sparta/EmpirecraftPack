@@ -216,7 +216,7 @@ overgeared-рецепти (`EquipmentRulesTest`, `ForgingMixinTest`), видал
 | 6 | `chinese-weapons` патчер | мод у паку, патчер ні | вимкнення ефектів/умінь апстріму, ремап анімованих предметів, вирізання золотої/алмазної броні та ancient gem |
 | 7 | `civic-events` | **відмовлено** | єдина функція — рибальські турніри міст через `FishApi`/`FishingBobEntity` Starcatcher; Starcatcher з паку прибрано, відновлювати нема на чому |
 | 8 | `towny-recruits` | частково | мод `recruits-1.21.1-1.15.2.jar` у паку; зв'язки «місто наймає загін / утримання / клейми для загонів» немає |
-| 9 | `stamina` | окремого мода немає | роль закриває LSO 2.4.7.2 — перевірити, що наші числа перенесені в конфіг |
+| 9 | `stamina` | **портовано** (`empirecraft-stamina-1.4.0.jar`, sha256 `9804a521…`): `ModConfigSpec`, payload-мережа, `PlayerTickEvent.Post`, `LivingIncomingDamageEvent`, `LivingShieldBlockEvent`, `RegisterGuiLayersEvent`, міксини на mojmap; стрибок гасить `JUMP_STRENGTH` |
 | 10 | `thirtyyearswar-integration` | **портовано** | дані в паку; клієнтський aim-overlay — `empirecraft-aim-1.0.0.jar` (sha256 `024c9e9a…`), `RenderGuiLayerEvent.Pre` + `VanillaGuiLayers.CROSSHAIR` |
 
 Не ставимо: `ore-retrogen` (зібраний, але рельєф/руди закриває TFC-Real-World), `overgeared-trim`.
