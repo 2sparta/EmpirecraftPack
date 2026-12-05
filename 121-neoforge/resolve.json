@@ -790,12 +790,6 @@
     "cf_file": "emotecraft-for-MC26.3-3.5.0-b.build.179.jar"
   },
   {
-    "jar": "empirecraft-armory-1.3.1.jar",
-    "kind": "own",
-    "modrinth": null,
-    "curseforge": null
-  },
-  {
     "jar": "empirecraft-calendar-1.2.4.jar",
     "kind": "own",
     "modrinth": null,
@@ -2354,5 +2348,15 @@
     "resolution": "OWN_PORT",
     "note": "клієнтський пресет для слабких ПК з 1.20.1: міксин OptionInstance.get підміняє лише біоми/mipmap/AO/хмари/тіні/Fabulous, Options.save пише власні значення гравця; перемикання в екрані конфігурації NeoForge (IConfigScreenFactory), налаштування в config/empirecraft-potato.json; зберігає дистанцію, листя, частинки, звук і керування",
     "sha256": "8c651c2f61797f332895c1633685c2fb55dd4c4ea817bc41d17e2cca669f6817"
+  },
+  {
+    "jar": "empirecraft-armory-1.3.1.jar",
+    "key": "armory",
+    "kind": "own",
+    "modrinth": null,
+    "curseforge": null,
+    "resolution": "OWN_PORT",
+    "note": "порт armory 1.3.1 на NeoForge 21.1: реєстри DeferredHolder, мережа payloads (VAR_INT для кнопок каталогу), дані через CUSTOM_DATA замість NBT, Recipe API 1.21 (RecipeInput/MapCodec/StreamCodec/RecipeHolder), асемблери рецептів через AssemblyCatalog, heat TFC не підключено (дані), forge-залежність empirecraft_forging зроблена optional (рефлексія)",
+    "sha256": "7f51ef1cae91d2fe17b3a69538ac9a0382b177df8cf157ce41eb1b7dbd204f88"
   }
 ]

@@ -310,3 +310,17 @@ fromNamespaceAndPath`. Лишилось: `AssemblyRecipe` (26) і `RestyleRecipe
 (`RecipeInput`, `MapCodec`/`StreamCodec`, `RecipeHolder`), `ArmorRepairMixin` (9),
 `SmithingAssembly` (7), `AssemblyCatalog` (4), клієнт (`WorkshopScreen` 6, `ArmoryClient` 5, JEI 6).
 Jar ще не збирається.
+
+## armory 1.3.1 → NeoForge 21.1, 05.12.2026
+
+`mods/empirecraft-armory-1.3.1.jar` (31 джерело, sha256 `7f51ef1c…`, MIT). Що змінено при переносі:
+реєстри на `DeferredRegister`/`DeferredHolder` з `Registries`; мережа — `RegisterPayloadHandlersEvent`
+і `CustomPacketPayload` з `VAR_INT` (кнопки каталогу більше не влазять у байт ванільного меню);
+дані виробу — `CUSTOM_DATA` замість NBT; рецепти — `Recipe<RecipeInput>` з `MapCodec`/`StreamCodec`
+і `RecipeHolder`, каталог перебудовується `AssemblyCatalog` після завантаження датапаків;
+`RestyleRecipes` — підкласи `ShapedRecipe`/`ShapelessRecipe`; `ArmorProvenance` бере місто з нашого
+`townyforge` рефлексією (Bukkit-шлях вирізано); `SmithsAnvil*` міксини перенацілені на
+`loadAdditional`/`saveAdditional`/`useItemOn`; `empirecraft_forging` у залежностях — optional,
+`GunsmithManual` кличе його рефлексією. TFC-тепло деталей не підключено: у 1.21 воно задається
+даними на предмет. Перевірено: `build.py armory` → PASS; `verify_pack.py` → `PACK_VERIFY_PASS`;
+`verify_config.py` → `CONFIG_KEYS_PASS files=6`. В грі не перевірялося.
