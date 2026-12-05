@@ -451,3 +451,9 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - `mods/starcatcher-4.4-NEOFORGE-1.21.1.jar` і `mods/empirecraft-civic-1.1.0.jar` (civic — це лише рибальські турніри на API Starcatcher: `CivicEvents` + `TournamentCatchMixin`, обидва класи залежали від `starcatcher`) більше не входять до збірки.
 - `resolve.json`: записи `starcatcher` (базовий і `starcatcher_delight`), а також `empirecraft-civic-1.1.0.jar` видалені.
 - `client/EmpireCraft-Translations-1.0.0-neoforge.zip`: прибрано `assets/starcatcher/lang/ru_ru.json` (57 файлів лишилось).
+
+### Умови/теги: залишки `forge:` у даних
+
+- `empirecraft-content-policy-1.2.0.jar` (sha256 `974a84fa…`): блокувальні рецепти переведено на `neoforge:conditions` + `neoforge:false`, `result.item` → `result.id`, `#forge:` → `c:`, а біом-модифікатори — з `data/<ns>/forge/biome_modifier/` у `data/<ns>/neoforge/biome_modifier/` з типом `neoforge:none`. Скрипт: `neoforge/content-policy/repack_121.py`.
+- Перевірено по всіх jar у `mods/`: жодного `forge:false`/`forge:mod_loaded`/`forge:none` у JSON не лишилось.
+- `forge:*` у `immersive_smithing` і `immersive_jewelry` — це **внутрішні id матеріалів** (`immersive_smithing:immersive_smithing/materials/steel.json`), а не теги; лишаються як є.
