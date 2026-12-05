@@ -364,3 +364,15 @@ Jar ще не збирається.
 - `tfc-integration`: `RecipePolicy` більше не знає типів `overgeared:cast_*`/`rock_knapping`, `LegacyMolds` — сталеві/мідні злитки TFC. Jar sha256 `6faa6236…`.
 - Guard-тести 1.20.1 (`EquipmentRulesTest`, `ForgingMixinTest`) видалені: вони фіксували саме overgeared-поведінку, якої більше немає.
 - Перевірки: `build.py forging`/`build.py tfc` → PASS; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6.
+
+## casting → `empirecraft-casting-1.4.0.jar` 1.4.0
+
+Порт на NeoForge 21.1 / TFC 4.2.16, 20 джерел, 0 помилок, sha256 `a35aa498…` (чиста перезбірка з `casting/src`).
+
+- Реєстрація: `DeferredRegister.create(Registries.*)`, `DeferredHolder`; рідини — `BaseFlowingFluid.Properties` на саплаєрах (`type::get`, `STILL`/`FLOWING`); меню — `IMenuTypeExtension.create`; капабіліті предметів — `Capabilities.ItemHandler.BLOCK` на `RegisterCapabilitiesEvent`.
+- TFC 1.21: `MoldLike` → `IMold` (`component.mold`), тепло з `component.heat`, `CastingRecipe` без registry access, `FluidIngredient.test(fluid)`, `ItemStack.isSameItemSameComponents`, `loadAdditional/saveAdditional(CompoundTag, HolderLookup.Provider)`, `inventory.serializeNBT(provider)`.
+- `CrucibleRefining` зведено до `isFlux`: сталеплавильні правила TFC 1.21 задаються даними, а не кодом.
+- Міксини: `CrucibleMixin` (flux + `@Redirect` на `HeatingRecipe.getRecipe`), `FuelTimeMixin` (дескриптор `consumeFuelForTicks` звірено з TFC 4.2.16), `FurnaceHeatMixin`, `ForgeMixin`, `ItemWaterMixin`, `SulfurRetrogenMixin`, `BlastProgressMixin`; `InventoryAccess`, `PolicyMixin` видалено (не було цілей у 1.21).
+- Ресурси: `port_resources.py` ганяє старі генератори по 1.20-паку і перекладає результат на 1.21 — `recipe/`, `loot_table/`, `advancement/`, `tags/item|block|fluid`, `data/forge/` → `data/c/`, `forge:` → `c:`; `blueprint_tooltypes` прибрано.
+- Вирізано 102 файли, що посилалися на `overgeared` або моди, яких немає в паку (`createbigcannons`, `magistuarmory`, `epic_knights__japanese_armory`, `sulfur_gunpowder` тощо). `ArmorItem` замість зниклого `HorseArmorItem` у `FoodPolicy`.
+- Перевірки: `build.py casting` → PASS (у т.ч. з чистого `cp -r casting/src`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.

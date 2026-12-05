@@ -146,7 +146,7 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 | `ottoman` | 2 | незалежний: jar-патч `hamzabus_ottoman_mod` 1.0.5 (у пакі), цілі 1.20.1 — переписати |
 | `siegeworks` | 9 (29 java) | незалежний, але великий: патч `siegeworks` 1.21.1 (у пакі) |
 | `create-posters` | 26 | наш мод, ліцензія наша; залежить від Create (у пакі), постери/штампи як дані |
-| `casting` | 22 | після `tfc-integration`: лиття, форми, метали |
+| `casting` | 22 | **портовано** (`empirecraft-casting-1.4.0.jar`, sha256 `a35aa498…`): 20 джерел, `DeferredRegister`/`Registries`, `IMold`+`HeatCapability` з `component.*`, ресурси перегенеровано під `pack_format 34`; рецепти/теги `overgeared` та відсутніх у паку модів вирізано |
 | `gameplay-interactions` | 28 | незалежний, але SRG-важкий; дрібні взаємодії |
 | `pack-fixes` | 23 | останнім: збірка дрібних фіксів, залежить від більшості інших |
 | `spawn-native` | 4 | **не потрібен**: тримався на `MissingMappingsEvent`, якого в NeoForge 1.21.1 немає |
@@ -183,7 +183,7 @@ Sable + Create Aeronautics), `overgeared-trim` і сам `overgeared` (від н
 |---|---|---|
 | `gameplay-interactions` | 28 | дрібні взаємодії |
 | `create-posters` | 26 | наш мод; постери Create |
-| `casting` | 22 | лиття; розблоковує рецепт замка в `forging` |
+| `casting` | 22 | **портовано** (`empirecraft-casting-1.4.0.jar`, sha256 `a35aa498…`): лиття, форми, метали; рецепт замка в `forging` тепер розблокований |
 | `pack-fixes` | 23 | збірка дрібних фіксів, останнім |
 | `kitchen-fixes` | 11 | кухня; залежність `tfc-integration` тепер закрита |
 | `steel-lockpicking` | 10 | спершу звірити з портованим `locks`, можливо зайве |
