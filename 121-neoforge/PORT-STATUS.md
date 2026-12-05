@@ -344,6 +344,17 @@ Jar ще не збирається.
 
 Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
 
+## feudal → `empirecraft-feudal-1.1.0.jar` 1.1.0
+
+Своя текстура вікна міста замість `generic_54.png`.
+
+- `assets/empirecraft_feudal/textures/gui/town_menu.png` — 176×222: пергамент, шапка під заголовок, 54 комірки 18×18 (сітка починається з 7,17, тобто контент слота в 8,18), кутові заклепки.
+- `TownMenuScreen` малює цю текстуру замість ванільного контейнера; сітка слотів `TownMenu` (y = 18 + 18·(i/9)) з нею збігається.
+- `build_nf.py`: `NAME` → 1.1.0, classpath посилається на `empirecraft-towns-1.1.0.jar` (старий 1.0.0 прибрано з паку).
+- Verification: `build_nf.py` → `empirecraft-feudal-1.1.0.jar: 367947 bytes, sha256 83fa2e8a…`; текстура в jar (`unzip -Z1`), сама картинка 176×222 прочитана й оглянута; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
+Відкрито: Discord-бот; армія (юніти recruits, снабження, воєнні голосування) — не переносилася.
+
 ## townforge → `empirecraft-towns-1.1.0.jar` 1.1.0
 
 Внесок у касу міста. У порті був перегляд каси (`/town treasury`) і `withdraw`, а покласти золото було нічим (у плагіні це `/t treasury deposit`).
