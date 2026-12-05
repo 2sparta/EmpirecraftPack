@@ -154,12 +154,11 @@ python3 build.py provenance
 
 ## Immersive Jewelry — порт в работе
 
-Апстрим 1.20.1 (otectus/ImmersiveJewelry) в рабочей копии `/tmp/rev/Empirecraft/neoforge/immersive-jewelry`, 325 файлов. Ошибок компиляции: 1147 → 362 за проход.
+Апстрим 1.20.1 (otectus/ImmersiveJewelry) в рабочей копии `/tmp/rev/Empirecraft/neoforge/immersive-jewelry`, 325 файлов.
+Ошибок компиляции: 1147 → 107.
 
-Закрыто механикой: `net.minecraftforge.*` → `net.neoforged.neoforge.*` по факту наличия классов; `ForgeConfigSpec` → `ModConfigSpec`; `MinecraftForge.EVENT_BUS` → `NeoForge.EVENT_BUS`; `DeferredHolder<T>` → `DeferredHolder<R, T>` (56 мест); `LivingHurtEvent` → `LivingDamageEvent.Pre` (`getNewDamage`/`setNewDamage`); `TickEvent.PlayerTickEvent` → `PlayerTickEvent.Post`; `LootingLevelEvent` (в 1.21 его нет) → `LivingDropsEvent` с добавочным дропом 10% за уровень; `ItemStack.isSameItemSameTags` → `isSameItemSameComponents`; GeckoLib 3 → 4 (`core.animation.*` → `animation.*`, `core.animatable.*` → `animatable.*`); NBT стека через `util/Stacks` (`CUSTOM_DATA`), block-entity `saveAdditional`/`loadAdditional` с `HolderLookup.Provider`; `DistExecutor` → `util/Side.whenClient`.
+Закрыто: forge→neoforged, `ModConfigSpec`, `DeferredHolder<R,T>`, GeckoLib 3→4 (включая `MathValue` вместо `mclib.IValue`), события 1.21 (`LivingDamageEvent.Pre`, `PlayerTickEvent.Post`, `ServerTickEvent.Post`, `ClientTickEvent.Post`, `CriticalHitEvent.isCriticalHit/setDamageMultiplier`, `LivingDropsEvent` вместо Looting-уровня), NBT стека через `util/Stacks` (`CUSTOM_DATA`, `HolderLookup.Provider`), `util/Side` вместо `DistExecutor`, сеть на payload'ах (`ModNetwork`, 11 пакетов, protocol 5), builtin-слоты на `EntityCapability` + `RegisterCapabilitiesEvent`, `IMenuTypeExtension`, `BuiltInRegistries.POINT_OF_INTEREST_TYPE`/`VILLAGER_PROFESSION`, loot-модификаторы на `MapCodec`, условия рецептов на `condition_codecs`, `JewelryDesignRecipe`/сериализатор на `Recipe<CraftingInput>` + `MapCodec`/`StreamCodec` (id рецепта теперь в самом JSON), `GemParticleOptions` на `ParticleType`-codec, `Hands` под рендер 1.21 (`ByteBufferBuilder`, новый `VertexConsumer`, `PlayerSkin`), GUI-слой через `RegisterGuiLayersEvent`.
 
-Сеть: `ModNetwork` переписан на `RegisterPayloadHandlersEvent` + `CustomPacketPayload`/`StreamCodec`/`PacketDistributor`, все 11 пакетов и точки отправки переведены, protocol `5` сохранён.
+Выброшено: Ponder-демонстрации и playerAnimator-позы (нет сборок под NeoForge 1.21.1), алиасы/`MissingMappingsEvent` в `LegacyJewelcraft` (в NeoForge их нет, мир пересоздаётся).
 
-Выброшено: `client/compat/ponder` (демонстрации) и `client/presentation/anim` (позы playerAnimator) — под NeoForge 1.21.1 ни Ponder, ни playerAnimator не собираются и в паке их нет; `OptionalLibraries` теперь всегда `false`.
-
-Осталось до сборки: `capabilities` (BuiltinSlots и др. — в 1.21 нет `LazyOptional`/`ICapabilityProvider`, нужен `RegisterCapabilitiesEvent`), `ICondition`/`IConditionSerializer` рецептов, `LegacyJewelcraft`, `client/workstation/render/Hands`, `particle/GemParticleOptions`, `effect/builtin/AttributeEffect`, `recipe/ModConditions`. Jar не собран, в игре не проверялся.
+Осталось до сборки: клиентский geo-слой (`RigRenderer`, `RigGeoBone` и т.п.) и мелкие API-хвосты в меню/торговле/`StationState`. Jar не собран, в игре не проверялся.
