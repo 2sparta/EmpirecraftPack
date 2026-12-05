@@ -1,0 +1,465 @@
+diff --git a/layered-armor/README.md b/layered-armor/README.md
+index 62d75e3..a0e0884 100644
+--- a/layered-armor/README.md
++++ b/layered-armor/README.md
+@@ -1,3 +1,11 @@
++# Оновлення 1.1.0: шари броні як бічна панель інвентаря
++
++Сітка шарів більше не відкривається окремим вікном. Невелика кнопка в правому верхньому куті інвентаря розгортає панель зліва: чотири стовпці (шолом, нагрудник, наголінники, чоботи) і три рядки (підкладка → кольчуга → панцир). Кожен слот малює напівпрозорий силует потрібної речі, а смуга зліва показує шар: підкладка — теплий відтінок, кольчуга — сірий, панцир — холодний синій. Предметів-маркерів і написів усередині панелі немає; підказка при наведенні називає частину тіла й шар. Кнопка Curios повернена, тож кільця, амулети й одяг відкриваються окремим вікном, як і до 1.0.9.
++
++Відкриття панелі синхронізується з сервером окремим пакетом стану: клік зараховується лише після підтвердження, а згортання ховає слоти, не змінюючи спорядження. Протокол каналу оновлено до версії 3 — клієнт і сервер треба оновити разом.
++
++Складання: `python3 prepare_sdk.py && python3 build.py`; перевірки: `python3 test.py` і `python3 native.py`.
++
+ # Оновлення 1.0.3: відображення верхнього шару
+ 
+ Для кожної частини тіла малюється лише фактично одягнений зовнішній предмет. Внутрішня кольчуга та підкладка зберігають характеристики, зношення й інвентарні записи; окремі проходи їхнього рендеру прибрані. Після зняття чи поломки зовнішнього предмета наступний шар стає видимим штатним способом.
+diff --git a/layered-armor/build.py b/layered-armor/build.py
+index 3a26932..617e513 100644
+--- a/layered-armor/build.py
++++ b/layered-armor/build.py
+@@ -4,7 +4,7 @@ import hashlib,json,os,shlex,shutil,subprocess,zipfile
+ from pathlib import Path
+ 
+ ROOT=Path(__file__).resolve().parent;REPO=ROOT.parent;BUILD=REPO/'work/armor/build';SDK=Path(os.environ.get('EMPIRECRAFT_ARMOR_SDK',str(REPO/'work/armor/sdk')))
+-NAME='empirecraft-layered-armor-1.0.9.jar'
++NAME='empirecraft-layered-armor-1.1.0.jar'
+ MIXIN_CONFIG='empirecraft_armor.mixins.json'
+ def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+ def archive(path,entries):
+diff --git a/layered-armor/src/main/java/ua/empirecraft/armor/LayerInventory.java b/layered-armor/src/main/java/ua/empirecraft/armor/LayerInventory.java
+index 837cee8..96d999a 100644
+--- a/layered-armor/src/main/java/ua/empirecraft/armor/LayerInventory.java
++++ b/layered-armor/src/main/java/ua/empirecraft/armor/LayerInventory.java
+@@ -9,7 +9,9 @@ import net.minecraft.world.item.enchantment.EnchantmentHelper;
+ 
+ /** Twelve synchronized views of actual equipped pieces; no second persistent inventory. */
+ public final class LayerInventory {
+-    public static final int FIRST=46,COUNT=12,WIDTH=66;
++    public static final int FIRST=46,COUNT=12,WIDTH=76;
++    /** Panel geometry: four body columns, three layer rows, anchored to the inventory's left edge. */
++    public static final int ORIGIN_X=-72,ORIGIN_Y=10,STEP=18;
+     private final Player player;
+     private final AbstractContainerMenu menu;
+     private final List<Slot> own=new ArrayList<>(COUNT);
+@@ -21,10 +23,9 @@ public final class LayerInventory {
+     public LayerInventory(Player player,AbstractContainerMenu menu) {
+         this.player=player;this.menu=menu;
+         if(menu.slots.size()!=FIRST)throw new IllegalStateException("Unexpected player slot layout: "+menu.slots.size());
+-        int originX=Wardrobe.present()?WARDROBE_X:-58,originY=Wardrobe.present()?WARDROBE_Y:8;
+         for(int rank=0;rank<3;rank++)for(int row=0;row<4;row++) {
+             final int layer=rank,body=row;
+-            own.add(new Slot(views,rank*4+row,originX+rank*18,originY+row*18) {
++            own.add(new Slot(views,rank*4+row,ORIGIN_X+row*STEP,ORIGIN_Y+rank*STEP) {
+                 private boolean uncovered(){for(int above=layer+1;above<3;above++)if(!views.getItem(above*4+body).isEmpty())return false;return true;}
+                 @Override public boolean isActive(){return expanded;}
+                 @Override public boolean mayPlace(ItemStack item){return expanded&&uncovered()&&!Wardrobe.outfitWorn(player,body)&&!LayerData.layered(item)&&LayerData.slot(item)==LayerData.SLOTS.get(body)&&LayerData.rank(item)==layer;}
+@@ -38,8 +39,8 @@ public final class LayerInventory {
+     private void attach(){if(menu instanceof AddSlotAccess access)for(Slot slot:own)access.empirecraft$addSlot(slot);first=menu.slots.indexOf(own.get(0));}
+     /** The wardrobe menu rebuilds its own slots on every scroll; put the armor views back at the end. */
+     public LayerInventory ensureAttached(){if(!own.isEmpty()&&!menu.slots.contains(own.get(0))){attach();refresh();}return this;}
+-    /** Screen-space layout is fixed at construction; the wardrobe coordinates are shared with the panel. */
+-    public static final int WARDROBE_X=-90,WARDROBE_Y=20;
++    /** Panel coordinates are shared with the inventory screen that draws them. */
++    public static final int PANEL_TOP=2,PANEL_BOTTOM=68;
+     public int first(){return first;}
+     public boolean owns(Slot slot){return own.contains(slot);}
+     public boolean expanded(){return expanded;}
+diff --git a/layered-armor/src/main/java/ua/empirecraft/armor/LayeredArmor.java b/layered-armor/src/main/java/ua/empirecraft/armor/LayeredArmor.java
+index 6cd9a3b..1345c15 100644
+--- a/layered-armor/src/main/java/ua/empirecraft/armor/LayeredArmor.java
++++ b/layered-armor/src/main/java/ua/empirecraft/armor/LayeredArmor.java
+@@ -4,47 +4,44 @@ import java.util.*;
+ import net.minecraft.network.FriendlyByteBuf;
+ import net.minecraft.network.chat.Component;
+ import net.minecraft.resources.ResourceLocation;
+-import net.minecraft.world.SimpleMenuProvider;
+ import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+-import net.minecraft.world.inventory.MenuType;
+ import net.minecraftforge.common.MinecraftForge;
+-import net.minecraftforge.common.extensions.IForgeMenuType;
+ import net.minecraftforge.event.ItemAttributeModifierEvent;
+ import net.minecraftforge.event.entity.player.ItemTooltipEvent;
+ import net.minecraftforge.eventbus.api.*;
+ import net.minecraftforge.fml.common.Mod;
+-import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
++import net.minecraftforge.fml.DistExecutor;
++import net.minecraftforge.api.distmarker.Dist;
+ import net.minecraftforge.network.*;
+ import net.minecraftforge.network.simple.SimpleChannel;
+-import net.minecraftforge.registries.*;
++import ua.empirecraft.armor.client.LayerClient;
+ 
+ @Mod(LayeredArmor.ID)
+ public final class LayeredArmor {
+     public static final String ID="empirecraft_armor";
+-    private static final DeferredRegister<MenuType<?>> MENUS=DeferredRegister.create(ForgeRegistries.MENU_TYPES,ID);
+-    public static final RegistryObject<MenuType<LayerMenu>> MENU=MENUS.register("layers",()->IForgeMenuType.create((id,inv,data)->new LayerMenu(id,inv)));
+-    public static final SimpleChannel NETWORK=NetworkRegistry.newSimpleChannel(new ResourceLocation(ID,"main"),()->"2","2"::equals,"2"::equals);
++    public static final SimpleChannel NETWORK=NetworkRegistry.newSimpleChannel(new ResourceLocation(ID,"main"),()->"3","3"::equals,"3"::equals);
+     public record Toggle(boolean expanded) {}
+-    public record Open() {}
++    /** Server answer so the side panel always mirrors the menu the server actually accepts clicks for. */
++    public record State(boolean expanded) {}
+     public LayeredArmor() {
+-        MENUS.register(FMLJavaModLoadingContext.get().getModEventBus());MinecraftForge.EVENT_BUS.register(this);
++        MinecraftForge.EVENT_BUS.register(this);
+         NETWORK.registerMessage(0,Toggle.class,(packet,buffer)->buffer.writeBoolean(packet.expanded()),buffer->new Toggle(buffer.readBoolean()),(packet,context)->{
+             var ctx=context.get();ctx.enqueueWork(()->{
+-                var player=ctx.getSender();
++                var player=ctx.getSender();boolean now=false;
+                 if(player!=null&&player.isAlive()&&!player.isSpectator()&&player.containerMenu instanceof LayerInventoryAccess access&&access.empirecraft$layers()!=null) {
+                     var menu=player.containerMenu;
+                     access.empirecraft$layers().expanded(packet.expanded()).ensureAttached();
+                     menu.broadcastChanges();
++                    now=access.empirecraft$layers().expanded();
+                 }
++                if(player!=null)NETWORK.send(PacketDistributor.PLAYER.with(()->player),new State(now));
+             });ctx.setPacketHandled(true);
+         },Optional.of(NetworkDirection.PLAY_TO_SERVER));
+-        NETWORK.registerMessage(1,Open.class,(packet,buffer)->{},buffer->new Open(),(packet,context)->{
+-            var ctx=context.get();ctx.enqueueWork(()->{
+-                var player=ctx.getSender();
+-                if(player!=null&&player.isAlive()&&!player.isSpectator())
+-                    player.openMenu(new SimpleMenuProvider((id,inventory,actor)->new LayerMenu(id,inventory),Component.translatable("empirecraft.armor.title")));
+-            });ctx.setPacketHandled(true);
+-        },Optional.of(NetworkDirection.PLAY_TO_SERVER));
++        NETWORK.registerMessage(1,State.class,(packet,buffer)->buffer.writeBoolean(packet.expanded()),buffer->new State(buffer.readBoolean()),(packet,context)->{
++            var ctx=context.get();
++            ctx.enqueueWork(()->DistExecutor.unsafeRunWhenOn(Dist.CLIENT,()->()->LayerClient.receive(packet.expanded())));
++            ctx.setPacketHandled(true);
++        },Optional.of(NetworkDirection.PLAY_TO_CLIENT));
+     }
+     @SubscribeEvent(priority=EventPriority.HIGH) public void use(net.minecraftforge.event.entity.player.PlayerInteractEvent.RightClickItem event){ArmorUse.use(event);}
+     @SubscribeEvent(priority=EventPriority.LOWEST) public void attributes(ItemAttributeModifierEvent event) {
+diff --git a/layered-armor/src/main/java/ua/empirecraft/armor/client/ArmorLabels.java b/layered-armor/src/main/java/ua/empirecraft/armor/client/ArmorLabels.java
+index 2bde5fc..17caed8 100644
+--- a/layered-armor/src/main/java/ua/empirecraft/armor/client/ArmorLabels.java
++++ b/layered-armor/src/main/java/ua/empirecraft/armor/client/ArmorLabels.java
+@@ -10,4 +10,7 @@ public final class ArmorLabels {
+     public static Component conflict(){return Component.translatableWithFallback("empirecraft.armor.conflict","Take off the clothing on this body part before adding another armor layer.");}
+     public static Component rank(int rank){return Component.translatableWithFallback("empirecraft.armor.rank."+rank,switch(rank){case 0->"Padding";case 1->"Mail";case 2->"Outer";default->throw new IllegalArgumentException("Unknown armor layer");});}
+     public static Component curios(){return Component.translatableWithFallback("empirecraft.armor.curios","Rings, amulets and clothing");}
++    public static Component body(int body){return Component.translatableWithFallback("empirecraft.armor.body."+body,switch(body){case 0->"Helmet";case 1->"Chestplate";case 2->"Leggings";case 3->"Boots";default->throw new IllegalArgumentException("Unknown armor body");});}
++    /** Hover hint that replaces the old marker items and printed titles. */
++    public static Component slot(int rank,int body){return body(body).copy().append(Component.literal(" · ")).append(rank(rank));}
+ }
+diff --git a/layered-armor/src/main/java/ua/empirecraft/armor/client/CuriosTab.java b/layered-armor/src/main/java/ua/empirecraft/armor/client/CuriosTab.java
+new file mode 100644
+index 0000000..452a366
+--- /dev/null
++++ b/layered-armor/src/main/java/ua/empirecraft/armor/client/CuriosTab.java
+@@ -0,0 +1,24 @@
++package ua.empirecraft.armor.client;
++
++import net.minecraft.client.gui.components.AbstractWidget;
++import net.minecraft.client.gui.components.Renderable;
++import net.minecraft.client.gui.screens.Screen;
++import net.minecraft.client.gui.screens.inventory.InventoryScreen;
++import ua.empirecraft.armor.LayerInventory;
++import ua.empirecraft.armor.LayerInventoryAccess;
++
++/** Keeps the Curios tab out of the way while the armor layer panel is unfolded. */
++public final class CuriosTab {
++    private static final String BUTTON="top.theillusivec4.curios.client.gui.CuriosButton";
++    private CuriosTab() {}
++    public static void align(Screen screen) {
++        if(!(screen instanceof InventoryScreen inventory))return;
++        if(!(inventory.getMenu() instanceof LayerInventoryAccess access))return;
++        LayerInventory layers=access.empirecraft$layers();
++        boolean hidden=layers!=null&&layers.expanded();
++        for(Renderable renderable:inventory.renderables) {
++            if(!BUTTON.equals(renderable.getClass().getName()))continue;
++            if(renderable instanceof AbstractWidget widget)widget.visible=!hidden;
++        }
++    }
++}
+diff --git a/layered-armor/src/main/java/ua/empirecraft/armor/client/LayerClient.java b/layered-armor/src/main/java/ua/empirecraft/armor/client/LayerClient.java
+index 76ad084..3dec779 100644
+--- a/layered-armor/src/main/java/ua/empirecraft/armor/client/LayerClient.java
++++ b/layered-armor/src/main/java/ua/empirecraft/armor/client/LayerClient.java
+@@ -2,26 +2,44 @@ package ua.empirecraft.armor.client;
+ import net.minecraft.client.Minecraft;
+ import net.minecraft.client.gui.components.Button;
+ import net.minecraft.client.gui.components.Tooltip;
+-import net.minecraft.network.chat.Component;
+-import net.minecraft.client.gui.screens.MenuScreens;
+ import net.minecraft.client.gui.screens.inventory.InventoryScreen;
++import net.minecraft.network.chat.Component;
+ import net.minecraftforge.api.distmarker.Dist;
+ import net.minecraftforge.client.event.ScreenEvent;
+ import net.minecraftforge.eventbus.api.SubscribeEvent;
+ import net.minecraftforge.fml.common.Mod;
+-import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
+ import ua.empirecraft.armor.*;
++/** Side-panel toggle of the armor layers inside the normal inventory screen. */
+ @Mod.EventBusSubscriber(modid=LayeredArmor.ID,value=Dist.CLIENT)
+ public final class LayerClient {
++    private LayerClient() {}
+     @SubscribeEvent public static void inventory(ScreenEvent.Init.Post event) {
+-        if(event.getScreen() instanceof InventoryScreen screen) {
+-            event.addListener(Button.builder(Component.literal("«"),button->
+-                    LayeredArmor.NETWORK.sendToServer(new LayeredArmor.Open()))
+-                .bounds(screen.getGuiLeft()+26,screen.getGuiTop()+8,13,13).tooltip(Tooltip.create(ArmorLabels.button())).build());
+-        }
++        if(!(event.getScreen() instanceof InventoryScreen screen))return;
++        if(!(screen.getMenu() instanceof LayerInventoryAccess access))return;
++        LayerInventory state=access.empirecraft$layers();
++        if(state==null)return;
++        boolean open=state.expanded();
++        event.addListener(Button.builder(Component.literal(open?"»":"«"),button->toggle(screen,state))
++            .bounds(screen.getGuiLeft()+screen.getXSize()-15,screen.getGuiTop()+5,13,13)
++            .tooltip(Tooltip.create(ArmorLabels.button())).build());
++    }
++    private static void toggle(InventoryScreen screen,LayerInventory state) {
++        boolean next=!state.expanded();
++        state.expanded(next);
++        LayeredArmor.NETWORK.sendToServer(new LayeredArmor.Toggle(next));
++        resize(screen);
++    }
++    /** Applies the authoritative server state; a rejected toggle snaps the panel back. */
++    public static void receive(boolean expanded) {
++        Minecraft minecraft=Minecraft.getInstance();
++        if(!(minecraft.screen instanceof InventoryScreen screen)||!(screen.getMenu() instanceof LayerInventoryAccess access))return;
++        LayerInventory state=access.empirecraft$layers();
++        if(state==null||state.expanded()==expanded)return;
++        state.expanded(expanded);
++        resize(screen);
+     }
+-    @Mod.EventBusSubscriber(modid=LayeredArmor.ID,value=Dist.CLIENT,bus=Mod.EventBusSubscriber.Bus.MOD)
+-    public static final class Registration {
+-        @SubscribeEvent public static void setup(FMLClientSetupEvent event){event.enqueueWork(()->MenuScreens.register(LayeredArmor.MENU.get(),LayerScreen::new));}
++    private static void resize(InventoryScreen screen) {
++        Minecraft minecraft=Minecraft.getInstance();
++        screen.resize(minecraft,minecraft.getWindow().getGuiScaledWidth(),minecraft.getWindow().getGuiScaledHeight());
+     }
+ }
+diff --git a/layered-armor/src/main/java/ua/empirecraft/armor/mixin/CurioMenuMixin.java b/layered-armor/src/main/java/ua/empirecraft/armor/mixin/CurioMenuMixin.java
+index dd87bb9..ee7acf1 100644
+--- a/layered-armor/src/main/java/ua/empirecraft/armor/mixin/CurioMenuMixin.java
++++ b/layered-armor/src/main/java/ua/empirecraft/armor/mixin/CurioMenuMixin.java
+@@ -7,14 +7,14 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+ import ua.empirecraft.armor.LayerInventory;
+ import ua.empirecraft.armor.LayerInventoryAccess;
+ 
+-/** The Curios wardrobe rebuilds its own slots on every page change; keep the armor views at the end. */
++/** Curios rebuilds its own slot list on every page change; the armor views stay attached only while opened. */
+ @Mixin(targets="top.theillusivec4.curios.common.inventory.container.CuriosContainer",remap=false)
+ public abstract class CurioMenuMixin {
+     @Inject(method={"<init>","scrollToIndex"},at=@At("RETURN"),remap=false)
+     private void empirecraft$attachLayers(CallbackInfo ci) {
+         if((Object)this instanceof LayerInventoryAccess access) {
+             LayerInventory layers=access.empirecraft$layers();
+-            if(layers!=null)layers.expanded(true).ensureAttached();
++            if(layers!=null&&layers.expanded())layers.ensureAttached();
+         }
+     }
+ }
+diff --git a/layered-armor/src/main/java/ua/empirecraft/armor/mixin/client/CurioButtonMixin.java b/layered-armor/src/main/java/ua/empirecraft/armor/mixin/client/CurioButtonMixin.java
+index ade80f7..4ac31d3 100644
+--- a/layered-armor/src/main/java/ua/empirecraft/armor/mixin/client/CurioButtonMixin.java
++++ b/layered-armor/src/main/java/ua/empirecraft/armor/mixin/client/CurioButtonMixin.java
+@@ -5,12 +5,13 @@ import org.spongepowered.asm.mixin.Mixin;
+ import org.spongepowered.asm.mixin.injection.At;
+ import org.spongepowered.asm.mixin.injection.Inject;
+ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
++import ua.empirecraft.armor.client.CuriosTab;
+ 
+-/** One wardrobe button: the armor button opens the Curios screen, so Curios' own button is not added. */
++/** The Curios tab would hang over the opened layer panel, so it stays hidden until the panel is folded away. */
+ @Mixin(targets="top.theillusivec4.curios.client.gui.GuiEventHandler",remap=false)
+ public abstract class CurioButtonMixin {
+-    @Inject(method="onInventoryGuiInit",at=@At("HEAD"),cancellable=true,remap=false)
+-    private void empirecraft$noSecondButton(ScreenEvent.Init.Post event,CallbackInfo ci) {
+-        if(event.getScreen() instanceof net.minecraft.client.gui.screens.inventory.InventoryScreen)ci.cancel();
++    @Inject(method="onInventoryGuiInit",at=@At("RETURN"),remap=false)
++    private void empirecraft$keepClearOfPanel(ScreenEvent.Init.Post event,CallbackInfo ci) {
++        CuriosTab.align(event.getScreen());
+     }
+ }
+diff --git a/layered-armor/src/main/java/ua/empirecraft/armor/mixin/client/InventoryPanelMixin.java b/layered-armor/src/main/java/ua/empirecraft/armor/mixin/client/InventoryPanelMixin.java
+index 733dbff..61d23d7 100644
+--- a/layered-armor/src/main/java/ua/empirecraft/armor/mixin/client/InventoryPanelMixin.java
++++ b/layered-armor/src/main/java/ua/empirecraft/armor/mixin/client/InventoryPanelMixin.java
+@@ -1,23 +1,32 @@
+ package ua.empirecraft.armor.mixin.client;
++import com.mojang.blaze3d.systems.RenderSystem;
+ import net.minecraft.client.gui.GuiGraphics;
+-import net.minecraft.client.gui.components.AbstractWidget;
+ import net.minecraft.client.gui.screens.inventory.*;
+ import net.minecraft.network.chat.Component;
+ import net.minecraft.world.entity.player.Inventory;
+ import net.minecraft.world.inventory.InventoryMenu;
++import net.minecraft.world.inventory.Slot;
+ import net.minecraft.world.item.*;
+ import org.spongepowered.asm.mixin.*;
+ import org.spongepowered.asm.mixin.injection.*;
+ import org.spongepowered.asm.mixin.injection.callback.*;
+ import ua.empirecraft.armor.*;
+ import ua.empirecraft.armor.client.*;
++/** Opens the armor layer grid as a side panel of the normal inventory instead of a separate menu. */
+ @Mixin(value=InventoryScreen.class,remap=false)
+ public abstract class InventoryPanelMixin extends AbstractContainerScreen<InventoryMenu> {
++    @Unique private static final float[][] EMPIRECRAFT$TINT={{1f,.78f,.58f},{.78f,.82f,.88f},{.66f,.8f,1f}};
++    @Unique private static ItemStack[] EMPIRECRAFT$ICONS;
+     protected InventoryPanelMixin(InventoryMenu menu,Inventory inventory,Component title){super(menu,inventory,title);}
+     @Unique private LayerInventory empirecraft$state(){return ((LayerInventoryAccess)menu).empirecraft$layers();}
++    @Unique private boolean empirecraft$open(){LayerInventory state=empirecraft$state();return state!=null&&state.expanded();}
++    @Unique private static ItemStack[] empirecraft$icons(){
++        if(EMPIRECRAFT$ICONS==null)EMPIRECRAFT$ICONS=new ItemStack[]{new ItemStack(Items.IRON_HELMET),new ItemStack(Items.IRON_CHESTPLATE),new ItemStack(Items.IRON_LEGGINGS),new ItemStack(Items.IRON_BOOTS)};
++        return EMPIRECRAFT$ICONS;
++    }
+     @Inject(remap=false,method="m_7856_()V",at=@At("TAIL"))
+     private void layout(CallbackInfo ci) {
+-        if(Wardrobe.present()||!empirecraft$state().expanded())return;
++        if(!empirecraft$open())return;
+         int before=leftPos;
+         int centered=(width-imageWidth+LayerInventory.WIDTH)/2;
+         int minimum=LayerInventory.WIDTH+2;
+@@ -26,29 +35,41 @@ public abstract class InventoryPanelMixin extends AbstractContainerScreen<Invent
+     }
+     @Inject(remap=false,method="m_7286_(Lnet/minecraft/client/gui/GuiGraphics;FII)V",at=@At("TAIL"))
+     private void panel(GuiGraphics gui,float partial,int x,int y,CallbackInfo ci) {
+-        if(!empirecraft$state().expanded())return;
+-        gui.fill(leftPos-LayerInventory.WIDTH,topPos-14,leftPos-3,topPos+82,0xff373737);
+-        gui.fill(leftPos-LayerInventory.WIDTH+1,topPos-13,leftPos-4,topPos+81,0xffc6c6c6);
+-        Item[] icons={Items.LEATHER_CHESTPLATE,Items.CHAINMAIL_CHESTPLATE,Items.IRON_CHESTPLATE};
++        if(!empirecraft$open())return;
++        int left=leftPos-LayerInventory.WIDTH,right=leftPos-2,top=topPos+LayerInventory.PANEL_TOP,bottom=topPos+LayerInventory.PANEL_BOTTOM;
++        gui.fill(left,top,right,bottom,0xff2b2b2b);
++        gui.fill(left+1,top+1,right-1,bottom-1,0xffc6c6c6);
++        gui.fill(left+1,top+1,right-1,top+2,0xffffffff);
+         for(int rank=0;rank<3;rank++) {
+-            int sx=leftPos-58+rank*18;
+-            gui.renderItem(new ItemStack(icons[rank]),sx,topPos-12);
+-            for(int row=0;row<4;row++) {
+-                int sy=topPos+8+row*18;
+-                gui.fill(sx-1,sy-1,sx+17,sy+17,0xff373737);
+-                gui.fill(sx,sy,sx+17,sy+17,0xffffffff);
+-                gui.fill(sx,sy,sx+16,sy+16,0xff8b8b8b);
+-            }
++            int band=topPos+LayerInventory.ORIGIN_Y+rank*LayerInventory.STEP;
++            gui.fill(left+1,band-2,left+3,band+LayerInventory.STEP-2,empirecraft$colour(rank));
++        }
++    }
++    @Inject(remap=false,method="m_88315_(Lnet/minecraft/client/gui/GuiGraphics;IIF)V",at=@At("TAIL"))
++    private void ghosts(GuiGraphics gui,int x,int y,float partial,CallbackInfo ci) {
++        if(!empirecraft$open())return;
++        for(int rank=0;rank<3;rank++)for(int body=0;body<4;body++) {
++            Slot slot=menu.getSlot(LayerInventory.FIRST+rank*4+body);
++            if(slot==null||!slot.isActive()||slot.hasItem())continue;
++            float[] tint=EMPIRECRAFT$TINT[rank];
++            RenderSystem.enableBlend();
++            RenderSystem.setShaderColor(tint[0],tint[1],tint[2],.32f);
++            gui.renderFakeItem(empirecraft$icons()[body],leftPos+LayerInventory.ORIGIN_X+body*LayerInventory.STEP,topPos+LayerInventory.ORIGIN_Y+rank*LayerInventory.STEP);
++            RenderSystem.setShaderColor(1f,1f,1f,1f);
++            RenderSystem.disableBlend();
+         }
++        Slot hovered=hoveredSlot;
++        if(hovered!=null&&hovered.index>=LayerInventory.FIRST&&hovered.index<LayerInventory.FIRST+LayerInventory.COUNT) {
++            int index=hovered.index-LayerInventory.FIRST;
++            gui.renderTooltip(font,ArmorLabels.slot(index/4,index%4),x,y);
++        }
++    }
++    @Unique private static int empirecraft$colour(int rank) {
++        float[] tint=EMPIRECRAFT$TINT[rank];
++        return 0xff000000|((int)(tint[0]*255)<<16)|((int)(tint[1]*255)<<8)|(int)(tint[2]*255);
+     }
+     @Inject(remap=false,method="m_6774_(IIIIDD)Z",at=@At("HEAD"),cancellable=true)
+     private void inside(int left,int top,int mouseX,int mouseY,double x,double y,CallbackInfoReturnable<Boolean> cir) {
+-        if(empirecraft$state().expanded()&&x>=leftPos-LayerInventory.WIDTH&&x<leftPos&&y>=topPos-14&&y<topPos+82)cir.setReturnValue(PanelShift.FALSE);
+-    }
+-    @Inject(remap=false,method="m_88315_(Lnet/minecraft/client/gui/GuiGraphics;IIF)V",at=@At("TAIL"))
+-    private void tooltip(GuiGraphics gui,int x,int y,float partial,CallbackInfo ci) {
+-        if(!empirecraft$state().expanded())return;
+-        for(int rank=0;rank<3;rank++)if(x>=leftPos-58+rank*18&&x<leftPos-42+rank*18&&y>=topPos-12&&y<topPos+4)
+-            gui.renderTooltip(font,ArmorLabels.rank(rank),x,y);
++        if(empirecraft$open()&&x>=leftPos-LayerInventory.WIDTH&&x<leftPos&&y>=topPos+LayerInventory.PANEL_TOP&&y<topPos+LayerInventory.PANEL_BOTTOM)cir.setReturnValue(PanelShift.FALSE);
+     }
+ }
+diff --git a/layered-armor/src/main/resources/META-INF/mods.toml b/layered-armor/src/main/resources/META-INF/mods.toml
+index 9b4b407..c5edb79 100644
+--- a/layered-armor/src/main/resources/META-INF/mods.toml
++++ b/layered-armor/src/main/resources/META-INF/mods.toml
+@@ -3,7 +3,7 @@ loaderVersion="[47,)"
+ license="MIT"
+ [[mods]]
+ modId="empirecraft_armor"
+-version="1.0.9"
++version="1.1.0"
+ displayName="Empirecraft Layered Armor"
+ description='''Wear padded armor, mail and outer armor sequentially with independent durability and a synchronized inventory view.'''
+ [[dependencies.empirecraft_armor]]
+diff --git a/layered-armor/src/main/resources/assets/empirecraft_armor/lang/en_us.json b/layered-armor/src/main/resources/assets/empirecraft_armor/lang/en_us.json
+index 9aba495..66e963b 100644
+--- a/layered-armor/src/main/resources/assets/empirecraft_armor/lang/en_us.json
++++ b/layered-armor/src/main/resources/assets/empirecraft_armor/lang/en_us.json
+@@ -7,5 +7,9 @@
+   "empirecraft.armor.rank.0": "Padding",
+   "empirecraft.armor.rank.1": "Mail",
+   "empirecraft.armor.rank.2": "Outer",
++  "empirecraft.armor.body.0": "Helmet",
++  "empirecraft.armor.body.1": "Chestplate",
++  "empirecraft.armor.body.2": "Leggings",
++  "empirecraft.armor.body.3": "Boots",
+   "empirecraft.armor.curios": "Rings, amulets and clothing"
+ }
+diff --git a/layered-armor/src/main/resources/assets/empirecraft_armor/lang/ru_ru.json b/layered-armor/src/main/resources/assets/empirecraft_armor/lang/ru_ru.json
+index 72fab8e..3b50a16 100644
+--- a/layered-armor/src/main/resources/assets/empirecraft_armor/lang/ru_ru.json
++++ b/layered-armor/src/main/resources/assets/empirecraft_armor/lang/ru_ru.json
+@@ -7,5 +7,9 @@
+   "empirecraft.armor.rank.0": "Подкладка",
+   "empirecraft.armor.rank.1": "Кольчуга",
+   "empirecraft.armor.rank.2": "Панцирь",
++  "empirecraft.armor.body.0": "Шлем",
++  "empirecraft.armor.body.1": "Нагрудник",
++  "empirecraft.armor.body.2": "Поножи",
++  "empirecraft.armor.body.3": "Ботинки",
+   "empirecraft.armor.curios": "Кольца, амулеты и одежда"
+ }
+diff --git a/layered-armor/src/main/resources/assets/empirecraft_armor/lang/uk_ua.json b/layered-armor/src/main/resources/assets/empirecraft_armor/lang/uk_ua.json
+index 9d3561c..a1e9067 100644
+--- a/layered-armor/src/main/resources/assets/empirecraft_armor/lang/uk_ua.json
++++ b/layered-armor/src/main/resources/assets/empirecraft_armor/lang/uk_ua.json
+@@ -6,5 +6,9 @@
+   "empirecraft.armor.order": "Спершу зніміть зовнішню броню. Порядок: підкладка → кольчуга → панцир.",
+   "empirecraft.armor.rank.0": "Підкладка",
+   "empirecraft.armor.rank.1": "Кольчуга",
+-  "empirecraft.armor.rank.2": "Панцир"
++  "empirecraft.armor.rank.2": "Панцир",
++  "empirecraft.armor.body.0": "Шолом",
++  "empirecraft.armor.body.1": "Нагрудник",
++  "empirecraft.armor.body.2": "Наголінники",
++  "empirecraft.armor.body.3": "Чоботи"
+ }
+diff --git a/layered-armor/tests/ArmorProbe.java b/layered-armor/tests/ArmorProbe.java
+index e48f582..eb25d29 100644
+--- a/layered-armor/tests/ArmorProbe.java
++++ b/layered-armor/tests/ArmorProbe.java
+@@ -93,15 +93,17 @@ public final class ArmorProbe {
+         clear(p);
+     }
+     private void menu(ServerPlayer p) {
+-        clear(p);p.setItemSlot(EquipmentSlot.HEAD,three());AbstractContainerMenu menu=new LayerMenu(7,p.getInventory());
+-        check(menu.getSlot(0).getItem().is(Items.LEATHER_HELMET)&&menu.getSlot(4).getItem().is(Items.CHAINMAIL_HELMET)&&menu.getSlot(8).getItem().is(Items.IRON_HELMET),"expanded menu shows each real layer separately");
+-        check(!menu.getSlot(0).mayPickup(p)&&!menu.getSlot(4).mayPickup(p)&&menu.getSlot(8).mayPickup(p),"expanded menu enforces outer-first removal");
+-        menu.clicked(8,0,ClickType.PICKUP,p);
+-        check(p.getItemBySlot(EquipmentSlot.HEAD).is(Items.CHAINMAIL_HELMET)&&menu.getCarried().is(Items.IRON_HELMET),"expanded slot extraction changes the real equipment atomically");
++        clear(p);p.setItemSlot(EquipmentSlot.HEAD,three());
++        var menu=p.inventoryMenu;var state=((LayerInventoryAccess)menu).empirecraft$layers();state.expanded(true);menu.broadcastChanges();
++        check(menu.getSlot(46).getItem().is(Items.LEATHER_HELMET)&&menu.getSlot(50).getItem().is(Items.CHAINMAIL_HELMET)&&menu.getSlot(54).getItem().is(Items.IRON_HELMET),"expanded panel shows each real layer separately");
++        check(!menu.getSlot(46).mayPickup(p)&&!menu.getSlot(50).mayPickup(p)&&menu.getSlot(54).mayPickup(p),"expanded panel enforces outer-first removal");
++        menu.clicked(54,0,ClickType.PICKUP,p);
++        check(p.getItemBySlot(EquipmentSlot.HEAD).is(Items.CHAINMAIL_HELMET)&&menu.getCarried().is(Items.IRON_HELMET),"panel slot extraction changes the real equipment atomically");
+         menu.setCarried(ItemStack.EMPTY);p.getItemBySlot(EquipmentSlot.HEAD).setDamageValue(7);menu.broadcastChanges();
+-        check(menu.getSlot(4).getItem().getDamageValue()==7,"open menu refreshes combat damage instead of restoring stale snapshots");
+-        menu.clicked(4,0,ClickType.PICKUP,p);check(menu.getCarried().getDamageValue()==7,"taking damaged mail cannot duplicate its old durability");
+-        menu.removed(p);check(java.util.stream.IntStream.range(0,36).anyMatch(i->p.getInventory().getItem(i).is(Items.CHAINMAIL_HELMET)),"closing the expanded view returns the carried layer to inventory");
++        check(menu.getSlot(50).getItem().getDamageValue()==7,"open panel refreshes combat damage instead of restoring stale snapshots");
++        menu.clicked(50,0,ClickType.PICKUP,p);check(menu.getCarried().getDamageValue()==7,"taking damaged mail cannot duplicate its old durability");
++        menu.setCarried(ItemStack.EMPTY);state.expanded(false);menu.broadcastChanges();
++        check(!menu.getSlot(54).isActive()&&p.getItemBySlot(EquipmentSlot.HEAD).is(Items.CHAINMAIL_HELMET),"closing the panel hides layer slots without touching equipment");
+         clear(p);
+     }
+     private void durability(ServerPlayer p) throws Exception {

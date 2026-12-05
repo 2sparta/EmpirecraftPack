@@ -24,9 +24,9 @@ Towny — це Bukkit-плагін, а пак — чистий NeoForge. Том�
 
 | система | Bukkit-файлів | статус |
 |---|---|---|
-| `feudal` (126 файлів) | 50 | плагін, не переноситься |
-| `towny-recruits` (116) | 8 + Towny API | плагін+мод для Mohist, не переноситься |
-| `claim-guard` (27) | 12 + Towny API | серверний мод для Mohist, не переноситься |
+| `feudal` (126 файлів) | 50 | **міста/нації/клейми перенесено** в `townyforge`; маєтки, податки й васалітет — ні |
+| `towny-recruits` (116) | 8 + Towny API | мод `recruits-1.21.1-1.15.2.jar` у пакі; зв'язки «місто наймає загін» немає |
+| `claim-guard` (27) | 12 + Towny API | **перекрито** `townyforge`: лом, ставка, використання блока в чужому чанку |
 | `chat-channels` (10) | 1 | плагін ChatPlus, не переноситься |
 | `titles` (3) | 2 | плагін, не переноситься |
 
@@ -39,8 +39,26 @@ Towny — це Bukkit-плагін, а пак — чистий NeoForge. Том�
   `SimpleChannel` замінено на NeoForge payloads (`RegisterPayloadHandlersEvent`, `CustomPacketPayload`,
   `StreamCodec`, `PacketDistributor`), сесії з токеном/ре revision/лімітом запитів збережено,
   `ForgeRegistries` → `BuiltInRegistries`, `mouseScrolled`/`renderBackground` під 1.21.
-  Jar: `empirecraft-town-menus-3.0.0.jar` (47 005 байт, sha256 `58edbdca…`) — у `mods/` **не** ставив:
-  меню без перенесеного `bridge` (Towny-дані) нічого не показують.
+  Jar: `empirecraft-town-menus-3.0.0.jar` (47 005 байт, sha256 `58edbdca…`) — **у `mods/`**:
+  дані дає `empirecraft-townymap-1.14.1-neoforge.jar`.
+
+## townyforge — міста замість плагіна (новий мод)
+
+`TownyAccess` у бриджі вже вмів читати нативний снапшот
+(`ua.empirecraft.townyforge.TownyForge.integrationSnapshot()`), але самого провайдера
+не існувало. Тепер він є: `mods/empirecraft-towns-1.0.0.jar` (4 класи, MIT,
+sha256 `478e3f76…`, джерела `neoforge/townforge`).
+
+- `TownStore` — `SavedData` світу: міста (мер, жителі, колір, спавн), нації (столиця, колір),
+  клейми ключем `dim/x/z`. Жителі й клейми — множини, тому снапшот не торкається чанків.
+- `TownyForge` — `integrationSnapshot()` віддає рівно той JSON, що чекає `ForgeData` бриджа
+  (`towns`/`nations`/`claims`), `feudalMap()` — порожні `estates`/`points` (маєтків немає).
+- `ClaimGuard` — `BlockEvent.BreakEvent`, `EntityPlaceEvent`, `PlayerInteractEvent.RightClickBlock/Item`:
+  у чужому чанку дію відхилено, оператор (permission 2) обходить.
+- `/town new|claim|unclaim|info|list|add|leave|color|delete`, `/nation new|join|leave|info|list`.
+  Ліміт клеймів — 4 на жителя (мінімум 4), новий чанк має межувати з містом, останній не знімається.
+
+Не перенесено: податки, васалітет/маєтки, війни, титули, зв'язка з `recruits`.
 
 ## Моди, розблоковані Immersive Smithing (GPL-3.0, автор otectus)
 

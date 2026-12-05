@@ -1,6 +1,6 @@
 # Статус переноса на 1.21.1 NeoForge
 
-Обновлено 2026-12-04.
+Обновлено 2026-12-05.
 
 ## Решения по составу пака
 
@@ -140,6 +140,30 @@ python3 build.py provenance
 
 Система флагов переносится позже и цепляется к Sable, см. `SHIP-FLAGS.md`.
 
+## Towny → `townyforge` (мод вместо плагина), 05.12.2026
+
+Бридж `empirecraft_townymap` переносился с расчётом на нативный провайдер
+`ua.empirecraft.townyforge.TownyForge` (`integrationSnapshot()`/`feudalMap()`); провайдера
+не существовало ни в паке, ни в исходниках. Написан мод `mods/empirecraft-towns-1.0.0.jar`
+(джерела `neoforge/townforge`, MIT, 4 класи): `SavedData` міст/націй/клеймів, захист
+лома/ставки/використання, `/town` і `/nation`, JSON-снапшот того ж контракту, що чекає `ForgeData`.
+
+Поряд з ним у пак поставлено те, що раніше чекало на бридж:
+`mods/empirecraft-townymap-1.14.1-neoforge.jar` (68 джерел, 358 181 байт, sha256 `66bb5400…`)
+і `mods/empirecraft-town-menus-3.0.0.jar` (sha256 `58edbdca…`).
+
+Что переписано в бридже: JourneyMap API 2.0 (`Context` → `journeymap.api.v2.client.display`,
+`OverlayShapeProps`-рекорд), TFC `Climate.getAverageRainfall` и
+`ICalendar.getAbsoluteCalendarMonthOfYear`, Sable вместо Valkyrien Skies
+(`SubLevelContainer`/`SubLevel` по UUID, `Ships`), payload-сеть NeoForge, NBT через
+`NbtAccounter`/`DataComponents`/`Component`-ы, миксины ChatPlus без `remap=false`
+(имена mojmap вместо SRG), `ResourceLocation.parse/fromNamespaceAndPath`, `mouseScrolled`
+с 4 аргументами, `renderBackground(GuiGraphics,int,int,float)`.
+
+Проверено: `build.py towny-map` → 0 ошибок, `PASS`; `build.py townforge` → 0 ошибок, `PASS`;
+`verify_pack.py` → `PACK_VERIFY_PASS` (155 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=5`.
+В игре не проверялось.
+
 ## Заблокировано отсутствием базовых модов на 1.21.1
 
 | мод | чего ждёт |
@@ -147,8 +171,8 @@ python3 build.py provenance
 | `chinese-weapons` | `armory` и `forging` — патч их предметов; апстрим `chineseweapons` 1.21.1 в паке |
 | `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует (проверено на CurseForge — только 1.20.1); наш порт `mods/immersive-smithing-1.3.1-empirecraft.1.jar` собран под NeoForge 21.1 и проходит `verify_pack.py`, в игре не проверялся |
 | `accurate-hitboxes` | патч выброшен: он правил геометрию китов Wonderous Sea (`BetterCombatGeometry`), а этот мод из пака исключён; апстрим `accurate_hitboxes-2.1.1` стоит в паке без патча |
-| `claim-guard`, `pack-fixes`, `bridge`, `towny-recruits` | `townyforge`/`FleetNative` — бридж на Bukkit, переносится на Towny напрямую |
-| `world-rules`: `NaturalRenewal`, `PvpMigration` | участковое семплирование и миграция приватов — нужен Towny 1.21.1; ядро правил уже в паке |
+| `pack-fixes`, `towny-recruits` | `pack-fixes` ждёт своей очереди; рекруты есть модом, связки с городом нет. `claim-guard` и `bridge` закрыты: `empirecraft-towns` + `empirecraft-townymap` в паке |
+| `world-rules`: `NaturalRenewal`, `PvpMigration` | участковое семплирование и миграция приватов — теперь возможны поверх `townyforge` (`TownStore.townAt`); ядро правил уже в паке |
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.
 

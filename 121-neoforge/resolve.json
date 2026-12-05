@@ -964,12 +964,6 @@
     "curseforge": null
   },
   {
-    "jar": "empirecraft-town-menus-1.2.0.jar",
-    "kind": "own",
-    "modrinth": null,
-    "curseforge": null
-  },
-  {
     "jar": "empirecraft-towny-forge-0.6.0.jar",
     "kind": "own",
     "modrinth": null,
@@ -2320,5 +2314,35 @@
     "note": "Своё оформление меню/экранов; JEI опционально",
     "mr_status": "NONE",
     "cf_status": "NONE"
+  },
+  {
+    "jar": "empirecraft-townymap-1.14.1-neoforge.jar",
+    "key": "empirecraft_townymap",
+    "kind": "own",
+    "modrinth": null,
+    "curseforge": null,
+    "resolution": "OWN_PORT",
+    "note": "перенос Bukkit-плагина bridge/empirecraft_townymap на NeoForge 21.1: JourneyMap API 2.0 (Context в client.display, OverlayShapeProps-рекорд), TFC Climate.getAverageRainfall и ICalendar.getAbsoluteCalendarMonthOfYear, Sable вместо Valkyrien Skies (SubLevel по UUID), payload-сеть NeoForge, NBT через NbtAccounter/DataComponents, миксины ChatPlus без refmap",
+    "sha256": "66bb540033375b162f4ef5bcce94f16289759aae3f92421217bdf05539e7cb97"
+  },
+  {
+    "jar": "empirecraft-town-menus-3.0.0.jar",
+    "key": "empirecraft_town_menus",
+    "kind": "own",
+    "modrinth": null,
+    "curseforge": null,
+    "resolution": "OWN_PORT",
+    "note": "экраны міста/ринку/гільдії на NeoForge payloads; дані бере з empirecraft_townymap",
+    "sha256": "58edbdca9cdcb5fc3ba03db8d2860d02bd6cb7c1f3d69486229b3dd0cb729e02"
+  },
+  {
+    "jar": "empirecraft-towns-1.0.0.jar",
+    "key": "townyforge",
+    "kind": "own",
+    "modrinth": null,
+    "curseforge": null,
+    "resolution": "OWN_PORT",
+    "note": "замена Towny-плагина на мод: міста, нації, клейми по чанках, захист лома/ставки/використання, /town і /nation; SavedData у світі, JSON-снапшот для карті (integrationSnapshot/feudalMap)",
+    "sha256": "478e3f76cd524574345002dda02be6414b68f691febdc2f7f18b731bd60a8097"
   }
 ]
