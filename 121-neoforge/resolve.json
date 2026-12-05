@@ -801,8 +801,8 @@
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "note": "3/4 феодального плагіна: васальні договори (ContractTerms/ContractBook) на SavedData, гільдії з ролями й замовленнями (ескроу в GOLD), валюта на золотому резерві поверх EconomyStore — /currency create|info|list|deposit|issue|burn|redeem|buy|sell|give, курс і ціна за інтегралом dR/dq = R/M. Ще не перенесено: ринки/аукціони/ярмарки, етапи й рейтинги замовлень, флот, армія, меню, Discord",
-    "sha256": "fb98c1a136ba7edfea0ac2803265bca1bd37ac957339a7ad6da31d1596d219e3"
+    "note": "Феодальний плагін: договори (SavedData), гільдії та замовлення (SavedData + ескроу GOLD), валюта на золотому резерві (/currency, крива R/M поверх EconomyStore), ринки (/market: лавки міст з радіусом, витрина зі зберіганням предметів у NBT, купівля, тариф 5% у казну, повернення прострочених лотів при вході). Ще не перенесено: аукціони/ярмарки/графіки, обмінний відділ валюти, етапи й рейтинги замовлень, флот, армія, меню, Discord",
+    "sha256": "00e40e56d5b130a86c66c8b994062d2e7bc066de902cef2b9b6b345404790bbb"
   },
   {
     "jar": "empirecraft-forging-1.2.1.jar",
