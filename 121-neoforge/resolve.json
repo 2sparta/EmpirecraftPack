@@ -2025,7 +2025,7 @@
     "note": "отказываемся целиком; паруса и корпус — Create: Aeronautics / Sable"
   },
   {
-    "jar": "weaversparadise-1.6.4.1-empirecraft.5.jar",
+    "jar": "weaversparadise-1.6.4.jar",
     "key": "weaversparadise",
     "modrinth": "weavers-paradise",
     "curseforge": "weavers-paradise",
@@ -2039,7 +2039,9 @@
     ],
     "mr_status": "OK",
     "cf_status": "OK",
-    "cf_file": "weaversparadise-1.6.4.jar"
+    "cf_file": "weaversparadise-1.6.4.jar",
+    "sha256": "2d3a29c469ea80894ec07e1ec7f930cb17509956c2f70514110e68f12b999e93",
+    "note": "patched in place over upstream 1.6.4 (1.21.1): 103 modern/pride recipes and chromatic bloom loot removed, armor lootbox modifier dropped, silk spool from gardentrails:silk; compiled dye palette and linen items not ported yet"
   },
   {
     "jar": "wonderoussea-1.0.4-empirecraft.2-forge-1.20.1.jar",
