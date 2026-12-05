@@ -399,7 +399,7 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - 15 JSON переписано з `hamzabus_ottoman_mod:steel_ingot|steel_nugget|ottoman_shield_blocking` на нові id.
 - Перевірки: `javac` проти NeoForge 21.1 + upstream jar — 0 помилок; `verify_pack.py` → PACK_VERIFY_PASS. У грі не перевірялося.
 
-## create-posters — у роботі (не зібрано)
+## create-posters — портовано
 
 Стан на цей захід: 207 помилок `javac` замість 233, jar не зібрано.
 
@@ -411,3 +411,16 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 
 - Jar перемаплено SRG→mojmap через SpecialSource (`srg2moj.csrg` зібраний з `joined.tsrg` + `client-mappings.txt`) і декомпільовано Vineflower; імена SRG тепер мапляться лише там, де id однозначний (133 з 160), 27 id лишилися сирими.
 - Поточна збірка: **209 помилок `javac`** (DrawingData переписано на компоненти/NBT 1.21), jar не збирається. Головні блоки ті самі: мережа (payloads), `PosterEntity` (spawn-data), меню/екрани Create 6, `SchematicSnapshot`, `ModelAssets`, `SupplementariesModels`.
+
+### create-posters → `create-drafting-posters-1.21.1-1.5.0.jar` 1.5.0
+
+Компіляція 0 помилок, 26 джерел, sha256 `96c79182…` (чиста перезбірка з `create-posters/src`).
+
+- Мережа: `CustomPacketPayload` + `RegisterPayloadHandlersEvent` (версія протоколу «3»), `PacketDistributor.sendToPlayer/sendToServer`, ліміт запитів і перевірка `SchematicTableMenu.containerId/stillValid/contentHolder`.
+- Постер: замість `IEntityAdditionalSpawnData` малюнок іде через `SynchedEntityData` (`EntityDataSerializers.COMPOUND_TAG`), тож клієнт отримує його з трекінгом; `dropItem(Entity)` замінює видалений хук, `calculateBoundingBox` від розміру листа.
+- Предмет: NBT → `DataComponents.CUSTOM_DATA`; `useOn` на `InteractionResult`; `mayUseItemAt`, `GameEvent.ENTITY_PLACE`.
+- Екран: `Button.builder`, `GuiGraphics.blit/fill/drawString`, `renderBackground(g,x,y,t)`, `tick()` замінює `m_86600_`.
+- Схеми: `DataComponents.CUSTOM_DATA` для Owner/File, `NbtIo.readCompressed(Path, NbtAccounter)`, `NbtUtils.readBlockState(HolderGetter)`, `BlockEntity.newBlockEntity`; `BlockGetter` без тегів BE.
+- Копікати: `BlockState.getBlock() instanceof IMultiStateCopycatBlock`, `Vec3i.getX()`.
+- `SchematicSnapshot`/`BlockVisuals` переписані на чисті generics; текстури — `NativeImage.setPixelRGBA` + `TextureManager.release`.
+- Перевірки: `build.py posters` → PASS (146 КБ jar); `verify_pack.py` → PACK_VERIFY_PASS. У грі не перевірялося.

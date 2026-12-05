@@ -2398,5 +2398,15 @@
     "modrinth": null,
     "curseforge": null,
     "sha256": "5a39ffc0d2dc264a56914d5012e4d784ad2ee8220b93a54dbd7f660bf29ebb56"
+  },
+  {
+    "jar": "create-drafting-posters-1.21.1-1.5.0.jar",
+    "key": "create-posters",
+    "kind": "own",
+    "resolution": "OWN_PORT",
+    "modrinth": null,
+    "curseforge": null,
+    "sha256": "96c79182c7089da1b9d8603c5854014034ede6bbe7519659ed2d54f16edc418a",
+    "note": "порт create-posters 1.5.0 на NeoForge 21.1/Create 6: мережа на CustomPacketPayload + RegisterPayloadHandlersEvent, рухи постера через SynchedEntityData (IEntityAdditionalSpawnData видалено), екран на Button.builder/GuiGraphics, схеми читаються з DataComponents і NbtIo.readCompressed, копікати через BlockState.getBlock"
   }
 ]

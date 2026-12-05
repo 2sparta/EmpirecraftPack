@@ -145,7 +145,7 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 | `thirtyyearswar-integration` | 2 | незалежний: jar-патч `epic-knights-thirty-years-war` (у пакі) + клієнтський aim overlay на 1.21 |
 | `ottoman` | 2 | незалежний: jar-патч `hamzabus_ottoman_mod` 1.0.5 (у пакі), цілі 1.20.1 — переписати |
 | `siegeworks` | 9 (29 java) | незалежний, але великий: патч `siegeworks` 1.21.1 (у пакі) |
-| `create-posters` | 26 | наш мод, ліцензія наша; залежить від Create (у пакі), постери/штампи як дані |
+| `create-posters` | 26 | **портовано** (`create-drafting-posters-1.21.1-1.5.0.jar`, sha256 `96c79182…`): Create 6, payload-мережа | наш мод, ліцензія наша; залежить від Create (у пакі), постери/штампи як дані |
 | `casting` | 22 | **портовано** (`empirecraft-casting-1.4.0.jar`, sha256 `a35aa498…`): 20 джерел, `DeferredRegister`/`Registries`, `IMold`+`HeatCapability` з `component.*`, ресурси перегенеровано під `pack_format 34`; рецепти/теги `overgeared` та відсутніх у паку модів вирізано |
 | `gameplay-interactions` | 24 | **портовано** (`empirecraft-interactions-1.2.0.jar`, sha256 `5a39ffc0…`): без `claim_guard`/`fauna` | незалежний, але SRG-важкий; дрібні взаємодії |
 | `pack-fixes` | 23 | останнім: збірка дрібних фіксів, залежить від більшості інших |
@@ -182,7 +182,7 @@ Sable + Create Aeronautics), `overgeared-trim` і сам `overgeared` (від н
 | мод | файлів | нотатка |
 |---|---|---|
 | `gameplay-interactions` | 24 | **портовано** (`empirecraft-interactions-1.2.0.jar`, sha256 `5a39ffc0…`): без `claim_guard`/`fauna` | дрібні взаємодії |
-| `create-posters` | 26 | наш мод; постери Create |
+| `create-posters` | 26 | **портовано** (`create-drafting-posters-1.21.1-1.5.0.jar`, sha256 `96c79182…`): Create 6, payload-мережа | наш мод; постери Create |
 | `casting` | 22 | **портовано** (`empirecraft-casting-1.4.0.jar`, sha256 `a35aa498…`): лиття, форми, метали; рецепт замка в `forging` тепер розблокований |
 | `pack-fixes` | 23 | збірка дрібних фіксів, останнім |
 | `kitchen-fixes` | 11 | кухня; залежність `tfc-integration` тепер закрита |
