@@ -2368,5 +2368,15 @@
   "resolution": "OWN_PORT",
   "note": "порт forging-balance 1.2.1 на NeoForge 21.1: SRG→mojmap по merged-маппінгах 1.20.1, дані в CUSTOM_DATA, DeferredHolder/Registries, LivingDamageEvent.Pre, BuildCreativeModeTabContentsEvent, MobEffectEvent.Applicable.Result, самородки overgeared → tfc:metal/sheet/steel (overgeared у паку немає), рецепти overgeared:forging вирізаны, pack_format 34, neoforge.mods.toml",
   "sha256": "bde1dee540b5e213107c498a3d79fb2fb7d53d910a020229407612ecc61e0bf4"
+ },
+ {
+  "jar": "empirecraft-chinese-1.0.0.jar",
+  "key": "chinese-weapons",
+  "kind": "own",
+  "modrinth": null,
+  "curseforge": null,
+  "resolution": "OWN_PORT",
+  "note": "адаптер Chinese Weapons (BSD-3, авторські моделі не змінюються) до правил Empirecraft на 1.21.1: профілі ламелярної броні та кінської броні, види зброї, якість джевелінів, заборона зачарувань, збірка кінської броні зі шкіри/вовни/нитки. Mixin-цілі звірені з empirecraft-armory-1.3.1 та empirecraft-forging-1.2.1",
+  "sha256": "c15bdddd628a7fd6bc59abcde46d08a360fe903da2d55034bc0c2ed8f1a951fb"
  }
 ]

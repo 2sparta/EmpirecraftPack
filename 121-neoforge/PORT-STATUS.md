@@ -336,3 +336,9 @@ Jar ще не збирається.
 - Рецепти `overgeared:forging` вирізані, бо мода `overgeared` у паку немає; смуги `overgeared:steel_plate` замінено на `tfc:metal/sheet/steel`. `empirecraft_casting:matchlock` ще не існує — рецепт замка стане доступним після порту `casting`.
 - Клендарні міксини (`ArquebusPowderMixin`, `GunNameMixin`) перенацілені на `BuiltInRegistries.ITEM.get(...)`.
 - Перевірки: `build.py forging` → PASS; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
+## chinese-weapons → `empirecraft-chinese-1.0.0.jar` 1.0.0
+
+Адаптер до правил Empirecraft на NeoForge 21.1, 7 джерел, 0 помилок, sha256 `c15bdddd…`. Mixin-цілі перевірені `javap`: `Profile.of(ItemStack,Recipe)`, `OttomanCombat.weapon(String)`, `GunsmithRules.profile(String)`, `AssemblyRecipe.convert(ResourceLocation,Recipe,HolderLookup.Provider)`, `ItemStack.getTagEnchantments()`.
+
+Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.

@@ -162,3 +162,9 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
 `knockedback` (замінено `DownedState`), `sails`, `ship-physics`, `ship-cannons` (замінено
 Sable + Create Aeronautics), `overgeared-trim` (немає мода `overgeared` у пакеті),
 `spawn-native` (API `MissingMappingsEvent` відсутнє в 1.21.1).
+
+## chinese-weapons → `empirecraft-chinese-1.0.0.jar` (BSD-3)
+
+- Портовано адаптерний шар (7 джерел, mixin-цілі звірені `javap` з `empirecraft-armory-1.3.1`/`empirecraft-forging-1.2.1`): профілі броні `Profile.of`, види зброї `OttomanCombat.weapon`, `GunsmithRules.profile`, `AssemblyRecipe.convert` (кінська броня зі `Tags.Items.LEATHERS`/`ItemTags.WOOL`/нитки), якість джевелінів, заборона зачарувань на `ItemStack.isEnchantable/isEnchanted/getTagEnchantments`.
+- `HorseArmorItem` у 1.21 відсутній — кінська броня розпізнається за id (`*horse_armor*`).
+- НЕ портовано: ASM-патчер `tools/Patch.java` з 1.20.1 (вимкнення ефектів/умінь апстріму, ремап анімованих предметів, політика ресурсів: вирізання золотої/діамантової броні, ancient gem). Це окрема робота проти байткоду апстріму 1.21.1 — до неї вміння китайської зброї лишаються ввімкненими.
