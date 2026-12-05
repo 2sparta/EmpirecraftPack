@@ -213,7 +213,7 @@ overgeared-рецепти (`EquipmentRulesTest`, `ForgingMixinTest`), видал
 | 3 | `siegeworks` | не портовано | 29 java; ASM-патч `siegeworks-neoforge-0.1.0-beta.11+1.21.1.jar` |
 | 4 | `layered-armor` (`empirecraft_armor` 1.1.0) | не портовано, у паку немає | послідовні шари броні (піддоспешник → кольчуга → верхня броня) з окремою міцністю і спільним інвентарем; jar у корені репо — Forge 1.20.1 |
 | 5 | `client-debug` | **портовано** (`empirecraft-client-debug-1.1.0.jar`, sha256 `14e0bacc…`): `RenderFrameEvent`/`ClientTickEvent` замість `RenderTickEvent`, `Checkbox.builder`, `screens.options.OptionsScreen`, `ClientLevel.getEntityCount` |
-| 6 | `chinese-weapons` патчер | мод у паку, патчер ні | вимкнення ефектів/умінь апстріму, ремап анімованих предметів, вирізання золотої/алмазної броні та ancient gem |
+| 6 | `chinese-weapons` патчер | **портовано** (`empirecraft-chinese-1.0.0.jar`, sha256 `c15bdddd…`, `neoforge/chinese`, BSD-3): профілі ламелярної та кінської броні, види зброї, якість джевелінів, заборона зачарувань, збірка кінської броні — міксини звірені з `empirecraft-armory`/`empirecraft-forging` 1.21.1 |
 | 7 | `civic-events` | **відмовлено** | єдина функція — рибальські турніри міст через `FishApi`/`FishingBobEntity` Starcatcher; Starcatcher з паку прибрано, відновлювати нема на чому |
 | 8 | `towny-recruits` | частково | мод `recruits-1.21.1-1.15.2.jar` у паку; зв'язки «місто наймає загін / утримання / клейми для загонів» немає |
 | 9 | `stamina` | **портовано** (`empirecraft-stamina-1.4.0.jar`, sha256 `9804a521…`): `ModConfigSpec`, payload-мережа, `PlayerTickEvent.Post`, `LivingIncomingDamageEvent`, `LivingShieldBlockEvent`, `RegisterGuiLayersEvent`, міксини на mojmap; стрибок гасить `JUMP_STRENGTH` |
