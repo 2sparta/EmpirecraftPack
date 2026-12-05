@@ -145,7 +145,7 @@ python3 build.py provenance
 Бридж `empirecraft_townymap` переносился с расчётом на нативный провайдер
 `ua.empirecraft.townyforge.TownyForge` (`integrationSnapshot()`/`feudalMap()`); провайдера
 не существовало ни в паке, ни в исходниках. Написан мод `mods/empirecraft-towns-1.0.0.jar`
-(джерела `neoforge/townforge`, MIT, 4 класи): `SavedData` міст/націй/клеймів, захист
+(джерела `neoforge/townforge`, MIT, 4 класи; публічне API `townAt`/`isClaimed`/`mayBuild` для інших модів): `SavedData` міст/націй/клеймів, захист
 лома/ставки/використання, `/town` і `/nation`, JSON-снапшот того ж контракту, що чекає `ForgeData`, і feudal-шар
 (`estates` KINGDOM/BARONY + точки `capital`/`trade`) під `FeudalData`.
 
@@ -164,6 +164,14 @@ python3 build.py provenance
 Проверено: `build.py towny-map` → 0 ошибок, `PASS`; `build.py townforge` → 0 ошибок, `PASS`;
 `verify_pack.py` → `PACK_VERIFY_PASS` (155 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=5`.
 В игре не проверялось.
+
+## Що ще чекає на економіку, 05.12.2026
+
+Екрани валюти й ринку (`CurrencyNetwork`) досі викликають Bukkit-плагін
+`EmpirecraftFeudal` через рефлексію: `plugin()`/`invoke()` кидають
+«Плагін валют недоступний». У паку немає жодного мода з грошима, тому без порту
+`feudal`-економіки (див. `CURRENCY.md`: золото TFC, облігації, ордера) ці екрани
+показуватимуть лише це повідомлення. Флот і контакти вже працюють нативно.
 
 ## Заблокировано отсутствием базовых модов на 1.21.1
 

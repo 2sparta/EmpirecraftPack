@@ -55,6 +55,8 @@ sha256 `478e3f76…`, джерела `neoforge/townforge`).
   (`towns`/`nations`/`claims`), а `feudalMap()` віддає feudal-шар: нація — естейт `KINGDOM`
   (`n:<uuid>`), місто — `BARONY` (`t:<uuid>`) з батьком-нацією, точка на спавні міста —
   `capital`, або `trade`, якщо мер увімкнув `/town market`.
+- Публічне API для інших модів: `TownyForge.townAt(level,pos)`, `isClaimed`, `mayBuild(uuid,level,pos)` —
+  на нього переводиться те, що раніше питало Towny (PvP, облоги, постріли).
 - `ClaimGuard` — `BlockEvent.BreakEvent`, `EntityPlaceEvent`, `PlayerInteractEvent.RightClickBlock/Item`:
   у чужому чанку дію відхилено, оператор (permission 2) обходить.
 - `/town new|claim|unclaim|info|list|add|leave|color|delete`, `/nation new|join|leave|info|list`.

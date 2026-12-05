@@ -2342,7 +2342,7 @@
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "note": "замена Towny-плагина на мод: міста, нації, клейми по чанках, захист лома/ставки/використання, /town і /nation, торговий центр; SavedData у світі, JSON-снапшот для карті (integrationSnapshot) і feudal-шар (естейти KINGDOM/BARONY, точки capital/trade, id t:/n:)",
-    "sha256": "ac059d94ce9ec9cbde1fc6cb0d7ef33c5ba2c25e566ac2012ffc55753ffee1d2"
+    "note": "замена Towny-плагина на мод: міста, нації, клейми по чанках, захист лома/ставки/використання, /town і /nation, торговий центр; SavedData у світі, JSON-снапшот для карті (integrationSnapshot) і feudal-шар (естейти KINGDOM/BARONY, точки capital/trade, id t:/n:); публічний API для інших модів: townAt/isClaimed/mayBuild(level,pos,uuid)",
+    "sha256": "df2717ea88261c0d8e197484e1006e4bc551c0e08cf7c9942c5528c7b37cd0d4"
   }
 ]
