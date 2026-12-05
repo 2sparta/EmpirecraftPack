@@ -344,6 +344,17 @@ Jar ще не збирається.
 
 Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
 
+## weavers-templates → `empirecraft-weavers-1.0.0.jar` 1.0.0
+
+Шаблони середньовічної палітри назад у грі: у 1.21.1-jar `weaversparadise` ассети й ленги шаблонів є, але предмети не зареєстровані, а рецепти лишились у мертвій розкладці `recipes/` (1.21 читає `recipe/`), тож у грі їх не було.
+
+- `ua/empirecraft/weavers/Palette` — 20 записів із `weaversparadise-integration/palette.json` (id, назви en/uk/ru, base/accent кольори, два пігменти, візерунок, додатковий інгредієнт).
+- `ua/empirecraft/weavers/WeaversTemplates` — `DeferredRegister.Items`: `empirecraft_weavers:dye_template_*` (моделі посилаються на текстури `weaversparadise:item/medieval/*`, тому нічого не копіювали), тултіпи з пігментами, вкладка креативу.
+- 20 рецептів `crafting_shapeless` (папір + нитка + пігмент + додаток; візерунки — ще й другий пігмент), ленги en/ru/uk.
+- Verification: `build.py weavers` → PASS (2 sources, sha256 `06c7cee3…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
+Відкрито: наше меню красильні (слоти BOTTLE/TEMPLATE/FIRST_PIGMENT) — у 1.21.1-апстримі `DyemakingMenu` MCreator-ове.
+
 ## kitchen-fixes → `empirecraft-kitchen-1.2.0.jar` 1.2.0
 
 Обидва правила `kitchen-fixes`, яких немає в апстрімному `handson_delight` 1.21.1, відновлено міксинами (сорсів 1.21.1-версії в нас немає, тому тільки міксини).
