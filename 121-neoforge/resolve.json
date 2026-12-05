@@ -2342,7 +2342,7 @@
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "note": "замена Towny-плагина на мод: міста, нації, клейми по чанках, захист лома/ставки/використання, /town і /nation, торговий центр; SavedData у світі, JSON-снапшот для карті (integrationSnapshot) і feudal-шар; публічний API townAt/isClaimed/mayBuild; нативна економіка (Markets/EconomyStore): золотий резерв, ЗО/ЗГ, обмін з 2% комісією, внесок і погашення злитками; податок з жителів у касу міста раз на добу, /town tax|treasury|withdraw; податок збирається за календарною добою TFC (48 хв), зависимість tfc; провінції feudal: графства/герцогства з центром і васалами, /realm found|join|leave|dissolve|list, feudal-шар з COUNTY/DUCHY",
-    "sha256": "85a79a5fd624225c206892f1245db8a69521a774f3c5d2e28fce8daf44af9d33"
+    "note": "замена Towny-плагина на мод: міста, нації, клейми по чанках, захист лома/ставки/використання, /town і /nation, торговий центр; SavedData у світі, JSON-снапшот для карті (integrationSnapshot) і feudal-шар; публічний API townAt/isClaimed/mayBuild; нативна економіка (Markets/EconomyStore): золотий резерв, ЗО/ЗГ, обмін з 2% комісією, внесок і погашення злитками; податок з жителів у касу міста раз на добу, /town tax|treasury|withdraw; податок збирається за календарною добою TFC (48 хв), зависимість tfc; провінції feudal: графства/герцогства з центром і васалами, /realm found|join|leave|dissolve|list, feudal-шар з COUNTY/DUCHY; дипломатія feudal: договори ALLIANCE/NONAGGRESSION/TRADE/PASSAGE, війна/мир, /diplo, облога чужих клеймів під час війни",
+    "sha256": "471e4b319087b2b256e6f757f82a4a64f716156cddfedcb0e4749fd1e704a7d7"
   }
 ]

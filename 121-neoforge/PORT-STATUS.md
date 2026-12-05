@@ -177,6 +177,10 @@ python3 build.py provenance
 - `reserve-deposit` приймає злитки (`tfc:metal/ingot/gold`, інакше `minecraft:gold_ingot`)
   і карбує монети за поточним курсом; `collect`/`refund` палить монети й видає злитки з резерву.
 
+Дипломатія: `Treaty` у `TownStore` (ALLIANCE/NONAGGRESSION/TRADE/PASSAGE/WAR/PEACE, два підписи,
+строк у добах), `/diplo`; на війні `ClaimGuard` дозволяє лом і ставку в клеймах ворожої нації,
+використання контейнерів — ні. Союзи-об'єднання (`PoliticalUnions`) і спадкування не перенесені.
+
 Васалітет: `Province` (графство/герцогство) з центром і членами, `/realm`, естейт `p:<uuid>`
 у feudal-шарі карти. Не перенесено з `feudal`: спадкування (`RealmService`/`KingdomTree`),
 дипломатія та союзи (`PoliticalUnions`), армії.
