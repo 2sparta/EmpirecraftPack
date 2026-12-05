@@ -344,6 +344,13 @@ Jar ще не збирається.
 
 Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
 
+## weavers-templates → `empirecraft-weavers-1.2.0.jar` 1.2.0
+
+Назви бутельок палітри. `dyeType` палітри не зареєстрований у `DyeTypeRegistry` апстріму (реєстрація тягне клієнтські `RenderType`), тому ім'я ставиться компонентом на самому стеку.
+
+- `Dyes.bottled(entry)` додає `DataComponents.CUSTOM_NAME` = `empirecraft_weavers.dye.<id>`; ленги en/ru/uk — «Bottled dye: Natural Linen» тощо, по одному рядку на 20 записів.
+- Verification: `build.py weavers` → PASS (8 sources, sha256 `5cdc2282…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
 ## weavers-templates → `empirecraft-weavers-1.1.0.jar` 1.1.0
 
 Наше меню красильні (слоти BOTTLE/TEMPLATE/FIRST_PIGMENT) поверх апстрімної станції 1.21.1.
