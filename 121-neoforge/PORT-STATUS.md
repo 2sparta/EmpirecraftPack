@@ -467,3 +467,10 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - `verify_pack.py` → `PACK_VERIFY_PASS`, 163 jar у `mods/`.
 
 - **`empirecraft-immersive-crafts-1.1.0.jar`** (sha256 `62487550…`, `neoforge/immersive-crafts/repack_121.py`): пересобрано з 1.0.0 — міксин `LeatherStockMixin` тримається на `ModTags.FINISHED_LEATHER` (binding leather і scraps виключені), рецепти hide mounting і silver frames переведені на `result.id` + `components.minecraft:custom_data` + `neoforge:conditions`, gem-теги на `c:`; у jar лише власні класи (`ua/empirecraft/...`).
+
+### Дрібні моди: приціл 30YW, client-debug, civic-events
+
+- **`empirecraft-aim-1.0.0.jar`** (sha256 `024c9e9a…`, `neoforge/aim-overlay`): приціл і показник підвищення для рушниць Thirty Years War; `RenderGuiLayerEvent.Pre` + `VanillaGuiLayers.CROSSHAIR` (у NeoForge 21.1 немає `RenderGuiOverlayEvent`), клієнтський мод.
+- **`empirecraft-client-debug-1.1.0.jar`** (sha256 `14e0bacc…`, `neoforge/client-debug`): звіти JFR + метрики кадрів/тіків; `RenderFrameEvent.Pre/Post` і `ClientTickEvent.Pre/Post` замість `RenderTickEvent`, `Checkbox.builder`, `screens.options.OptionsScreen`, `ClientLevel.getEntityCount`.
+- **`civic-events` знято**: єдина функція — рибальські турніри міст через `FishApi`/`FishingBobEntity` Starcatcher, а Starcatcher з паку прибрано.
+- **`stamina`** (1347 рядків) розкладено в `/tmp/rev/Empirecraft/neoforge/stamina`; компіляція падає на Forge-імпортах: `StaminaConfig` (`ForgeConfigSpec`), `StaminaMod` (конструктор/події), `Net` (`SimpleChannel`), `StaminaEngine` (події тіків, `AttributeModifier`), `Visor` (`ForgeRegistries`, NBT), `client/*` (`RegisterGuiOverlaysEvent`, `ClientPlayerNetworkEvent`, voicechat-API).
