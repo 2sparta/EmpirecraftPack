@@ -210,8 +210,8 @@ overgeared-рецепти (`EquipmentRulesTest`, `ForgingMixinTest`), видал
 
 | # | що | стан | обсяг / блокер |
 |---|---|---|---|
-| 1 | `weaversparadise-integration` | патчено: `mods/weaversparadise-1.6.4-empirecraft.6.jar` (6 рецептів прибрано, 132 лишилось); Java-хук spool silk не застосовано | станція красильні й лляні предмети: у 1.21.1-апстримі немає `DyemakingMenu` (BOTTLE/TEMPLATE/FIRST_PIGMENT) — станцію треба проєктувати заново |
-| 2 | `kitchen-fixes` | не портовано | 15 java; патчить 5 jar'ів: `farmersrespite` 3.0.1, `legendarysurvivaloverhaul` 2.4.7.2, `TerraFirmaCraft` 4.2.16, `diegesis` beta.21, `handson_delight` 1.8.0 |
+| 1 | `weaversparadise-integration` | **портовано**: `weaversparadise-1.6.4-empirecraft.6.jar` (6 рецептів прибрано, 132 лишилось) + `empirecraft-weavers-1.2.0.jar` (20 шаблонів, 20 рецептів, наше меню красильні, екран, назви бутельок) | Java-хук spool silk не застосовано (`--skip-hooks`) |
+| 2 | `kitchen-fixes` | **портовано**: яйце naturalist, тепло LSO (`empirecraft-heat`), камінці TFC (`empirecraft-tfc-1.1.0`), ліміт 4 порції й рецепти під рідину (`empirecraft-kitchen-1.2.0`); котел/горщик і `ClearBlocks` уже в апстрімних jar'ах | — |
 | 3 | `siegeworks` | **перенесено** | аддон `empirecraft-siegeworks-0.1.0-beta.11-empirecraft.1.jar`: 9 java, `javac` 0 ошибок; `TownyGate` на `TownyForge.isClaimed/atWarWith` замість Bukkit-рефлексії, міксини на mojmap-імена (`finalizeExplosion`, `level`), overgeared→`tfc:metal/ingot|sheet/steel`, бочка — `crafting_shaped` |
 | 4 | `layered-armor` (`empirecraft_armor` 1.2.1) | портовано: `mods/empirecraft-armor-1.2.1.jar` | шари броні живуть у `CUSTOM_DATA` зовнішнього предмета через `ItemStack.CODEC`, захист і атрибути внутрішніх шарів — через міксин на `EnchantmentHelper.getDamageProtection`; панель шарів синхронізована payload'ами `Toggle`/`State`. Не перевірено в грі |
 | 5 | `client-debug` | **портовано** (`empirecraft-client-debug-1.1.0.jar`, sha256 `14e0bacc…`): `RenderFrameEvent`/`ClientTickEvent` замість `RenderTickEvent`, `Checkbox.builder`, `screens.options.OptionsScreen`, `ClientLevel.getEntityCount` |
@@ -222,3 +222,21 @@ overgeared-рецепти (`EquipmentRulesTest`, `ForgingMixinTest`), видал
 | 10 | `thirtyyearswar-integration` | **портовано** | дані в паку; клієнтський aim-overlay — `empirecraft-aim-1.0.0.jar` (sha256 `024c9e9a…`), `RenderGuiLayerEvent.Pre` + `VanillaGuiLayers.CROSSHAIR` |
 
 Не ставимо: `ore-retrogen` (зібраний, але рельєф/руди закриває TFC-Real-World), `overgeared-trim`.
+
+## Feudal: що лишилося з плагіна (звірка 94 класів проти порту)
+
+Порт перебрав каркас (команди, меню, контракти, гільдії, ринки, флот, скарбниця), але частина механік не переносилась. Bukkit-обв'язка (`FeudalPlugin`, `TownyBridge`, `VaultBridge`, `CommandLanguage`, `InteractiveMessages`, `CommandHints`, `MapProfiles`, `Registration*`) у моді не потрібна — її замінюють `TownyForge`, `EconomyStore`, `LocalText`.
+
+| механіка | класи плагіна | стан |
+|---|---|---|
+| політика: унії, держави, престоли | `PoliticalUnions`, `RealmService`, `PoliticsService`, `PoliticsRules`, `KingdomTree`, `Kingdoms`, `PoliticalCommands` | **не перенесено** |
+| армія: юніти recruits, снабження, харчування, жалованя | `ArmyService`, `ArmyController` (1 573 рядки) | **не перенесено** — тримається на системі провізії й на recruits; окремий проєкт |
+| провізія: запаси міста, реальний календар, сундук-комора | `ProvisionClock`, `ProvisionService`, `ProvisionController` | **не перенесено**; календар у паку тепер TFC + `tfc_real_world`, тож моделлю треба переробити ставки сезонів |
+| ринок: угоди, кредит, аукціони, ярмарки, риболовля, пошта, повідомлення, договори, закупівлі, графіки | `MarketAgreements`, `MarketCredit`, `MarketAuctions`, `MarketFairs`, `MarketFishing`, `MarketMail`, `MarketNotices`, `MarketTreaties`, `MarketProcurement`, `MarketCharts`, `MarketDocuments` | **частково**: `Fx`, `FxOrders`, `MarketExchange`, `Fairs` є; решта не перенесена |
+| валюта: крива, обмін, ринок | `CurrencyCurve`, `CurrencyExchange`, `CurrencyMarket`, `CurrencyService` | **частково**: `Currencies`, `CurrencyCommands`, `GoldCommands` є |
+| гільдії: замовлення й етапи | `GuildOrders`, `GuildService` | **частково**: `Guilds`, `GuildCommands` (етапи, рейтинги) є |
+| замки й облоги | `CastleGeometry`, `CastleInspector`, `EngagementController`, `EngagementTownyGuard` | **не перенесено**; `EngagementController` — міст до окремого моду `Empirecraft Engagement`, не нашого |
+| рекрути: ринок найманців | `RecruitController`, `RecruitMarketService`, `RecruitWorld`, `RecruitTownyGuard` | **не перенесено** (`towny-recruits` у паку є, але це інший мод) |
+| голод і влада | `FamineAuthority` | **не перенесено** (12 рядків, але залежить від провізії) |
+| Discord | `DiscordBot`, `DiscordMessage`, `DiscordNotifications` | **не перенесено** — окремий сервіс із токеном, у мод не вкладається |
+| морські прапори | `ShipRegistrationController`, `ShipRegistrationService` | **частково**: `Fleet`, `FleetCommands` є, реєстрація кораблів — ні |
