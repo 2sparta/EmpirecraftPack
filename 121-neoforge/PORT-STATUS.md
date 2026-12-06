@@ -347,16 +347,17 @@ Jar ще не збирається.
 
 Політика контенту перенесена повністю, як у 1.20.1 (`tools/Patch.java` + `RegistryHooks`):
 
-- `mods/chineseweapons-neoforge-1.21.1-1.2.2.2-empirecraft.1.jar` (sha256 `dadeb183…`) — 134 псевдоніми,
+- `mods/chineseweapons-neoforge-1.21.1-1.2.2.2-empirecraft.1.jar` (sha256 `c404bb68…`) — 134 псевдоніми,
   143 файли даних вирізано, 79 переписано (`policy_121.py`, звіт `dist/policy.json`, усі 178 JSON парсяться);
   `tools/Empty.java` обнулив методи `procedures/weapon`, `procedures/armor`, верхніх процедур і `ForgeEvent`
-  та зняв `@EventBusSubscriber`/`@SubscribeEvent`; усі 24 класи проходять `Class.forName`-верифікацію
-  (`core/neoforge/chinese/tools/Verify.java` → `VERIFY classes=24 ok=24 bad=0`).
+  та зняв `@EventBusSubscriber`/`@SubscribeEvent` (19 класів); вирізав зі 167 класів предметів `appendHoverText`,
+  `hurtEnemy`, `interactLivingEntity`, `onEntitySwing` і `releaseUsing` у глеф/кинджалів-сокир; 326 класів
+  проходять `Class.forName`-верифікацію (`tools/Verify.java` → `VERIFY ok=326 bad=0`). Весь jar — `EMPTY procedures=19 item_classes=167`.
 - `mods/empirecraft-chinese-1.1.0.jar` — `ItemRegistration`, `BlockRegistration`, `BlockEntityRegistration`
   підміняють реєстрацію на псевдоніми (`DeferredHolder.create`), `NoChineseEffects` не дає накласти bleed/cuts.
 - `armor_pieces` → `empirecraft_armory:pattern_lamellar_panel` (у 1.21 бронник має `pattern_*`, а не `iron_lamellar_panel`).
 
-Відкрито: власні перевизначення предметів апстріму (тултипи, окремі `use`-поведінки) не вичищалися; у грі не перевірялося.
+Відкрито: решта `use`-поведінок предметів не чипалася; у грі не перевірялося.
 
 ## Перевірки паку
 

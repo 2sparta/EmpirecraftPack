@@ -267,8 +267,8 @@
       "NeoForge",
       "Server"
     ],
-    "sha256": "dadeb183ea076d8b970bde06d710492bec38b4815b88d2547168bde2258d89f5",
-    "note": "Empirecraft content policy applied: 134 alias targets, 143 data files dropped, 79 rewritten, MCreator procedures emptied, event annotations stripped"
+    "sha256": "c404bb68d568f6e6a672d67c60c24bf3c2453bf1096d13a0b3e6c8d767485682",
+    "note": "Empirecraft content policy: 134 aliases, 143 data files dropped, 79 rewritten, MCreator procedures and ForgeEvent emptied, item tooltip/on-hit/interaction/swing/throw overrides stripped"
   },
   {
     "jar": "chipped-forge-1.20.1-3.0.7-empirecraft.3.jar",
