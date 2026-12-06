@@ -1,11 +1,13 @@
 {
-  "enabled": false,
+  "enabled": true,
   "tokenEnv": "EMPIRECRAFT_DISCORD_BOT_TOKEN",
   "channels": {
-    "CASTLE": "",
-    "MARKET": "",
-    "SHIP": "",
-    "GUILD": ""
+    "CASTLE": "1576672793133711370",
+    "MARKET": "1576672718454263959",
+    "SHIP": "1576672839552208926",
+    "GUILD": "1571190178285101076"
   },
-  "allowedGuildIds": []
+  "allowedGuildIds": [
+    "1438898344675250200"
+  ]
 }
