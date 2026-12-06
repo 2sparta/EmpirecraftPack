@@ -253,7 +253,7 @@
     "cf_file": "chatplus-neoforge-2.8.1.jar"
   },
   {
-    "jar": "chineseweapons-neoforge-1.21.1-1.2.2.2.jar",
+    "jar": "chineseweapons-neoforge-1.21.1-1.2.2.2-empirecraft.1.jar",
     "key": "chineseweapons",
     "modrinth": null,
     "curseforge": "chinese-weapons",
@@ -267,8 +267,8 @@
       "NeoForge",
       "Server"
     ],
-    "sha256": "f72df3e9adf04ea133f176f2ee2cf3a11def92b89d90ae7c94c022621843c471",
-    "note": "upstream 1.21.1 jar with item tags moved to tags/item for 1.21"
+    "sha256": "258ec25b5a2dbef256606efeff377710054adea1e45e8d6a08817ab1e18a95e3",
+    "note": "upstream 1.21.1 jar with the Empirecraft content policy: gold/diamond/netherite armour and horse armour aliased to the iron line, ancient gem -> amethyst shard, casting mats -> empirecraft_armory, ancient gem ore/worldgen and the armour casting table dropped (143 data files removed)"
   },
   {
     "jar": "chipped-forge-1.20.1-3.0.7-empirecraft.3.jar",

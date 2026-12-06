@@ -342,7 +342,13 @@ Jar ще не збирається.
 
 Адаптер до правил Empirecraft на NeoForge 21.1, 7 джерел, 0 помилок, sha256 `c15bdddd…`. Mixin-цілі перевірені `javap`: `Profile.of(ItemStack,Recipe)`, `OttomanCombat.weapon(String)`, `GunsmithRules.profile(String)`, `AssemblyRecipe.convert(ResourceLocation,Recipe,HolderLookup.Provider)`, `ItemStack.getTagEnchantments()`.
 
-Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
+Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) перенесено частково —
+політика ресурсів зроблена перепаковкою 1.21.1-jar (`mods/chineseweapons-neoforge-1.21.1-1.2.2.2-empirecraft.1.jar`,
+sha256 `258ec25b…`): 134 псевдоніми, 143 файли даних вирізано, 79 переписано (швидка перевірка:
+`dist/policy.json` у `/tmp/rev/Empirecraft/neoforge/chinese`, усі 178 JSON парсяться). **Лишається на боці
+апстрім-мода:** ефекти/вміння китайської зброї (bleed/cuts, спецатаки процедур) і реєстрація вирізаних
+предметів (у 1.20.1 їх підміняв ASM-патчер, у 1.21 вони лишаються зареєстрованими без рецептів).
+У грі не перевірялося.
 
 ## Перевірки паку
 
