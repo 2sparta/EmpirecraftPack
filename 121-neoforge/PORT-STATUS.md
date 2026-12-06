@@ -359,6 +359,17 @@ Jar ще не збирається.
 
 Відкрито: решта `use`-поведінок предметів не чипалася; у грі не перевірялося.
 
+## Перший запуск сервера 06.12.2026
+
+Піднято dedicated-сервер NeoForge 21.1.268 з паком (`/tmp/srv`, `mods` — симлінк на пак). Виправлено блокери:
+
+- `weaversparadise` мав нелегальну версію `empirecraft.6` → `1.6.4.6` (мод не завантажувався, ламав `empirecraft_weavers`);
+- діапазони версій у наших модах приведено до реальних схем: `siegeworks` `[0.1.0-beta.11,0.2)`, `axiomata` `[0.1.0-beta.10,0.2)`,
+  `recruits` `[1.15,)`, `patchouli` `[1.21.1-93,)`, `journeymap` `[1.21.1-6.0.0,)`, `weaversparadise` `[1.6.4,)`;
+- `embeddium` прибрано: конфлікт із Veil (JarJar у `sable`, потрібен `polytone`);
+- з `gardentrails`, `hamzabus_ottoman_mod`, `trmt` вирізано ~1070 класів `net/neoforged/**`, які ламали module layer;
+- `empirecraft-locks`: `locks.mixins.json` перейменовано на `empirecraft_locks.mixins.json` (колізія з `locks_reforged`).
+
 ## Перевірки паку
 
 - `verify_pack.py` — кожен jar у `mods/` має запис у `resolve.json`, sha256 збігається, немає зайвих jar'ів.
@@ -651,3 +662,19 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 Те, що з'явилось у 1.3.0, тепер відкривається і зі скрині міста: на головній сторінці — `Військо` (`/army levy list`) і `Рекрути` (`/recruits list`), на сторінці ринку — `Кредит міста` (`/market loan list`), `Поставки` (`/market deal list`) і `Дошка` (`/market notice list`), на сторінці біржі — `Книга ордерів` (`/fx order list`). Етапи й рейтинги замовлень гільдій уже були в порті (`/guild order stage`, `/guild order rate`), тож у списку «лишилось» їх знято.
 
 
+
+## Сервер піднімається (06.12.2026)
+
+Дедик-сервер NeoForge 21.1.268 на цьому паку доходить до `Done (8.9s)` і живе далі без крашів (перевірено 3 хв).
+
+- `gardentrails…empirecraft.7` — диспенсер-поведінки беруть предмет через `ua/empirecraft/garden/Arrows` (раніше `Items.AIR` ламав `ProjectileItem`).
+- `polytone…empirecraft.4` — усі спільні mixin-и перенесені в клієнтську секцію: на DEDICATED_SERVER `BlockColor` більше не вантажиться.
+- `empirecraft-content-policy-1.2.0` — прибрано осиротілі `worldgen`/`biome_modifier` мода `medieval_boomsticks`; `Policy.ids` читає `replacements` як об'єкт «id → заміна».
+- `empirecraft-tfc-1.1.1` — вернуто ресурс `empirecraft-tfc-policy.json` (без нього `Missing integration policy`); `OneTimeTerrain` пропускає руди, чий блок не зареєстрований (немає `antiquelegacy`).
+- `empirecraft-casting-1.4.0` — `Thermal.load` не падає без `thermal.json`; рецепти-результати переведені з `{"item": …}`/`{"fluid": …}` на `{"id": …}` (1.21).
+- `townyrecruits-1.5.1-empirecraft.3` — `UseAsyncTargetFinding` тепер nullable (recruits 1.21 прибрав опцію).
+- `immersive-tanning…empirecraft.2` — id перебудованого рецепта пишеться в `RECIPE_IDS`, дубль `unknown_recipe` більше не валить `replaceRecipes`.
+
+`verify_pack.py` → `PACK_VERIFY_PASS` (174 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`, `verify_mixins.py` → `MIXINS_PASS configs_entries=2964 problems=0`.
+
+Лишається: 375 рецептів не парсяться (датапак-файли 1.20.1 у сторонніх модах: `farmersdelight`, `rusticdelight`, `hamzabus_ottoman_mod`, `mcwfences` та ін.), частина наших рецептів посилається на `overgeared:` предмети, яких у паку немає; у живому клієнті механіки не перевірялись.
