@@ -338,17 +338,25 @@ Jar ще не збирається.
 - Портовані джерела лежать і в `forging-balance/src`, тож перезбірка з чистого копіювання (`rm -rf neoforge/forging && cp -r forging-balance/src neoforge/forging && build.py forging`) проходить.
 - Перевірки: `build.py forging` → PASS (обидва шляхи); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
 
-## chinese-weapons → `empirecraft-chinese-1.0.0.jar` 1.0.0
+## chinese-weapons → `empirecraft-chinese-1.1.0.jar` 1.1.0
 
-Адаптер до правил Empirecraft на NeoForge 21.1, 7 джерел, 0 помилок, sha256 `c15bdddd…`. Mixin-цілі перевірені `javap`: `Profile.of(ItemStack,Recipe)`, `OttomanCombat.weapon(String)`, `GunsmithRules.profile(String)`, `AssemblyRecipe.convert(ResourceLocation,Recipe,HolderLookup.Provider)`, `ItemStack.getTagEnchantments()`.
+Адаптер до правил Empirecraft на NeoForge 21.1, 12 джерел, sha256 `a85bc9f4…`. Mixin-цілі перевірені `javap`:
+`Profile.of(ItemStack,Recipe)`, `OttomanCombat.weapon(String)`, `GunsmithRules.profile(String)`,
+`AssemblyRecipe.convert(...)`, `ItemStack.getTagEnchantments()`, плюс три `DeferredRegister.register(String,Supplier)`
+у `<clinit>` апстрімних `ChineseweaponsModItems/Blocks/BlockEntities` (дескриптор і `<clinit>` є в кожному класі).
 
-Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) перенесено частково —
-політика ресурсів зроблена перепаковкою 1.21.1-jar (`mods/chineseweapons-neoforge-1.21.1-1.2.2.2-empirecraft.1.jar`,
-sha256 `258ec25b…`): 134 псевдоніми, 143 файли даних вирізано, 79 переписано (швидка перевірка:
-`dist/policy.json` у `/tmp/rev/Empirecraft/neoforge/chinese`, усі 178 JSON парсяться). **Лишається на боці
-апстрім-мода:** ефекти/вміння китайської зброї (bleed/cuts, спецатаки процедур) і реєстрація вирізаних
-предметів (у 1.20.1 їх підміняв ASM-патчер, у 1.21 вони лишаються зареєстрованими без рецептів).
-У грі не перевірялося.
+Політика контенту перенесена повністю, як у 1.20.1 (`tools/Patch.java` + `RegistryHooks`):
+
+- `mods/chineseweapons-neoforge-1.21.1-1.2.2.2-empirecraft.1.jar` (sha256 `dadeb183…`) — 134 псевдоніми,
+  143 файли даних вирізано, 79 переписано (`policy_121.py`, звіт `dist/policy.json`, усі 178 JSON парсяться);
+  `tools/Empty.java` обнулив методи `procedures/weapon`, `procedures/armor`, верхніх процедур і `ForgeEvent`
+  та зняв `@EventBusSubscriber`/`@SubscribeEvent`; усі 24 класи проходять `Class.forName`-верифікацію
+  (`core/neoforge/chinese/tools/Verify.java` → `VERIFY classes=24 ok=24 bad=0`).
+- `mods/empirecraft-chinese-1.1.0.jar` — `ItemRegistration`, `BlockRegistration`, `BlockEntityRegistration`
+  підміняють реєстрацію на псевдоніми (`DeferredHolder.create`), `NoChineseEffects` не дає накласти bleed/cuts.
+- `armor_pieces` → `empirecraft_armory:pattern_lamellar_panel` (у 1.21 бронник має `pattern_*`, а не `iron_lamellar_panel`).
+
+Відкрито: власні перевизначення предметів апстріму (тултипи, окремі `use`-поведінки) не вичищалися; у грі не перевірялося.
 
 ## Перевірки паку
 
