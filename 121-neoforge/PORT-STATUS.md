@@ -111,7 +111,7 @@ python3 build.py provenance
 
 1. `combat-fixes` переносить не нужно: это тестовый стенд (`empirecraft_combat_test`), а не мод — он поднимает сервер и проверяет поведение `armory` и Towny.
 2. Средние: `immersive-crafts` (169), `client-debug` (544), `claim-guard` (670), `world-rules` (1204).
-3. Крупные: `armory`, `casting`, `pack-fixes`, `bridge`, `towny-recruits` (7498).
+3. Крупные: `armory`, `casting`, `pack-fixes` (7498 минус перенесённые `bridge` и `towny-recruits`).
 4. Корабельный мод флагов — по `SHIP-FLAGS.md`, цепляется к Sable (`dev.ryanhcode.sable.api.*`).
 
 ### Immersive Smithing 1.3.1 — оценка объёма
@@ -267,7 +267,7 @@ python3 build.py provenance
 | `chinese-weapons` | `armory` и `forging` — патч их предметов; апстрим `chineseweapons` 1.21.1 в паке |
 | `armory`, `forging` | Immersive Smithing: сборки 1.21.1 не существует (проверено на CurseForge — только 1.20.1); наш порт `mods/immersive-smithing-1.3.1-empirecraft.1.jar` собран под NeoForge 21.1 и проходит `verify_pack.py`, в игре не проверялся |
 | `accurate-hitboxes` | патч выброшен: он правил геометрию китов Wonderous Sea (`BetterCombatGeometry`), а этот мод из пака исключён; апстрим `accurate_hitboxes-2.1.1` стоит в паке без патча |
-| `pack-fixes`, `towny-recruits` | `pack-fixes` ждёт своей очереди; рекруты есть модом, связки с городом нет. `claim-guard` и `bridge` закрыты: `empirecraft-towns` + `empirecraft-townymap` в паке |
+| `pack-fixes` | `pack-fixes` ждёт своей очереди; `towny-recruits` перенесён (`townyrecruits-1.5.0-empirecraft.1.jar`) и читает города из `townyforge`/`empirecraft-towns`. `claim-guard` и `bridge` закрыты: `empirecraft-towns` + `empirecraft-townymap` в паке |
 | `world-rules`: `NaturalRenewal`, `PvpMigration` | участковое семплирование и миграция приватов — теперь возможны поверх `townyforge` (`TownStore.townAt`); ядро правил уже в паке |
 
 Мир пересоздаётся, поэтому миграцию старых id (`MissingMappingsEvent`, датафиксы) не делаем нигде.
@@ -338,11 +338,125 @@ Jar ще не збирається.
 - Портовані джерела лежать і в `forging-balance/src`, тож перезбірка з чистого копіювання (`rm -rf neoforge/forging && cp -r forging-balance/src neoforge/forging && build.py forging`) проходить.
 - Перевірки: `build.py forging` → PASS (обидва шляхи); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
 
-## chinese-weapons → `empirecraft-chinese-1.0.0.jar` 1.0.0
+## chinese-weapons → `empirecraft-chinese-1.1.0.jar` 1.1.0
 
-Адаптер до правил Empirecraft на NeoForge 21.1, 7 джерел, 0 помилок, sha256 `c15bdddd…`. Mixin-цілі перевірені `javap`: `Profile.of(ItemStack,Recipe)`, `OttomanCombat.weapon(String)`, `GunsmithRules.profile(String)`, `AssemblyRecipe.convert(ResourceLocation,Recipe,HolderLookup.Provider)`, `ItemStack.getTagEnchantments()`.
+Адаптер до правил Empirecraft на NeoForge 21.1, 12 джерел, sha256 `a85bc9f4…`. Mixin-цілі перевірені `javap`:
+`Profile.of(ItemStack,Recipe)`, `OttomanCombat.weapon(String)`, `GunsmithRules.profile(String)`,
+`AssemblyRecipe.convert(...)`, `ItemStack.getTagEnchantments()`, плюс три `DeferredRegister.register(String,Supplier)`
+у `<clinit>` апстрімних `ChineseweaponsModItems/Blocks/BlockEntities` (дескриптор і `<clinit>` є в кожному класі).
 
-Відкрито: байткод-патчер апстріму з 1.20.1 (`tools/Patch.java`) не перенесено — ефекти/вміння китайської зброї, ремап предметів і політика ресурсів (золота/діамантова броня, ancient gem) лишаються на боці апстрім-мода. У грі не перевірялося.
+Політика контенту перенесена повністю, як у 1.20.1 (`tools/Patch.java` + `RegistryHooks`):
+
+- `mods/chineseweapons-neoforge-1.21.1-1.2.2.2-empirecraft.1.jar` (sha256 `c404bb68…`) — 134 псевдоніми,
+  143 файли даних вирізано, 79 переписано (`policy_121.py`, звіт `dist/policy.json`, усі 178 JSON парсяться);
+  `tools/Empty.java` обнулив методи `procedures/weapon`, `procedures/armor`, верхніх процедур і `ForgeEvent`
+  та зняв `@EventBusSubscriber`/`@SubscribeEvent` (19 класів); вирізав зі 167 класів предметів `appendHoverText`,
+  `hurtEnemy`, `interactLivingEntity`, `onEntitySwing` і `releaseUsing` у глеф/кинджалів-сокир; 326 класів
+  проходять `Class.forName`-верифікацію (`tools/Verify.java` → `VERIFY ok=326 bad=0`). Весь jar — `EMPTY procedures=19 item_classes=167`.
+- `mods/empirecraft-chinese-1.1.0.jar` — `ItemRegistration`, `BlockRegistration`, `BlockEntityRegistration`
+  підміняють реєстрацію на псевдоніми (`DeferredHolder.create`), `NoChineseEffects` не дає накласти bleed/cuts.
+- `armor_pieces` → `empirecraft_armory:pattern_lamellar_panel` (у 1.21 бронник має `pattern_*`, а не `iron_lamellar_panel`).
+
+Відкрито: решта `use`-поведінок предметів не чипалася; у грі не перевірялося.
+
+## Перший запуск сервера 06.12.2026
+
+Піднято dedicated-сервер NeoForge 21.1.268 з паком (`/tmp/srv`, `mods` — симлінк на пак). Виправлено блокери:
+
+- `weaversparadise` мав нелегальну версію `empirecraft.6` → `1.6.4.6` (мод не завантажувався, ламав `empirecraft_weavers`);
+- діапазони версій у наших модах приведено до реальних схем: `siegeworks` `[0.1.0-beta.11,0.2)`, `axiomata` `[0.1.0-beta.10,0.2)`,
+  `recruits` `[1.15,)`, `patchouli` `[1.21.1-93,)`, `journeymap` `[1.21.1-6.0.0,)`, `weaversparadise` `[1.6.4,)`;
+- `embeddium` прибрано: конфлікт із Veil (JarJar у `sable`, потрібен `polytone`);
+- з `gardentrails`, `hamzabus_ottoman_mod`, `trmt` вирізано ~1070 класів `net/neoforged/**`, які ламали module layer;
+- `empirecraft-locks`: `locks.mixins.json` перейменовано на `empirecraft_locks.mixins.json` (колізія з `locks_reforged`).
+
+## Перевірки паку
+
+- `verify_pack.py` — кожен jar у `mods/` має запис у `resolve.json`, sha256 збігається, немає зайвих jar'ів.
+- `verify_config.py` — кожен ключ у `config/` існує в байткоді свого jar.
+- `verify_mixins.py` (новий) — для кожного `*.mixins.json` і кожної секції (`mixins`, `client`, `server`) клас справді лежить у тому ж jar; імена в секціях читаються як підпакети (`client.Foo` → `client/Foo`). Зараз: `MIXINS_PASS configs_entries=2961 problems=0`.
+
+## feudal → `empirecraft-feudal-1.2.0.jar` 1.2.0
+
+Замки: перенесено геометричне ядро плагіна (`CastleGeometry` + `CastleInspector`) під 1.21 API, без Bukkit-обв'язки.
+
+- `CastleGeometry.scan` — чистий розрахунок: двір (площа, де підлога суцільна, а два блоки над нею прохідні), кільце мурів навколо двору (кожен блок `stone` або брама у перших двох шарах), периметр, наявність брами, SHA-256-відбиток розкладки.
+- `CastleCommands` — `/castle check [radius] [height]` (типово 12 і 4): читає блоки через `ServerLevel`, `stone` = `base_stone_overworld`/`walls`/`cobblestones`/`stone_bricks` або кам'яний `SoundType`, `gate` = прохідний блок/`fence_gates`/`doors`/`trapdoors`. Код повернення 1, лише якщо мури, периметр і брама на місці.
+- Verification: `build_nf.py` → `empirecraft-feudal-1.2.0.jar: 375490 bytes, sha256 2cec3724…`; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6; `verify_mixins.py` → MIXINS_PASS. У грі не перевірялося: скан залежить від реальної забудови.
+
+## feudal → `empirecraft-feudal-1.1.0.jar` 1.1.0
+
+Своя текстура вікна міста замість `generic_54.png`.
+
+- `assets/empirecraft_feudal/textures/gui/town_menu.png` — 176×222: пергамент, шапка під заголовок, 54 комірки 18×18 (сітка починається з 7,17, тобто контент слота в 8,18), кутові заклепки.
+- `TownMenuScreen` малює цю текстуру замість ванільного контейнера; сітка слотів `TownMenu` (y = 18 + 18·(i/9)) з нею збігається.
+- `build_nf.py`: `NAME` → 1.1.0, classpath посилається на `empirecraft-towns-1.1.0.jar` (старий 1.0.0 прибрано з паку).
+- Verification: `build_nf.py` → `empirecraft-feudal-1.1.0.jar: 367947 bytes, sha256 83fa2e8a…`; текстура в jar (`unzip -Z1`), сама картинка 176×222 прочитана й оглянута; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
+Відкрито: Discord-бот; армія (юніти recruits, снабження, воєнні голосування) — не переносилася.
+
+## townforge → `empirecraft-towns-1.1.0.jar` 1.1.0
+
+Внесок у касу міста. У порті був перегляд каси (`/town treasury`) і `withdraw`, а покласти золото було нічим (у плагіні це `/t treasury deposit`).
+
+- `TownCommands.deposit` — `/town deposit <сума>`: списує ЗО з балансу гравця через `EconomyStore.debit` і додає в `town.treasury`, потім `setDirty()`; перевіряє, що гравець у місті і що в гаманці вистачає.
+- Verification: `build.py townforge` → PASS (13 sources, sha256 `da5f6ce2…`), склад jar (28 файлів) той самий, що в паковому 1.0.0; `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
+## weavers-templates → `empirecraft-weavers-1.2.0.jar` 1.2.0
+
+Назви бутельок палітри. `dyeType` палітри не зареєстрований у `DyeTypeRegistry` апстріму (реєстрація тягне клієнтські `RenderType`), тому ім'я ставиться компонентом на самому стеку.
+
+- `Dyes.bottled(entry)` додає `DataComponents.CUSTOM_NAME` = `empirecraft_weavers.dye.<id>`; ленги en/ru/uk — «Bottled dye: Natural Linen» тощо, по одному рядку на 20 записів.
+- Verification: `build.py weavers` → PASS (8 sources, sha256 `5cdc2282…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
+## weavers-templates → `empirecraft-weavers-1.1.0.jar` 1.1.0
+
+Наше меню красильні (слоти BOTTLE/TEMPLATE/FIRST_PIGMENT) поверх апстрімної станції 1.21.1.
+
+- `Dyes` — правила слотів: шаблон, дев'ять пігментів (для візерунків нижній ряд — другий пігмент), бутель із тегу `weaversparadise:dyemaking_bottles` (тег лежав у мертвій розкладці `tags/items/`, тому наш jar дає `data/weaversparadise/tags/item/dyemaking_bottles.json`); готовий результат — `weaversparadise:bottled_dye` з `CUSTOM_DATA` (`dyeType`, `colorRed/Green/BlueOne|Two`).
+- `DyemakingMenu` — 13 слотів станції (звірено з `getContainerSize` = 13 у `DyemakingBlockEntity`), прев'ю з видачею і списанням пігментів/бутеля, `quickMoveStack`, `stillValid` по BlockEntity.
+- `DyemakingBlockMixin` — `@Redirect` на `ServerPlayer.openMenu(MenuProvider, BlockPos)` у `useWithoutItem` (апстрім кличе `openMenu` напряму, повз `getMenuProvider`) з `buffer.writeBlockPos(pos)`, плюс заміна `getMenuProvider`. Меню типу — `IMenuTypeExtension.create`, екран `DyemakingScreen` малює `weaversparadise:textures/gui/weaversparadise.png` 176×222.
+- Verification: `build.py weavers` → PASS (8 sources, sha256 `ed9c1061…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося: позиції слотів, застосування міксинів і вигляд екрана видно лише при запуску.
+
+Відкрито: назви й тултіпи бутельок палітри — `dyeType` не зареєстрований у `DyeTypeRegistry` апстріму, тому бутелька показує загальну назву з кольором тегу.
+
+## weavers-templates → `empirecraft-weavers-1.0.0.jar` 1.0.0
+
+Шаблони середньовічної палітри назад у грі: у 1.21.1-jar `weaversparadise` ассети й ленги шаблонів є, але предмети не зареєстровані, а рецепти лишились у мертвій розкладці `recipes/` (1.21 читає `recipe/`), тож у грі їх не було.
+
+- `ua/empirecraft/weavers/Palette` — 20 записів із `weaversparadise-integration/palette.json` (id, назви en/uk/ru, base/accent кольори, два пігменти, візерунок, додатковий інгредієнт).
+- `ua/empirecraft/weavers/WeaversTemplates` — `DeferredRegister.Items`: `empirecraft_weavers:dye_template_*` (моделі посилаються на текстури `weaversparadise:item/medieval/*`, тому нічого не копіювали), тултіпи з пігментами, вкладка креативу.
+- 20 рецептів `crafting_shapeless` (папір + нитка + пігмент + додаток; візерунки — ще й другий пігмент), ленги en/ru/uk.
+- Verification: `build.py weavers` → PASS (2 sources, sha256 `06c7cee3…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
+
+Відкрито: наше меню красильні (слоти BOTTLE/TEMPLATE/FIRST_PIGMENT) — у 1.21.1-апстримі `DyemakingMenu` MCreator-ове.
+
+## kitchen-fixes → `empirecraft-kitchen-1.2.0.jar` 1.2.0
+
+Обидва правила `kitchen-fixes`, яких немає в апстрімному `handson_delight` 1.21.1, відновлено міксинами (сорсів 1.21.1-версії в нас немає, тому тільки міксини).
+
+- `PotPortionsMixin` — `@Inject(HEAD)` у `PotCooking.serveTheBatch(RecipeHolder, ItemStack, ItemStack)`, `@Shadow batch`; `batch = min(batch, max(1, 4 / result.getCount()))` (було `PortionRules.MAX_OUTPUT = 4`).
+- `KettleBasesMixin` — `@Redirect` на `KitchenKettle.handson$recipes()` у `KettleBook.pages`; лишає лише варіння, чия `base()` збігається з `handson$fluid()` (порожній котел рахується як вода, як і в 1.20.1 — `RecipeBases.visible`). Клас у секції `client` конфігу міксинів, `@Mixin(targets=…)`, бо `KettleBook` package-private.
+- `empirecraft_kitchen.mixins.json`, `[[mixins]]`, optional-залежність на `handson_delight` у `neoforge.mods.toml`.
+- Verification: `build.py kitchen-data` → PASS (3 sources, sha256 `2019fd0f…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося: застосування міксинів видно лише при запуску.
+
+## kitchen-fixes → `empirecraft-kitchen-1.1.0.jar` 1.1.0
+
+Ліміт порцій з 1.20.1 (`PortionRules.MAX_OUTPUT = 4`) відновлено міксином, бо сортів `handson_delight` 1.21.1 у нас немає.
+
+- `ua/empirecraft/kitchen/mixin/PotPortionsMixin` — `@Inject(HEAD)` у `PotCooking.serveTheBatch(RecipeHolder, ItemStack, ItemStack)`, `@Shadow batch`; `batch = min(batch, max(1, 4 / result.getCount()))`. Дескриптор цілі зафіксовано повністю, `remap = false`; метод і поле `batch` звірені з `handson_delight-neoforge-1.21.1-1.8.0.jar` через `javap`.
+- `empirecraft_kitchen.mixins.json`, `[[mixins]]` і `[[dependencies.empirecraft_kitchen]] modId="handson_delight"` (optional) у `neoforge.mods.toml`.
+- Verification: `build.py kitchen-data` → PASS (2 sources, sha256 `5f14740a…`); `verify_pack.py` → PACK_VERIFY_PASS; `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося: застосування міксина видно лише при запуску.
+
+Відкрито: `RecipeBases.visible` — книга котла має показувати рецепт лише під поточну рідину.
+
+## tfc-integration → `empirecraft-tfc-1.1.0.jar` 1.1.0
+
+Порт на NeoForge 21.1 / TFC 4.2.16, 25 джерел, 0 помилок, sha256 `c91bfa1c…` (попередній 1.0.11 — `6faa6236…`, склад 96 файлів той самий, тому заміна безпечна).
+
+- Камінці/камінь поза TFC-генератором: `RockFallback` добирає породу з `MaterialPalette` (той самий сід 0, що й ґрунти/глина) і збирає `RockSettings` з `TFCBlocks.ROCK_BLOCKS`, пісок/пісковик — `SandBlockType.WHITE` (палітра теж дає `white`); 10-те й 11-те поля запису (`karst`, `mafic`) — `Optional.empty()`.
+- `RockDataMixin`: `@Inject(RETURN, cancellable)` у `RockData.getRock(III)` — якщо повернулося `null` або без `raw`/`hardened`, підставляється порода з палітри. Запис реєстру міксинів оновлено.
+- Verification: `build.py tfc` → PASS; `verify_pack.py` → PACK_VERIFY_PASS (173 jar); `verify_config.py` → CONFIG_KEYS_PASS files=6. У грі не перевірялося.
 
 ## tfc-integration → `empirecraft-tfc-1.0.11.jar` 1.0.11
 
@@ -451,3 +565,116 @@ Jar перезібрано з ASM-патчем під NeoForge 21.1, sha256 `e8a
 - `mods/starcatcher-4.4-NEOFORGE-1.21.1.jar` і `mods/empirecraft-civic-1.1.0.jar` (civic — це лише рибальські турніри на API Starcatcher: `CivicEvents` + `TournamentCatchMixin`, обидва класи залежали від `starcatcher`) більше не входять до збірки.
 - `resolve.json`: записи `starcatcher` (базовий і `starcatcher_delight`), а також `empirecraft-civic-1.1.0.jar` видалені.
 - `client/EmpireCraft-Translations-1.0.0-neoforge.zip`: прибрано `assets/starcatcher/lang/ru_ru.json` (57 файлів лишилось).
+
+### Умови/теги: залишки `forge:` у даних
+
+- `empirecraft-content-policy-1.2.0.jar` (sha256 `974a84fa…`): блокувальні рецепти переведено на `neoforge:conditions` + `neoforge:false`, `result.item` → `result.id`, `#forge:` → `c:`, а біом-модифікатори — з `data/<ns>/forge/biome_modifier/` у `data/<ns>/neoforge/biome_modifier/` з типом `neoforge:none`. Скрипт: `neoforge/content-policy/repack_121.py`.
+- Перевірено по всіх jar у `mods/`: жодного `forge:false`/`forge:mod_loaded`/`forge:none` у JSON не лишилось.
+- `forge:*` у `immersive_smithing` і `immersive_jewelry` — це **внутрішні id матеріалів** (`immersive_smithing:immersive_smithing/materials/steel.json`), а не теги; лишаються як є.
+
+### Дрібні патчі: Garden Trails, Vinery, TRMT
+
+- **`gardentrails-neoforge-1.21.1-0.2.4-empirecraft.1.jar`** (sha256 `59c64d0b…`, `neoforge/gardentrails-integration/repack_121.py`): `PatchGarden121` підмінює `NeoForgeItemsRegistry.register` і `NeoForgeBlocksRegistry.registerWithItem`/`registerWithFlowerPotItem` — рис, кукурудза, виноград, саке й легасі-стріли отримують `RetiredItem` або порожній блок; `lambda$addOrderedItems$1` фільтрує їх з креативної вкладки. Дані: видалені рецепти/лут/worldgen/теги/критерії досягнень, `grappling_hook` і `silk_lead` під `neoforge:mod_loaded`. Класи перевірено `CheckClassAdapter`.
+- **`letsdo-vinery-neoforge-1.5.6-empirecraft.1.jar`** (sha256 `72800abf…`): `NativePatch121` знімає реєстрацію `chorus_wine`/`clark_wine` (усі 4 поля) і їхні записи у вкладці; дані, моделі й досягнення вичищені. Дозрівання не переписували: у 1.5.6 це компонент `WineYear` + `VineryNeoForgeConfig` (`daysPerYear`, `yearsPerEffectLevel`, `maxLevel`, `durationPerYear`).
+- **`trmt-0.6-1.21.1-neoforge-empirecraft.1.jar`** (sha256 `7351e804…`): `Patch121` переводить `BlockState.is`/`getBlock` у двох міксинах TRMT на `ua.empirecraft.trmt.Surfaces` — `tfc:*` (grass/dirt/rooted_dirt/clay/peat/sand) і `empirecraft_tfc:*chernozem` рахуються як ванільні. Колір еродованої трави TRMT 0.6 уже бере з `BiomeColors`, тому RememberedPath-блоки, чанк-кеш і дані `remembered_soils.json` не переносились.
+- **`ottoman`**: підтверджено, що jar у паку (`hamzabus_ottoman_mod-1.0.5-neoforge-1.21.1.jar`) уже несе `SteelAliases`/`OttomanShieldItem` під 1.21 API.
+- `verify_pack.py` → `PACK_VERIFY_PASS`, 163 jar у `mods/`.
+
+- **`empirecraft-immersive-crafts-1.1.0.jar`** (sha256 `62487550…`, `neoforge/immersive-crafts/repack_121.py`): пересобрано з 1.0.0 — міксин `LeatherStockMixin` тримається на `ModTags.FINISHED_LEATHER` (binding leather і scraps виключені), рецепти hide mounting і silver frames переведені на `result.id` + `components.minecraft:custom_data` + `neoforge:conditions`, gem-теги на `c:`; у jar лише власні класи (`ua/empirecraft/...`).
+
+### Дрібні моди: приціл 30YW, client-debug, civic-events
+
+- **`empirecraft-aim-1.0.0.jar`** (sha256 `024c9e9a…`, `neoforge/aim-overlay`): приціл і показник підвищення для рушниць Thirty Years War; `RenderGuiLayerEvent.Pre` + `VanillaGuiLayers.CROSSHAIR` (у NeoForge 21.1 немає `RenderGuiOverlayEvent`), клієнтський мод.
+- **`empirecraft-client-debug-1.1.0.jar`** (sha256 `14e0bacc…`, `neoforge/client-debug`): звіти JFR + метрики кадрів/тіків; `RenderFrameEvent.Pre/Post` і `ClientTickEvent.Pre/Post` замість `RenderTickEvent`, `Checkbox.builder`, `screens.options.OptionsScreen`, `ClientLevel.getEntityCount`.
+- **`civic-events` знято**: єдина функція — рибальські турніри міст через `FishApi`/`FishingBobEntity` Starcatcher, а Starcatcher з паку прибрано.
+- **`empirecraft-stamina-1.4.0.jar`** (sha256 `9804a521…`, `neoforge/stamina`, 1547 рядків у 11 файлах): дві шкали — короткий «подих» на біг/плавання/стрибки/удари й довга втома, що з’їдає стелю до відпочинку. Порт: `ModConfigSpec`, `Net` на payload’ах (`RegisterPayloadHandlersEvent`, `StreamCodec`), `PlayerTickEvent.Post`, `LivingIncomingDamageEvent`, `LivingShieldBlockEvent` (у 21.1 `ShieldBlockEvent` перейменовано), `AttackEntityEvent`, `ArrowLooseEvent`, `ItemTooltipEvent`, `PlayerInteractEvent.LeftClickBlock`; HUD через `RegisterGuiLayersEvent` + `LayeredDraw.Layer` (немає `RegisterGuiOverlaysEvent`), `ClientTickEvent.Post` з `neoforge.client.event`; модифікатори атрибутів на `ResourceLocation`-id. `LivingJumpEvent` у 21.1 невідмінюваний — стрибок гасить `JUMP_STRENGTH` −60 %, доки ціна стрибка не сплачена. Міксини переведені з SRG на mojmap (`Gui.render(GuiGraphics, DeltaTracker)`, `SoundEngine.calculateVolume/calculatePitch`). voicechat-інтеграція збережена: jar `voicechat-neoforge-1.21.1-2.6.27` у класшляху збірки, `@ForgeVoicechatPlugin` і `OpenALSoundEvent.Post` працюють як були.
+
+### Towny Recruits 1.5.0 — порт завершён
+
+- **`mods/townyrecruits-1.5.0-empirecraft.1.jar`** (637 637 байт, sha256 `3289afd8…`, `neoforge/towny-recruits/build_nf.py`): 75 файлов `mojmap-base`, `javac --release 21` по NeoForge 21.1 — 0 ошибок (старт: 131, исходный декомпиль: 1706).
+- Сеть: `TacticalNetwork.Request/Preview` и `ArmyMapNetwork.MapPayload` на `CustomPacketPayload` + `RegisterPayloadHandlersEvent`, отправка через `PacketDistributor.sendToServer`, обработчики на `IPayloadContext`.
+- Данные: `ArmyData`/`MilitaryData` на `SavedData.Factory` с `(tag, HolderLookup.Provider)`; знамёна читаются из `DataComponents.BANNER_PATTERNS` (`BannerPatternLayers`), спавн-яйцо — из `DataComponents.CUSTOM_DATA`.
+- Клиент: `EntityEvent.Size` через `setNewSize(EntityDimensions)`/`withEyeHeight`, `Tesselator.getInstance().begin(...)` + `BufferUploader.drawWithShader`, `NativeImage` из `com.mojang.blaze3d.platform`, `Tooltip.create`, `InputEvent.MouseScrollingEvent.getScrollDeltaY()`, `ClientTickEvent.Post`, JourneyMap API 2.0.
+- Стрельба: `CrossbowItem.setCharged` больше нет — заряд пишется компонентом `CHARGED_PROJECTILES`; `getMobArrow(..., weapon)`, `customArrow(arrow, ammo, weapon)`, `getChargeDuration(stack, entity)`. Пірсинг стріл мобів втрачено: `AbstractArrow.setPierceLevel` у 1.21 приватний.
+- `RecruitBombs` — заглушка: Supplementaries у паку немає, бомби не кидаються.
+- `TownyAccess` ходить у `TownyForge.integrationSnapshot()`; `org.bukkit` только строка рефлексии.
+- `verify_pack.py` → `PACK_VERIFY_PASS` (167 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В игре не проверялось.
+
+### Siegeworks — аддон перенесён
+
+- **`mods/empirecraft-siegeworks-0.1.0-beta.11-empirecraft.1.jar`** (81 600 байт, sha256 `3157a6eb…`, сборка `neoforge/siegeworks/build_nf.py`): 9 java, `javac --release 21` — 0 ошибок.
+- `TownyGate` вместо Bukkit-рефлексии читает претензии из мода городов: `TownyForge.isClaimed(ServerLevel, BlockPos)` и `atWarWith(ServerPlayer, …)`; без стрелка или вне войны взрыв и уламки клейм не рушат.
+- Миксины на mojmap-имена: `Explosion.finalizeExplosion(Z)V` и поле `level` (было `m_46075_`/`f_46012_`), `ProtectedBlocks`, `Debris`, `LadderRestCache` без `remap=false`.
+- `SiegeJei` — `ClientTickEvent.Post`, `BuiltInRegistries.ITEM`, `ResourceLocation.fromNamespaceAndPath`; JEI-плагин объявлен в `META-INF/jei_plugin.json`.
+- Данные: `overgeared:steel_ingot|nugget` → `tfc:metal/ingot/steel` (нагеты пересчитаны 1/9), `overgeared:steel_plate` → `tfc:metal/sheet/steel`; рецепт бочки (`overgeared:forging`) переписан на `minecraft:crafting_shaped` из стальных слитков.
+- `verify_pack.py` → `PACK_VERIFY_PASS` (168 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В игре не проверялось.
+
+### Layered Armor — перенесено на 1.21.1
+
+- **`mods/empirecraft-armor-1.2.1.jar`** (71 208 байт, sha256 `ecdfc2c3…`, MIT): піддоспешник → кольчуга → верхній шар носяться одночасно. Внутрішні шари зберігаються в `DataComponents.CUSTOM_DATA` зовнішнього предмета (`ItemStack.CODEC` + `RegistryOps`, провайдер реєстрів ставиться з `ServerStartedEvent` на сервері та `ClientPlayerNetworkEvent.LoggingIn` на клієнті), тому дубля інвентаря немає.
+- Кожен шар має власний знос (`hurtAndBreak(int, LivingEntity, EquipmentSlot)`), зачарування враховуються: захист — міксин на `EnchantmentHelper.getDamageProtection` (підміняє `getArmorSlots()` розширеним списком), атрибути — `ItemAttributeModifierEvent` з `EquipmentSlotGroup` і стабільними id `empirecraft_armor:layer/<слот>/<шар>/<оригінал>`.
+- Клієнт: панель шарів у звичайному інвентарі, стан синхронізується payload'ами `Toggle`/`State` (`RegisterPayloadHandlersEvent`, протокол `3`). Curios 9: `getCuriosInventory(...).orElse(null)`, `getItemStackSlots(stack, level)`, `serializeNBT(HolderLookup.Provider)`. Окремий мовний ресурспак прибрано — `lang` уже в jar.
+- Не перевірено в грі: міксини на `InventoryMenu`/`Inventory`/`LivingEntity` перевірені лише компіляцією.
+
+### Feudal — перенесено частково: договори, гільдії, валюта, ринки, аукціони, біржа (AMM + книга ордерів), ярмарки, флот, правила війни
+
+- **`mods/empirecraft-feudal-1.0.0.jar`** (367 238 байт, sha256 `36b4dcce…`, сборка `neoforge/feudal/build_nf.py`): `javac --release 21` — 0 ошибок.
+- Класи початку плагіна, які перенесені як є: `Model`, `ContractTerms`, `ContractBook`, `LocalText` (без Bukkit: каталог `assets/empirecraft_feudal/lang/{en,ru}.json`, 3 317 рядків).
+- Новий шар даних `FeudalContracts extends SavedData` замінює H2-SQL: договір, ревізії (`Revision` з автором і часом), статуси `DRAFT/NOTICE/ACTIVE/ENDED`, підписи обох сторін; серіалізація — NBT у `overworld.getDataStorage()`.
+- Команди: `/feudal contract list|show <id> [rev]|book <id>|draft <місто-сюзерен>|set <id> <поле> <значення>|sign <id>|end <id>`; підписує лише голова міста або прийнятий спадкоємець, сторони — міста з `townyforge`.
+- **Гільдії** (`Guilds extends SavedData`, `GuildCommands`): замість SQL-таблиць `guilds/guild_members/guild_requests` — один NBT-документ `empirecraft_feudal_guilds` у `overworld.getDataStorage()`. Заснування з двома співзасновниками (`FORMING` → `ACTIVE` після згоди обох), заявки на вступ, ролі `LEADER/OFFICER/MEMBER`, до 3 напрямів із `DIRECTIONS` (ships, building, transport, smithing, weaving, farming, cooking, resources), каталог, сповіщення при вході (`PlayerEvent.PlayerLoggedInEvent`).
+- **Замовлення гільдій**: ескроу в `GOLD` (`EconomyStore.debit/credit`), оплата з казни міста, якщо замовник — голова, інакше з гаманця; життєвий цикл `OPEN → WORKING → REVIEW → DONE`, `CANCELLED` з поверненням резерву, `DISPUTE` за простроченням; `responseBy`/`due` перевіряються при кожній команді й вході. Команди: `/guild found|desc|tag|founding|apply|review|leave|kick|officer|demote|leader|list|info|notices` та `/guild order offer|accept|submit|approve|cancel|list|inbox`.
+- **Валюта** (`Currencies`, `CurrencyCommands`): окремого реєстру немає — монети живуть у балансах `EconomyStore` (code, назва, емітент-місто, обіг, золотий резерв), тож друга касова книга не заводиться. Курс — `reserve/supply`; `buy` бере ціну з інтеграла `dR/dq = R/M` (`exp`/`ln` ряди), `sell` — з оберненого; `buy`/`sell` не карбують монет, а переганяють їх між казною емітента й гравцем. Команди `/currency` (`/cu`): `create|info|list|deposit|issue|burn|redeem|buy|sell|give`; емісію й резерв змінює лише голова міста-емітента.
+- **Ринки** (`MarketExchange`, `MarketCommands`): лавка міста — центр, радіус 16 блоків, набір відділів (`FOOD/GEAR/CRAFT/BULK`), відкриття й закриття головою. Товар на вітрині лежить у режимі зберігання (`ItemStack` у NBT через `save(provider)`/`parseOptional`), ціна за одиницю, строк 7 діб. Купівля списує золото через `EconomyStore`, тариф 5% іде в казну міста, решта — продавцю; прострочені та зняті лоти повертаються власнику при вході (`claim`). Команди `/market create|open|close|info|sell|offers|buy|take|claim`.
+- **Аукціони** (`MarketExchange.Auction` + `/market auction`): неделимий лот у зберіганні, стартова ціна, крок, необов'язковий викуп (0 — без нього), тривалість 1/24/72 год, до 5 активних на продавця. Ставка списується в резерв, попереднього лідера повертають; останні 2 хвилини подовжують строк (не більше +30 хв від старту). Розрахунок — таймер раз на 5 с (`ServerTickEvent.Post`): товар переможцю (офлайн — у `claim`), продавцю 95%, 5% у казну міста.
+- **Валютна біржа** (`Fx`, `FxCommands`): AMM між монетами й золотом — продаж монети спирається на криву `R/M`, купівля на її обернену; комісії buy/sell у базисних пунктах, спалення монет, ліміт однієї угоди й добовий обіг як частка резерву, мінімальне забезпечення; зміна політики лише з відкладенням на 10 хвилин (`/fx set`, `/fx apply`). Команди `/fx quote|trade|policy|set|apply|rates`; обмін — на ринку з відділом `FX`.
+- **Меню міста** (`TownMenu` + `TownMenuScreen` + `FeudalMenus`): власний `MenuType` `empirecraft_feudal:town`, шість рядів, слоти — кнопки, предмети не переносяться (`clicked`/`quickMoveStack` перехоплені). Сторінки: огляд міста (казна, податок, гаманець, мешканці, комісія), мешканці й комора, договори (чернетка й перегляд), гільдії, ринок, біржа (курси, політика, фізичне золото, реєстр монет), держава (провінції, ранг, право війни, флот). Кнопка виконує наявну команду й повертає на ту саму сторінку; відкривається `/townmenu` або `/feudal menu`. Клієнтська половина — `FeudalClient` на `RegisterMenuScreensEvent`, на сервері не вантажиться.
+- **Фізичне золото** (`GoldCommands`, піддерево `/cu ingots`): один звичайний злиток = 1.00 ЗО. `deposit <n>` знімає злитки з головного інвентаря й заряджає гаманець, `collect [n]` видає злитки з балансу (скільки влізе), `buy <code> <n>` купує монету AMM'ом, сплачуючи злитками; здача в копійках повертається на гаманець. Злитки з компонентами (перейменовані, з чарами) не рахуються.
+- **Іконки меню** (`MenuIcons`): та сама таблиця контролів, що в плагіні — `back`/`next` за слотом, `provisions`/`satisfied` для секції комори, решта за предметом; id береться з мода `empirecraft_menu_art`, якщо його немає в паку — ванільний предмет. Назви звірені з `IconCatalog`, зайвих немає.
+- **Книга лімітних ордерів** (`FxOrders extends SavedData`, `FxOrderCommands`): стан `empirecraft_feudal_fx_orders` у `overworld.getDataStorage()`. Ордер тримає свою сторону в ескроу (SELL — базову монету, BUY — котирувану), ціна — у десятитисячних котируваної за одиницю базової (1.25 = 1.25 за одну), суми — у сотих. Нова заявка зводиться зі зустрічними за найкращою ціною, розрахунок іде за ціною спокою (maker), часткові виконання лишають залишок; самозустріч і ордери того ж власника пропускаються. Зняття повертає ескроу, невиконані ордери старіють за 30 діб і повертають резерв власнику. Команди `/fx order sell|buy <base> <quote> <price> <amount>`, `/fx order list|mine|cancel`; перевірка раз на 5 с у тому ж тику, що аукціони й ярмарки.
+- Спрощено порівняно з плагіном: без перевірки предметів на здачу; арбітраж лише як статус `DISPUTE` за простроченням. У валюті немає біржового відділу ринку, аукціонного й кредитного контуру — вони входять у блок ринків. Загони, мораль і снабження рекрутів залишені за модом `towny-recruits` — феодальний `ArmyService` не дублюється; у правилах війни немає офіцерського обліку юнітів — лише цивільний PvP і міста; у книзі ордерів немає комісії (угода йде за ціною спокою, різниця покупця не повертається), лотів валюти й складського обліку золота в інвентарі — AMM із резервом плюс лімітна книга. Ярмарок не має листів-зразків і поштових зборів плагіна — лише знижка тарифу; графік будується на 512 останніх угодах, а не на повній історії. У ринку немає перевірки фізичної будівлі, посад (клерк/керуючий), скринь і каталогу заборонених товарів — лише лавка, вітрина, тариф і строк. В аукціонах немає ставки покупця в відсотках від лота й резервування грошей на окремому рахунку — резерв тримається в самому лоті.
+- Залежності не змінювались: neoforge `[21.1,)`, minecraft `[1.21.1]`, `townyforge`.
+- `verify_pack.py` → `PACK_VERIFY_PASS` (169 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`. В грі не запускалось.
+
+#### Що з feudal ще не перенесено (88 класів → 11 у моді)
+
+| блок | файлів | що треба |
+|---|---|---|
+| лоти валюти в обмінному відділі | ~4 | стакан, фізичне золото (`/cu ingots`) і комісії вже є; лишились вкладки екрана обміну |
+| меню міст | 6 | головна й решта сторінок у `TownMenu`, іконки — `MenuIcons` поверх `empirecraft_menu_art`, без мода іконок падає на ванільні предмети; лишилась лише власна текстура вікна замість скрині |
+| Discord-бот | 3 | зовнішній сервіс, лишається поза модом |
+
+## feudal → `empirecraft-feudal-1.3.0.jar` 1.3.0
+
+Закрито армію, рекрутський ринок і цивільний контур ринку — те, що в плагіні трималося на `ArmyService` (1573 рядки), `Recruit*` і кластері `CityMarketService`.
+
+- **Загони** (`Army extends SavedData`, стан `empirecraft_feudal_army`): отряд міста — назва (3–24 символи, `[a-z0-9_-]`), капітан, склад із гравців, найманці, жалованя за бійця й дух 0–100. `/army levy form <назва> [жалованя]` (бургомістр), `join`, `leave [назва]`, `list`, `info <назва>`, `wage <назва> <сума>` (бургомістр або капітан). Капітан виходить — отряд розпускається.
+- **Утримання** (`Feudal.tick`, раз на добу): жалованя `wage × (бійці + найманці)` з казни міста, пайки `2 × голів` з комори (`TownStore.Town.foodReserve`). Сплатили — дух +1, ні — −10; без пайків −5. День береться як `overworld.getDayTime()/24000`.
+- **Рекрутський ринок** (`Recruits extends SavedData`, стан `empirecraft_feudal_recruits`): найманець коштує 12 (списник), 18 (лучник), 40 (лицар) ЗО з казни; запас міста до 24, в отряд — до 12. `/recruits buy <вид> [кількість]`, `assign <отряд> <вид> [кількість]`, `dismiss <отряд> <кількість>`, `list`, `prices`. Найманці далі їдять пайки й тягнуть жалованя разом із отрядом.
+- **Кредит міст** (`MarketLedger extends SavedData`, стан `empirecraft_feudal_market_ledger`): позика йде з казни одного міста в казну іншого під 0–5% на добу; щодня відсоток списується з позичальника на користь кредитора, при нестачі — прострочення й ріст боргу, після 5 прострочених днів податок міста +1. `/market loan give <місто> <сума> <відсоток>`, `repay <номер> <сума>`, `list` (нумерований список).
+- **Контракти поставки**: покупець укладає, при прийнятті платить із казни, продавець віддає зерно з комори покупцю; строк — 30 діб, далі `EXPIRED`. `/market deal offer <місто> <товар> <кількість> <ціна>`, `accept <номер>`, `list`.
+- **Дошка оголошень**: `/market notice post <текст>` (до 160 символів, живе 7 діб), `/market notice list` — бачить кожен житель міста.
+- Спрощено: замість `ArmyController` з живими юнітами — отряд-реєстр і найманці в ньому, тож бойова сила рахується як голови, а не окремі моби. `MarketAgreements`/`MarketTreaties` не переносились окремо — договори міст уже покриває `ContractBook`, а поставки тепер закриває `MarketLedger`. Пошти, рибальства й закупівель плагіна немає.
+- `verify_pack.py` → `PACK_VERIFY_PASS`, `verify_config.py` → `CONFIG_KEYS_PASS files=6`, `verify_mixins.py` → `MIXINS_PASS configs_entries=2961 problems=0`. У грі не запускалось.
+
+## feudal 1.3.1 — нові механіки в меню міста
+
+Те, що з'явилось у 1.3.0, тепер відкривається і зі скрині міста: на головній сторінці — `Військо` (`/army levy list`) і `Рекрути` (`/recruits list`), на сторінці ринку — `Кредит міста` (`/market loan list`), `Поставки` (`/market deal list`) і `Дошка` (`/market notice list`), на сторінці біржі — `Книга ордерів` (`/fx order list`). Етапи й рейтинги замовлень гільдій уже були в порті (`/guild order stage`, `/guild order rate`), тож у списку «лишилось» їх знято.
+
+
+
+## Сервер піднімається (06.12.2026)
+
+Дедик-сервер NeoForge 21.1.268 на цьому паку доходить до `Done (8.9s)` і живе далі без крашів (перевірено 3 хв).
+
+- `gardentrails…empirecraft.7` — диспенсер-поведінки беруть предмет через `ua/empirecraft/garden/Arrows` (раніше `Items.AIR` ламав `ProjectileItem`).
+- `polytone…empirecraft.4` — усі спільні mixin-и перенесені в клієнтську секцію: на DEDICATED_SERVER `BlockColor` більше не вантажиться.
+- `empirecraft-content-policy-1.2.0` — прибрано осиротілі `worldgen`/`biome_modifier` мода `medieval_boomsticks`; `Policy.ids` читає `replacements` як об'єкт «id → заміна».
+- `empirecraft-tfc-1.1.1` — вернуто ресурс `empirecraft-tfc-policy.json` (без нього `Missing integration policy`); `OneTimeTerrain` пропускає руди, чий блок не зареєстрований (немає `antiquelegacy`).
+- `empirecraft-casting-1.4.0` — `Thermal.load` не падає без `thermal.json`; рецепти-результати переведені з `{"item": …}`/`{"fluid": …}` на `{"id": …}` (1.21).
+- `townyrecruits-1.5.1-empirecraft.3` — `UseAsyncTargetFinding` тепер nullable (recruits 1.21 прибрав опцію).
+- `immersive-tanning…empirecraft.2` — id перебудованого рецепта пишеться в `RECIPE_IDS`, дубль `unknown_recipe` більше не валить `replaceRecipes`.
+
+`verify_pack.py` → `PACK_VERIFY_PASS` (174 jar), `verify_config.py` → `CONFIG_KEYS_PASS files=6`, `verify_mixins.py` → `MIXINS_PASS configs_entries=2964 problems=0`.
+
+Лишається: 375 рецептів не парсяться (датапак-файли 1.20.1 у сторонніх модах: `farmersdelight`, `rusticdelight`, `hamzabus_ottoman_mod`, `mcwfences` та ін.), частина наших рецептів посилається на `overgeared:` предмети, яких у паку немає; у живому клієнті механіки не перевірялись.

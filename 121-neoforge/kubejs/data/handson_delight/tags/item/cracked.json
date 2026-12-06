@@ -3,7 +3,7 @@
   "values": [
     "minecraft:egg",
     {
-      "id": "#forge:eggs",
+      "id": "#c:eggs",
       "required": false
     },
     {
