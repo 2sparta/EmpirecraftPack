@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "tokenEnv": "EMPIRECRAFT_DISCORD_BOT_TOKEN",
+  "channels": {
+    "CASTLE": "",
+    "MARKET": "",
+    "SHIP": "",
+    "GUILD": ""
+  },
+  "allowedGuildIds": []
+}

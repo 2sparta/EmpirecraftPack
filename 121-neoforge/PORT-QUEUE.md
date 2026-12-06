@@ -26,7 +26,7 @@ Towny — це Bukkit-плагін, а пак — чистий NeoForge. Том�
 |---|---|---|
 | `feudal` (126 файлів) | 50 | **міста/нації/клейми/податки/васалітет/валюта/дипломатія/спадкування/союзи/титули/ранги/провізія/рада/замовлення/облігації** в `townyforge`; **договори й гільдії** — `empirecraft-feudal-1.2.0.jar` (`/feudal contract …`, `/guild …`, SavedData замість H2); армії — ні |
 | `feudal` — портовано | — | договори (`/feudal contract`), гільдії та замовлення (`/guild …`) на SavedData, валюта на золотому резерві (`/currency …`, крива `R/M` поверх `EconomyStore`), ринки (`/market …`: лавки міст, вітрина зі зберіганням предметів, тариф 5%; кредит міст `/market loan`, контракти поставки `/market deal`, дошка `/market notice`), аукціони (`/market auction …`), валютна біржа (`/fx …`: AMM, комісії, спалення, ліміти, відкладена політика, графіки, книга лімітних ордерів `/fx order …` з ескроу й 30-денним старінням), ярмарки (`/fair …`), флот (`/fleet …`), правила війни (`/army …`: союзи, васали, пакти, війни), загони міста й утримання (`/army levy …`: жалованя з казни, пайки з комори, дух), рекрутський ринок (`/recruits …`) |
-| `feudal` — лишилось | — | Discord (`DiscordBot`, потрібен токен зовнішнього сервісу). Власна текстура вікна меню (1.1.0), фізичне золото (1.3.0) і лоти в екрані обміну (1.3.2: `/fx order list` без аргументів показує всі відкриті лоти, кнопка «Мої ордери» — `fx order mine`) — зроблено |
+| `feudal` — лишилось | — | нічого в коді. Discord-бот (1.3.3): черга в світі, токен лише зі змінної оточення `EMPIRECRAFT_DISCORD_BOT_TOKEN`, канали й гільдії в `config/empirecraft-feudal-discord.json`, `/feudaldiscord status|test|retry|reload`; сповіщення на дошку міста й етапи замовлень гільдій. Чекає, щоб бота запросили на сервер і дали ID каналів |
 | `towny-recruits` (116) | 8 + Towny API | **перенесено**: `townyrecruits-1.5.0-empirecraft.1.jar`; місто наймає загін через `TownyForge.integrationSnapshot()`, зв'язка `instanceof TownyAccess` замінена на снапшот |
 | `claim-guard` (27) | 12 + Towny API | **перекрито** `townyforge`: лом, ставка, використання блока в чужому чанку |
 | `chat-channels` (10) | 1 | плагін ChatPlus, не переноситься |
@@ -245,6 +245,5 @@ overgeared-рецепти (`EquipmentRulesTest`, `ForgingMixinTest`), видал
 
 | # | що | стан |
 |---|---|---|
-| 1 | `feudal`: Discord-бот | зовнішній сервіс, потрібен токен |
-| 2 | `chinese-weapons`: `use`-поведінки предметів | `appendHoverText`/`hurtEnemy`/`interactLivingEntity`/`onEntitySwing`/`releaseUsing` вирізані, решта `use` лишилася |
-| 3 | запуск у грі | жодна механіка не перевірялася в живому клієнті — лише збірка, верифікація класів і `verify_*.py` |
+| 1 | `chinese-weapons`: `use`-поведінки предметів | `appendHoverText`/`hurtEnemy`/`interactLivingEntity`/`onEntitySwing`/`releaseUsing` вирізані, решта `use` лишилася |
+| 2 | запуск у грі | жодна механіка не перевірялася в живому клієнті — лише збірка, верифікація класів і `verify_*.py` |
