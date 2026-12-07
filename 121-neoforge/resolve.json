@@ -2303,14 +2303,25 @@
   "note": "прислан вручную"
  },
  {
-  "jar": "townyrecruits-1.5.1-empirecraft.3.jar",
+  "jar": "fieldguide-1.27.2+1.21.1-neoforge.jar",
+  "key": "fieldguide",
+  "kind": "third",
+  "modrinth": "field-guide",
+  "curseforge": null,
+  "mr_version": "1.27.2+1.21.1",
+  "sha256": "72a8ad4f641f800ce98d912ebef933f479a70eee685cab7ad6b604cd2b49cdc0",
+  "resolution": "OK",
+  "note": "доданий, бо spawn-4.0.8-1.21.1 містить міксин JsonVariantProviderMixin у teallib JsonVariantProvider і без Field Guide падає з ClassMetadataNotFoundException com.evandev.fieldguide.api.variant.VariantDef; 1.27.2 має VariantDef(String,Object)/value(), VariantProvider і FieldGuideVariantManager.registerProvider, які викликає teallib 1.3"
+ },
+ {
+  "jar": "townyrecruits-1.5.1-empirecraft.4.jar",
   "key": "townyrecruits",
   "kind": "own",
   "resolution": "OWN_PORT",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "415b2d0bd9c6de26f08a07d16d9c5553eb4d2eb0a5fcf7249eb787162c67fb32",
-  "note": "порт Towny Recruits 1.5.0 на NeoForge 21.1: мережа на CustomPacketPayload/RegisterPayloadHandlersEvent, SavedData з HolderLookup.Provider, банер-патерни через DataComponents.BANNER_PATTERNS, заряд арбалета через CHARGED_PROJECTILES, EntityEvent.Size під 1.21, JourneyMap API 2.0; Supplementaries i medieval_boomsticks прибрано (бомби-заглушка)"
+  "sha256": "33c62c6240ca0da4fb91f5c7642b231a403c65f12059b4b446e73e8d7fd0f252",
+  "note": "порт Towny Recruits 1.5.0 на NeoForge 21.1: мережа на CustomPacketPayload/RegisterPayloadHandlersEvent, SavedData з HolderLookup.Provider, банер-патерни через DataComponents.BANNER_PATTERNS, заряд арбалета через CHARGED_PROJECTILES, EntityEvent.Size під 1.21, JourneyMap API 2.0; Supplementaries i medieval_boomsticks прибрано (бомби-заглушка); 1.5.1-empirecraft.4: ClientTactics i ArmyMapClient слухають конкретний ClientTickEvent.Post, а не абстрактний ClientTickEvent (реєстрація @EventBusSubscriber падала)"
  },
  {
   "jar": "TreeChop-1.20.1-forge-0.19.0-fixed.jar",
