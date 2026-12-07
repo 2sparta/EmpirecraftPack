@@ -934,7 +934,7 @@
   "curseforge": null,
   "resolution": "OWN_PORT",
   "note": "клієнтський пресет для слабких ПК з 1.20.1: міксин OptionInstance.get підміняє лише біоми/mipmap/AO/хмари/тіні/Fabulous, Options.save пише власні значення гравця; перемикання в екрані конфігурації NeoForge (IConfigScreenFactory), налаштування в config/empirecraft-potato.json; зберігає дистанцію, листя, частинки, звук і керування",
-  "sha256": "470f1ce421136a68a3b7b92075d19e8d4eaaee8b01fcaf2bbe515deb68cb022b"
+  "sha256": "988acd61288ba5075344ca1d225322219c76b853ebdd90d5b0a2783714a54663"
  },
  {
   "jar": "empirecraft-provenance-1.0.0.jar",
@@ -2506,5 +2506,16 @@
   "resolution": "OWN_PORT",
   "sha256": "30c30bea11b44c5d127aeb367844f362ef06d1dc3b2e768c49832ca20e42230c",
   "note": "Шаблони середньовічної палітри (20 шт) для фарбувального чану weaversparadise: у 1.21.1-jar ассети шаблонів є, але жоден предмет не зареєстрований (рецепти лишились у мертвій розкладці recipes/). Цей мод реєструє empirecraft_weavers:dye_template_* з текстурами weaversparadise:item/medieval/*, дає 20 рецептів (папір + нитка + пігмент + додаток, для візерунків — ще й другий пігмент) і власну вкладку креативу"
+ },
+ {
+  "jar": "Chunky-NeoForge-1.4.23.jar",
+  "key": "chunky",
+  "modrinth": "chunky",
+  "curseforge": "chunky",
+  "kind": "third",
+  "mr_status": "NONE",
+  "cf_status": "NONE",
+  "sha256": "d72f235cf1f56f2c374f52c00bdda5034524b28142305a84cfc123a3f92ad274",
+  "note": "прегенерація чанків: серверний мод pop4959/Chunky 1.4.23 під NeoForge 21.x, працює і на виділеному сервері (/chunky)"
  }
 ]
