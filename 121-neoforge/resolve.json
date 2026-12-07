@@ -684,14 +684,14 @@
   "sha256": "89e94cb04565060db52d8fd7f2723f4a95660d10c4129bdb0e85e106a4609c40"
  },
  {
-  "jar": "empirecraft-chinese-1.1.0.jar",
+  "jar": "empirecraft-chinese-1.1.1.jar",
   "key": "chinese-weapons",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "note": "адаптер Chinese Weapons (BSD-3, авторські моделі не змінюються) до правил Empirecraft на 1.21.1: профілі ламелярної броні та кінської броні, види зброї, якість джевелінів, заборона зачарувань, збірка кінської броні зі шкіри/вовни/нитки. Mixin-цілі звірені з empirecraft-armory-1.3.1 та empirecraft-forging-1.2.1",
-  "sha256": "a85bc9f46776bdcf5ea340b6e89f1dfb377359e2049bfc0b5a4438605cace0c5"
+  "note": "адаптер Chinese Weapons (BSD-3, авторські моделі не змінюються) до правил Empirecraft на 1.21.1: профілі ламелярної броні та кінської броні, види зброї, якість джевелінів, заборона зачарувань, збірка кінської броні зі шкіри/вовни/нитки. Mixin-цілі звірені з empirecraft-armory-1.3.1 та empirecraft-forging-1.2.1. 1.1.1: прибрано алиас diamond_song_javelin -> iron_song_javelin, бо через нього обидва холдери вели на один предмет і клієнт падав з Duplicate client extensions registration для chineseweapons:iron_song_javelin",
+  "sha256": "b87a4f79058b81ab76af199d0f3a0f80eda22829f088463042a54bd438e18bf6"
  },
  {
   "jar": "empirecraft-civic-events-1.0.0.jar",
