@@ -667,12 +667,13 @@
   "curseforge": null
  },
  {
-  "jar": "empirecraft-casting-1.4.0.jar",
+  "jar": "empirecraft-casting-1.4.1.jar",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
   "key": "casting",
   "resolution": "OWN_PORT",
+  "sha256": "7b26367e7f1a326a2d3b05874d140cc4fc47a518e0f3e36c39feb7b459bcd4d4",
   "note": "порт casting 1.4.0 на NeoForge 21.1/TFC 4.2.16: DeferredRegister/Registries, IMold+HeatCapability из component.*, casting-рецепт через registry access, ресурси перегенеровано під pack_format 34 (recipe/, tags/item, c:-теги), рецепти/теги з overgeared та відсутніх у паку модів вирізано; CrucibleRefining зведено до isFlux (сталь у 1.21 задається даними)",
   "sha256": "89e94cb04565060db52d8fd7f2723f4a95660d10c4129bdb0e85e106a4609c40"
  },
