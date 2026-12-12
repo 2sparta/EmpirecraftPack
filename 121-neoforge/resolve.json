@@ -961,12 +961,12 @@
   "note": "наш мод на VS-API; физику отдаём Sable (Create: Aeronautics)"
  },
  {
-  "jar": "empirecraft-stamina-1.4.4.jar",
+  "jar": "empirecraft-stamina-1.4.5.jar",
   "kind": "own",
-  "note": "Спринт витрачає витривалість і в стіну/воду/драбину (не лише за рухом), удар цінується за фактичним ATTACK_DAMAGE (база зброї + модифікатори), а не лише за модифікаторами",
+  "note": "Спринт клиент повідомляє серверу пакетом sprint_state (12 тіків), тому витривалість витрачається навіть коли серверний прапорець спринту не доходить; удар цінується за фактичним ATTACK_DAMAGE",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "016612270ce38974c0d8d8714d5e75e0422fad22138722a7142b44acbf0e2fc8"
+  "sha256": "234befa2be1a807234327779178db2c37b3ba245aae621f04b8c7cd2187195a1"
  },
  {
   "jar": "empirecraft-tfc-1.1.4.jar",
@@ -1442,14 +1442,14 @@
   "cf_file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar"
  },
  {
-  "jar": "immersive-jewelry-1.2.1-empirecraft.2.jar",
+  "jar": "immersive-jewelry-1.2.1-empirecraft.3.jar",
   "key": "immersive_jewelry",
   "kind": "own",
   "resolution": "OWN_FORK",
   "modrinth": null,
   "curseforge": "immersive-jewelry",
-  "note": "перенос 1.20.1 Forge → 1.21.1 NeoForge: neoforge.mods.toml, pack_format 34, data/<ns>/recipe и advancement, теги c:, neoforge:conditions, компоненты вместо nbt, loot_modifiers в data/neoforge",
-  "sha256": "bac63ece90f1d3a667645d84950c3b194410fca0bfcae9b025e354270ed3c798"
+  "note": "перенос 1.20.1 Forge → 1.21.1 NeoForge: neoforge.mods.toml, pack_format 34, data/<ns>/recipe и advancement, теги c:, neoforge:conditions, компоненты вместо nbt, loot_modifiers в data/neoforge; моделі плієрів переведені з forge: на neoforge:separate_transforms",
+  "sha256": "ff67cf3e1439bedf4659da3da3b29f0460b1d4dba6ef25ce9b9064ab44aeaca2"
  },
  {
   "jar": "immersive-smithing-1.3.1-empirecraft.9.jar",
