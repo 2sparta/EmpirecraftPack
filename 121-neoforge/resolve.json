@@ -895,13 +895,13 @@
   "curseforge": null
  },
  {
-  "jar": "empirecraft-no-end-1.1.1.jar",
+  "jar": "empirecraft-no-end-1.1.2.jar",
   "key": "Empirecraft No End",
   "kind": "own",
-  "note": "repacked to 1.21 data layout (152 recipe stubs -> recipe/, result.id, neoforge:conditions); dropped 3 stale fruitsdelight jelly recipes that overrode the 1.21 ones; empty loot table for ecologics pale_moss_layer (missing item)",
+  "note": "repacked to 1.21 data layout (152 recipe stubs -> recipe/, result.id, neoforge:conditions); dropped 3 stale fruitsdelight jelly recipes that overrode the 1.21 ones; empty loot table for ecologics pale_moss_layer (missing item); mineable/axe, mineable/pickaxe and tools tags no longer \"replace\": true, so TFC and other mods keep their entries",
   "mr_status": "NONE",
   "cf_status": "NONE",
-  "sha256": "326cb6d5b6922989e80a9b22681430456aa52b05474391adfa22ee551605d9a5"
+  "sha256": "8feb2f1e61720c7502c4b2d175a17c7855accf8624aa4381f26be08ad83caac2"
  },
  {
   "jar": "empirecraft-ore-retrogen-1.1.1.jar",
