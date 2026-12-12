@@ -965,12 +965,12 @@
   "note": "наш мод на VS-API; физику отдаём Sable (Create: Aeronautics)"
  },
  {
-  "jar": "empirecraft-stamina-1.4.5.jar",
+  "jar": "empirecraft-stamina-1.4.6.jar",
   "kind": "own",
-  "note": "Спринт клиент повідомляє серверу пакетом sprint_state (12 тіків), тому витривалість витрачається навіть коли серверний прапорець спринту не доходить; удар цінується за фактичним ATTACK_DAMAGE",
+  "note": "sprint_cost 0.14 and regen 40% slower (idle 2.16, walk 1.08, sneak 0.86): about two minutes of sprint on a full bar",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "43ce23dc6f6ef0486e7044fa0bbe647567b52cffbabaf4b892c8b6f740cfb184"
+  "sha256": "cc9c0d40d7ea9213b05eeefba59df8719e2783c243fe70a3459009d01108fbbb"
  },
  {
   "jar": "empirecraft-tfc-1.1.5.jar",
