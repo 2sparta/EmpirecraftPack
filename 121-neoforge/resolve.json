@@ -48,7 +48,7 @@
   "cf_file": "alternate_current-mc1.21-1.9.0.jar"
  },
  {
-  "jar": "amendments-1.20-2.2.6.jar",
+  "jar": "",
   "key": "amendments",
   "modrinth": "amendments",
   "curseforge": "amendments",
@@ -61,7 +61,9 @@
   ],
   "mr_status": "OK",
   "cf_status": "OK",
-  "cf_file": "amendments-1.21-2.3.4-neoforge.jar"
+  "cf_file": "amendments-1.21-2.3.4-neoforge.jar",
+  "resolution": "REMOVED",
+  "note": "убран по просьбе: правки ванильных блоков и предметов (лестницы, двери, подписи) не нужны в этом паке"
  },
  {
   "jar": "AnvilRepairing-Forge-1.20.1-4.0.10.jar",
@@ -831,20 +833,22 @@
   "note": "1.21.1 port: hide mounting, silver frames (tfc silver), gem tags on c:, conditions on neoforge:conditions, mixin treats immersive_tanning:finished_leather as harness leather (ModTags, binding leather and scraps excluded)"
  },
  {
-  "jar": "empirecraft-interactions-1.2.2.jar",
+  "jar": "empirecraft-interactions-1.2.3.jar",
   "key": "gameplay-interactions",
   "kind": "own",
   "resolution": "OWN_PORT",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "86a529487661b63cfbc1917f2dca50c0aea299f6ba46a088eaf7e826a2f3e6eb"
+  "sha256": "1e7639f2c83c9df5e502ed9099b7d8185075072212e2b982ff5f6d16d87f6edd",
+  "note": "вода більше не знімає спрагу: TFC тримає thirst як борг, тож addThirst тепер зі знаком мінус"
  },
  {
-  "jar": "empirecraft-interactions-1.2.2.jar",
+  "jar": "empirecraft-interactions-1.2.3.jar",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "86a529487661b63cfbc1917f2dca50c0aea299f6ba46a088eaf7e826a2f3e6eb"
+  "sha256": "1e7639f2c83c9df5e502ed9099b7d8185075072212e2b982ff5f6d16d87f6edd",
+  "note": "вода більше не знімає спрагу: TFC тримає thirst як борг, тож addThirst тепер зі знаком мінус"
  },
  {
   "jar": "empirecraft-layered-armor-1.2.1.jar",
@@ -966,7 +970,7 @@
   "note": "Спринт клиент повідомляє серверу пакетом sprint_state (12 тіків), тому витривалість витрачається навіть коли серверний прапорець спринту не доходить; удар цінується за фактичним ATTACK_DAMAGE",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "234befa2be1a807234327779178db2c37b3ba245aae621f04b8c7cd2187195a1"
+  "sha256": "43ce23dc6f6ef0486e7044fa0bbe647567b52cffbabaf4b892c8b6f740cfb184"
  },
  {
   "jar": "empirecraft-tfc-1.1.4.jar",
@@ -2417,14 +2421,14 @@
   "note": "сборки под 1.21.1 нет"
  },
  {
-  "jar": "empirecraft-armor-1.2.4.jar",
+  "jar": "empirecraft-armor-1.2.5.jar",
   "key": "empirecraft_armor",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "sha256": "665aa6f27fc8b9d7e36fadb3f1b294d7c0ced20b9c4e18b6684d9b32b630dcbc",
-  "note": "Багатошаровий обладунок: піддоспешник, кольчуга й зовнішній шар носяться одночасно, у кожного свій знос і зачарування, внутрішні шари живуть у CUSTOM_DATA зовнішнього предмета; клієнтська панель шарів в інвентарі з синхронізацією стану, захист і атрибути внутрішніх шарів враховуються (міксин на getDamageProtection)."
+  "sha256": "887ca09f338d536bccfedc24cebb206702b0c09876f8e0214ac379755edafe2d",
+  "note": "кнопка панелі слоїв тепер ловить клік через ScreenEvent.MouseButtonPressed (раніше була лише renderable)"
  },
  {
   "jar": "empirecraft-drinks-1.0.0.jar",
