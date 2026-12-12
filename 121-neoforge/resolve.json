@@ -910,12 +910,12 @@
   "curseforge": null
  },
  {
-  "jar": "empirecraft-pack-fixes-1.21.1-1.3.2.jar",
+  "jar": "empirecraft-pack-fixes-1.21.1-1.3.3.jar",
   "kind": "OWN_PORT",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "2f7b816e0325432942f07f8307f325adb44980baa9e8249c73aed3229c50682a",
-  "note": "1.21.1 port of pack-fixes; embeds the uk/ru translation pack under builtin/translations; flag renderers (VS/Sable) dropped"
+  "sha256": "f49815fa271aaf913b4008400b9a8a04a956bc6e54d2870927ef9c76325de1b4",
+  "note": "1.21.1 port of pack-fixes; embeds the uk/ru translation pack under builtin/translations; 1.3.3: opens the death screen when a Downed State bleed-out leaves the client dead with no screen"
  },
  {
   "jar": "empirecraft-potato-1.0.0.jar",
@@ -973,14 +973,14 @@
   "sha256": "43ce23dc6f6ef0486e7044fa0bbe647567b52cffbabaf4b892c8b6f740cfb184"
  },
  {
-  "jar": "empirecraft-tfc-1.1.4.jar",
+  "jar": "empirecraft-tfc-1.1.5.jar",
   "key": "tfc-integration",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "note": "порт tfc-integration на NeoForge 21.1/TFC 4.2.16: кап",
-  "sha256": "96e9ee215ea3b1eee92832945ada78a4f52e3d9657e4d48b0f95039a29a97ffe"
+  "note": "порт tfc-integration на NeoForge 21.1/TFC 4.2.16; 1.1.5: убраны алиасы tfc:sand/* → ванильный песок (инвентарь больше не подменяется)",
+  "sha256": "4f9c9eb8f5fd4bb4d743d88be0e7ee25ad3b0afee5efd394532c78f63b1c6106"
  },
  {
   "jar": "ihearttfc-1.21.1-1.1.2.jar",
@@ -1830,7 +1830,7 @@
   "note": "отказались от Multiverse: доп. измерения больше не используем, датапак wind/fishing не нужен"
  },
  {
-  "jar": "musketmod-1.21.1-neoforge-1.5.4.jar",
+  "jar": "",
   "key": "musketmod",
   "modrinth": "musket-mod",
   "kind": "dependency",
@@ -1838,8 +1838,8 @@
   "mr_file": "musketmod-1.21.1-neoforge-1.5.4.jar",
   "mr_url": "https://cdn.modrinth.com/data/967vM4zw/versions/hro6S6DK/musketmod-1.21.1-neoforge-1.5.4.jar",
   "mr_status": "OK",
-  "resolution": "OK",
-  "note": "зависимость tfc_muskets",
+  "resolution": "REMOVED",
+  "note": "удалён по просьбе: огнестрел не нужен",
   "sha256": "93caf8783b88f1dfd9b3cb38e4838d2984a09aad0aa64a62b43ff37999652800"
  },
  {
@@ -2260,16 +2260,16 @@
   "sha256": "70517d1241e10d07f0a63b91b208ea2daa7d9919ea1d109b88349c440ce7ea7b"
  },
  {
-  "jar": "tfc_muskets-1.20.1-forge-1.0.3-empirecraft.1.jar",
+  "jar": "",
   "key": "tfc_muskets",
   "modrinth": null,
   "curseforge": "tfc-muskets",
   "kind": "third",
   "cf_status": "NONE",
-  "resolution": "OK",
+  "resolution": "REMOVED",
   "mr_file": "tfc_muskets-1.21.1-neoforge-1.0.3.jar",
   "mr_version": "1.0.3",
-  "note": "прислан вручную; нужны tfc_items+musketmod; рецепты TYW/Siegeworks проверить"
+  "note": "удалён вместе с musketmod: жёстко требует musketmod [1.5.4]"
  },
  {
   "jar": "timber_joinery-1.1.0.jar",
@@ -2295,13 +2295,13 @@
   "note": "доданий, бо spawn-4.0.8-1.21.1 містить міксин JsonVariantProviderMixin у teallib JsonVariantProvider і без Field Guide падає з ClassMetadataNotFoundException com.evandev.fieldguide.api.variant.VariantDef; 1.27.2 має VariantDef(String,Object)/value(), VariantProvider і FieldGuideVariantManager.registerProvider, які викликає teallib 1.3"
  },
  {
-  "jar": "townyrecruits-1.5.1-empirecraft.4.jar",
+  "jar": "townyrecruits-1.5.1-empirecraft.5.jar",
   "key": "townyrecruits",
   "kind": "own",
   "resolution": "OWN_PORT",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "33c62c6240ca0da4fb91f5c7642b231a403c65f12059b4b446e73e8d7fd0f252",
+  "sha256": "a920de37d1c2115a8cf2c9ea3b1cc7b6f825f935b2c56cd49aad0abf54a9df5f",
   "note": "порт Towny Recruits 1.5.0 на NeoForge 21.1: мережа на CustomPacketPayload/RegisterPayloadHandlersEvent, SavedData з HolderLookup.Provider, банер-патерни через DataComponents.BANNER_PATTERNS, заряд арбалета через CHARGED_PROJECTILES, EntityEvent.Size під 1.21, JourneyMap API 2.0; Supplementaries i medieval_boomsticks прибрано (бомби-заглушка); 1.5.1-empirecraft.4: ClientTactics i ArmyMapClient слухають конкретний ClientTickEvent.Post, а не абстрактний ClientTickEvent (реєстрація @EventBusSubscriber падала)"
  },
  {
