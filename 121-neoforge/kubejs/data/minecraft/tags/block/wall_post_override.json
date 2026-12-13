@@ -9,9 +9,6 @@
     "#minecraft:banners",
     "#minecraft:pressure_plates",
     {
-      "required": false
-    },
-    {
       "id": "amendments:sign_oak_wall",
       "required": false
     },
