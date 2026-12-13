@@ -2427,7 +2427,7 @@
   "modrinth": null,
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "sha256": "e7ff0f779814fdd0f048252840ec12f6dc3c2e421ec1e3f87c55a8ed7cf65217",
+  "sha256": "9a89eac2f0e3b4a2cfa56c6936a8e2bfd058facf9f251d7c2ad8e3d060204783",
   "note": "1.2.7: сервер і клієнт тримали різну кількість слотів InventoryMenu (панель Curios додавала комірки лише за наявним хендлером) — ClientboundContainerSetContentPacket падав з IndexOutOfBoundsException, через що предмети броні зникали. Комірки Curios тепер будуються з фіксованої таблиці CuriosLayout.COUNTS (13 типів, 16 комірок) з однакової кількості з обох боків, неактивні ховаються через isActive; доданий MenuSyncGuardMixin обрізає зайві слоти в initializeContents замість падіння"
  },
  {
