@@ -2421,14 +2421,14 @@
   "note": "сборки под 1.21.1 нет"
  },
  {
-  "jar": "empirecraft-armor-1.2.7.jar",
+  "jar": "empirecraft-armor-1.2.8.jar",
   "key": "empirecraft_armor",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "sha256": "9a89eac2f0e3b4a2cfa56c6936a8e2bfd058facf9f251d7c2ad8e3d060204783",
-  "note": "1.2.7: сервер і клієнт тримали різну кількість слотів InventoryMenu (панель Curios додавала комірки лише за наявним хендлером) — ClientboundContainerSetContentPacket падав з IndexOutOfBoundsException, через що предмети броні зникали. Комірки Curios тепер будуються з фіксованої таблиці CuriosLayout.COUNTS (13 типів, 16 комірок) з однакової кількості з обох боків, неактивні ховаються через isActive; доданий MenuSyncGuardMixin обрізає зайві слоти в initializeContents замість падіння"
+  "sha256": "2d279c9f416c3736a3eee2d9d0c6a6bc1be5518aa8ceec2e87b53ed6d6889ce2",
+  "note": "1.2.8: панель будувала більше комірок, ніж Curios має слотів, і CurioSlot читав renderStatuses за нашим індексом — ArrayIndexOutOfBoundsException при створенні гравця. Список renderStatuses тепер добивається до нашої кількості комірок. 1.2.7: сервер і клієнт тримали різну кількість слотів InventoryMenu (панель Curios додавала комірки лише за наявним хендлером) — ClientboundContainerSetContentPacket падав з IndexOutOfBoundsException, через що предмети броні зникали. Комірки Curios тепер будуються з фіксованої таблиці CuriosLayout.COUNTS (13 типів, 16 комірок) з однакової кількості з обох боків, неактивні ховаються через isActive; доданий MenuSyncGuardMixin обрізає зайві слоти в initializeContents замість падіння"
  },
  {
   "jar": "empirecraft-drinks-1.0.0.jar",
