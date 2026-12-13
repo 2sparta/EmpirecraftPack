@@ -2485,13 +2485,13 @@
   "note": "1.0.0: рани й крововтрата (обсяг крові 0..100, кровотеча від фізичної шкоди), бинт і джгут, затемнення зору та приглушення звуку при падінні крові; нокаут лишається на downedstate, але поки кровотеча не зупинена прогрес підйому скидається"
  },
  {
-  "jar": "empirecraft-perelom-1.21.1-1.1.1.jar",
+  "jar": "empirecraft-perelom-1.21.1-1.1.2.jar",
   "key": "perelom",
   "kind": "own",
   "modrinth": "perelom",
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "sha256": "cfb4c20ba27b9dbe374fd217f83abd55b22c24723e2efacf03840e8845066843",
-  "note": "1.1.1: serverbound OpenplayerhpMessage реєструється без optional() — NeoForge 21.1 не дає надсилати payload з необов'язкового каналу, через це кнопка травм падала UnsupportedOperationException. Clientbound BodyDamageSyncPacket лишається optional."
+  "sha256": "0428e7b870aa3f57cf70fb39f9af869ed6f4e1e6a99c6390cd299958ba98f2c6",
+  "note": "1.1.2: екран травм без старих написів — біль/шок/адреналін/кров/інфекція/свідомість, підказка лікування при наведенні, природне загоєння (×8 часу); кров, шок, адреналін; свідомість за формулами prototype-pain і нокдаун через downedstate; червона виньєтка болю та потемніння зору; травми скидаються при смерті, perelom не ставить гравця в стойку коли downed"
  }
 ]
