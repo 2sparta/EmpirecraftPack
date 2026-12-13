@@ -673,9 +673,8 @@
   "curseforge": null,
   "key": "casting",
   "resolution": "OWN_PORT",
-  "sha256": "7b26367e7f1a326a2d3b05874d140cc4fc47a518e0f3e36c39feb7b459bcd4d4",
-  "note": "порт casting 1.4.0 на NeoForge 21.1/TFC 4.2.16: DeferredRegister/Registries, IMold+HeatCapability из component.*, casting-рецепт через registry access, ресурси перегенеровано під pack_format 34 (recipe/, tags/item, c:-теги), рецепти/теги з overgeared та відсутніх у паку модів вирізано; CrucibleRefining зведено до isFlux (сталь у 1.21 задається даними)",
-  "sha256": "89e94cb04565060db52d8fd7f2723f4a95660d10c4129bdb0e85e106a4609c40"
+  "sha256": "89e94cb04565060db52d8fd7f2723f4a95660d10c4129bdb0e85e106a4609c40",
+  "note": "порт casting 1.4.0 на NeoForge 21.1/TFC 4.2.16: DeferredRegister/Registries, IMold+HeatCapability из component.*, casting-рецепт через registry access, ресурси перегенеровано під pack_format 34 (recipe/, tags/item, c:-теги), рецепти/теги з overgeared та відсутніх у паку модів вирізано; CrucibleRefining зведено до isFlux (сталь у 1.21 задається даними)"
  },
  {
   "jar": "empirecraft-chinese-1.1.1.jar",
@@ -911,12 +910,12 @@
   "curseforge": null
  },
  {
-  "jar": "empirecraft-pack-fixes-1.21.1-1.3.5.jar",
+  "jar": "empirecraft-pack-fixes-1.21.1-1.3.6.jar",
   "kind": "OWN_PORT",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "2d1a4c94646b3723009350e6ee4c8a41a2fad4473e02c0f0610d99fe0354e4d2",
-  "note": "1.21.1 port of pack-fixes; embeds the uk/ru translation pack under builtin/translations; 1.3.4: restores vanilla stack sizes (TFC lowers MAX_STACK_SIZE by item weight); 1.3.5: Downed State no longer cancels a real DeathScreen and respawns the player, so Epic Death Screen shows again"
+  "sha256": "ac412725c228ba40ef19331d921c75042e19230fbe79035bb728cee30dd63e44",
+  "note": "1.3.6: VanillaStackSizeMixin тепер скасовує виклик (callback.cancel()) і повертає 64 для всього, що не є нестакованим — TFC-ваги більше не ріжуть стак (сир 32 → 64)"
  },
  {
   "jar": "empirecraft-potato-1.0.0.jar",
@@ -2422,14 +2421,14 @@
   "note": "сборки под 1.21.1 нет"
  },
  {
-  "jar": "empirecraft-armor-1.2.6.jar",
+  "jar": "empirecraft-armor-1.2.7.jar",
   "key": "empirecraft_armor",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "sha256": "71ed9292233c497b2e09e05c7f41b7f5fad751975f08b2859a324913950232cb",
-  "note": "1.2.6: у neoforge.mods.toml не було секцій [[mixins]] — жоден миксин мода не вантажився; додано обидва конфіги. ArmorWearMixin переведено на Player.hurtArmor(DamageSource,float) (Inventory.hurtArmor у 1.21.1 немає), ProtectionMixin — на runIterationOnEquipment, CurioLayerFilterMixin — на сигнатуру render з 6 float. LayerData.slot більше не повертає null для броні в руці (бере Type.getSlot) — через це клік замінював броню замість нашарування"
+  "sha256": "e7ff0f779814fdd0f048252840ec12f6dc3c2e421ec1e3f87c55a8ed7cf65217",
+  "note": "1.2.7: сервер і клієнт тримали різну кількість слотів InventoryMenu (панель Curios додавала комірки лише за наявним хендлером) — ClientboundContainerSetContentPacket падав з IndexOutOfBoundsException, через що предмети броні зникали. Комірки Curios тепер будуються з фіксованої таблиці CuriosLayout.COUNTS (13 типів, 16 комірок) з однакової кількості з обох боків, неактивні ховаються через isActive; доданий MenuSyncGuardMixin обрізає зайві слоти в initializeContents замість падіння"
  },
  {
   "jar": "empirecraft-drinks-1.0.0.jar",
@@ -2480,5 +2479,15 @@
   "kind": "own",
   "sha256": "8b1384c0b949de36ee0ce86d36755a83b7921e674258077194adc617c33ecfee",
   "resolution": "OWN_PORT"
+ },
+ {
+  "jar": "empirecraft-medical-1.0.0.jar",
+  "key": "empirecraft_medical",
+  "kind": "own",
+  "modrinth": null,
+  "curseforge": null,
+  "resolution": "OWN_PORT",
+  "sha256": "8ac99273ce12864c923c5af05e3b3c770a2a65269418a5cd0769ad6320c72b0c",
+  "note": "1.0.0: рани й крововтрата (обсяг крові 0..100, кровотеча від фізичної шкоди), бинт і джгут, затемнення зору та приглушення звуку при падінні крові; нокаут лишається на downedstate, але поки кровотеча не зупинена прогрес підйому скидається"
  }
 ]
