@@ -2421,14 +2421,14 @@
   "note": "сборки под 1.21.1 нет"
  },
  {
-  "jar": "empirecraft-armor-1.2.9.jar",
+  "jar": "empirecraft-armor-1.3.0.jar",
   "key": "empirecraft_armor",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "sha256": "40fdd295172c3b039cdc300d0e4fef06deb0e6f68eaa4a10dd845f0fc4a59a3d",
-  "note": "1.2.9: кнопка «Травмы» под сіткою броні відкриває екран здоров'я кінцівок perelom; LiveStacks більше не читає слоти, яких Curios не має (RuntimeException Slot 1 not in valid range). 1.2.8: панель будувала більше комірок, ніж Curios має слотів, і CurioSlot читав renderStatuses за нашим індексом — ArrayIndexOutOfBoundsException при створенні гравця. Список renderStatuses тепер добивається до нашої кількості комірок. 1.2.7: сервер і клієнт тримали різну кількість слотів InventoryMenu (панель Curios додавала комірки лише за наявним хендлером) — ClientboundContainerSetContentPacket падав з IndexOutOfBoundsException, через що предмети броні зникали. Комірки Curios тепер будуються з фіксованої таблиці CuriosLayout.COUNTS (13 типів, 16 комірок) з однакової кількості з обох боків, неактивні ховаються через isActive; доданий MenuSyncGuardMixin обрізає зайві слоти в initializeContents замість падіння"
+  "sha256": "5dc9c23eb7b0e874a2048f18c7eca981b7beeb5691a7b960ac3bb7f379b33f76",
+  "note": "1.3.0: кнопка травм — квадратна 14×14 одразу під кнопкою розгортання шарів броні (guiLeft+26, guiTop+24), іконка кістки; якщо хоч одна частина тіла має травму важчу за глибокий поріз (FRACTURE/DISLOCATION/BURN) — кістка тріснута. Комірки шарів тепер кладуть предмет через звичайну механіку слота, а не власний обробник кліку (через нього предмет зникав при надяганні); store() пише зібрані шари в натільний стак, refresh() розкладає шари за їхнім рангом. 1.2.9: LiveStacks більше не читає слоти, яких Curios не має. 1.2.8: renderStatuses добивається до нашої кількості комірок. 1.2.7: комірки Curios з фіксованої таблиці CuriosLayout.COUNTS, MenuSyncGuardMixin обрізає зайві слоти"
  },
  {
   "jar": "empirecraft-drinks-1.0.0.jar",
@@ -2491,13 +2491,13 @@
   "note": "1.0.0: рани й крововтрата (обсяг крові 0..100, кровотеча від фізичної шкоди), бинт і джгут, затемнення зору та приглушення звуку при падінні крові; нокаут лишається на downedstate, але поки кровотеча не зупинена прогрес підйому скидається"
  },
  {
-  "jar": "empirecraft-perelom-1.21.1-1.1.0.jar",
+  "jar": "empirecraft-perelom-1.21.1-1.1.1.jar",
   "key": "perelom",
   "kind": "own",
   "modrinth": "perelom",
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "sha256": "05bf537e4149eef84cda7c0c1f7bd51e564be77bb05c4fd2325786f85dc02cd1",
-  "note": "Форк perelom 1.0.0 (MIT): ушибы/ожоги/вывихи с іконками, броня перетворює порізи на ушиби та додає переломи, стадії інфекції з гарячкою, біль і поле зору/дзвін, знеболювання предметами nirvana"
+  "sha256": "cfb4c20ba27b9dbe374fd217f83abd55b22c24723e2efacf03840e8845066843",
+  "note": "1.1.1: serverbound OpenplayerhpMessage реєструється без optional() — NeoForge 21.1 не дає надсилати payload з необов'язкового каналу, через це кнопка травм падала UnsupportedOperationException. Clientbound BodyDamageSyncPacket лишається optional."
  }
 ]
