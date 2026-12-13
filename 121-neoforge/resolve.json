@@ -851,12 +851,6 @@
   "note": "вода більше не знімає спрагу: TFC тримає thirst як борг, тож addThirst тепер зі знаком мінус"
  },
  {
-  "jar": "empirecraft-layered-armor-1.2.1.jar",
-  "kind": "own",
-  "modrinth": null,
-  "curseforge": null
- },
- {
   "jar": "empirecraft-locks-1.0.2.jar",
   "key": "Empirecraft Locks",
   "kind": "own",
