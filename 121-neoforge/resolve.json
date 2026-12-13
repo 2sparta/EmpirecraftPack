@@ -911,12 +911,12 @@
   "curseforge": null
  },
  {
-  "jar": "empirecraft-pack-fixes-1.21.1-1.3.4.jar",
+  "jar": "empirecraft-pack-fixes-1.21.1-1.3.5.jar",
   "kind": "OWN_PORT",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "4457844a96cbba3733dbf18bd98ae712dc1b4e8c1f8196c78e35e14dcabae4ec",
-  "note": "1.21.1 port of pack-fixes; embeds the uk/ru translation pack under builtin/translations; 1.3.4: restores vanilla stack sizes (TFC lowers MAX_STACK_SIZE by item weight), keeps the Downed State death-screen bridge"
+  "sha256": "2d1a4c94646b3723009350e6ee4c8a41a2fad4473e02c0f0610d99fe0354e4d2",
+  "note": "1.21.1 port of pack-fixes; embeds the uk/ru translation pack under builtin/translations; 1.3.4: restores vanilla stack sizes (TFC lowers MAX_STACK_SIZE by item weight); 1.3.5: Downed State no longer cancels a real DeathScreen and respawns the player, so Epic Death Screen shows again"
  },
  {
   "jar": "empirecraft-potato-1.0.0.jar",
