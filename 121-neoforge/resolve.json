@@ -911,12 +911,12 @@
   "curseforge": null
  },
  {
-  "jar": "empirecraft-pack-fixes-1.21.1-1.3.3.jar",
+  "jar": "empirecraft-pack-fixes-1.21.1-1.3.4.jar",
   "kind": "OWN_PORT",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "f49815fa271aaf913b4008400b9a8a04a956bc6e54d2870927ef9c76325de1b4",
-  "note": "1.21.1 port of pack-fixes; embeds the uk/ru translation pack under builtin/translations; 1.3.3: opens the death screen when a Downed State bleed-out leaves the client dead with no screen"
+  "sha256": "4457844a96cbba3733dbf18bd98ae712dc1b4e8c1f8196c78e35e14dcabae4ec",
+  "note": "1.21.1 port of pack-fixes; embeds the uk/ru translation pack under builtin/translations; 1.3.4: restores vanilla stack sizes (TFC lowers MAX_STACK_SIZE by item weight), keeps the Downed State death-screen bridge"
  },
  {
   "jar": "empirecraft-potato-1.0.0.jar",
@@ -2422,14 +2422,14 @@
   "note": "сборки под 1.21.1 нет"
  },
  {
-  "jar": "empirecraft-armor-1.2.5.jar",
+  "jar": "empirecraft-armor-1.2.6.jar",
   "key": "empirecraft_armor",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
   "resolution": "OWN_PORT",
-  "sha256": "887ca09f338d536bccfedc24cebb206702b0c09876f8e0214ac379755edafe2d",
-  "note": "кнопка панелі слоїв тепер ловить клік через ScreenEvent.MouseButtonPressed (раніше була лише renderable)"
+  "sha256": "71ed9292233c497b2e09e05c7f41b7f5fad751975f08b2859a324913950232cb",
+  "note": "1.2.6: у neoforge.mods.toml не було секцій [[mixins]] — жоден миксин мода не вантажився; додано обидва конфіги. ArmorWearMixin переведено на Player.hurtArmor(DamageSource,float) (Inventory.hurtArmor у 1.21.1 немає), ProtectionMixin — на runIterationOnEquipment, CurioLayerFilterMixin — на сигнатуру render з 6 float. LayerData.slot більше не повертає null для броні в руці (бере Type.getSlot) — через це клік замінював броню замість нашарування"
  },
  {
   "jar": "empirecraft-drinks-1.0.0.jar",
