@@ -4,15 +4,18 @@
 Ванильные значения берутся из data/ самого Minecraft, модовые — сканированием
 blockstates в mods/*.jar. Все модовые ссылки необязательные: один отсутствующий
 блок больше не ломает весь тег. Запуск с --check сверяет записанное на диске.
+Ванильный jar задаётся переменной MC_SERVER_JAR (по умолчанию — путь neoform).
 """
-import json, sys, zipfile
+import json, os, sys, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 MODS = ROOT / 'mods'
 OUT = ROOT / 'kubejs/data/minecraft/tags/block'
-EXTRA = Path('/tmp/rev/Empirecraft/neoforge/work/nf/libraries/net/minecraft/server/'
-             '1.21.1-20240808.144430/server-1.21.1-20240808.144430-extra.jar')
+EXTRA = Path(os.environ.get(
+    'MC_SERVER_JAR',
+    '/tmp/rev/Empirecraft/neoforge/work/nf/libraries/net/minecraft/server/'
+    '1.21.1-20240808.144430/server-1.21.1-20240808.144430-extra.jar'))
 SUFFIX = {'fences': ('_fence',), 'fence_gates': ('_fence_gate',), 'walls': ('_wall',),
           'wall_post_override': ('_wall',)}
 
