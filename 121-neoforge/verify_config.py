@@ -11,11 +11,14 @@ CONFIG = ROOT / "config"
 
 # config path -> substring of the mod jar that owns it
 OWNERS = {
+    "aeronauticswinds-client.toml": "create_atmospherics",
+    "aeronauticswinds-common.toml": "create_atmospherics",
     "farmersrespite-common.toml": "farmersrespite",
     "handson_delight.properties": "handson_delight",
     "legendarysurvivaloverhaul-common.toml": "legendarysurvivaloverhaul",
     "rusticdelight-common.toml": "rusticdelight",
     "tfc_real_world": "tfc-real-world",
+    "tfc-client.toml": "terrafirmacraft-neoforge",
     "tfc": "terrafirmacraft-neoforge",
 }
 
@@ -53,6 +56,7 @@ def jar_blob(jar_part):
 def main():
     failures = []
     checked = 0
+    cache = {}
     for path in sorted(CONFIG.rglob("*")):
         if not path.is_file() or path.suffix not in (".toml", ".properties"):
             continue
@@ -60,11 +64,15 @@ def main():
         if jar_part is None:
             failures.append(f"{path.relative_to(CONFIG)}: no owner mapping")
             continue
-        blob, name = jar_blob(jar_part)
+        if jar_part not in cache:
+            cache[jar_part] = jar_blob(jar_part)
+        blob, name = cache[jar_part]
         if blob is None:
             failures.append(f"{path.relative_to(CONFIG)}: {name}")
             continue
-        missing = [k for k in keys(path) if k.encode() not in blob]
+        # mods build config keys from enum ids, so match case-insensitively
+        lowered = blob.lower()
+        missing = [k for k in keys(path) if k.encode().lower() not in lowered]
         checked += 1
         if missing:
             failures.append(f"{path.relative_to(CONFIG)} -> {name}: нет ключей {missing}")
