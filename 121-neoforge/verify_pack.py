@@ -9,7 +9,7 @@ import sys
 import zipfile
 
 REMOVED = ["simplekits", "genshinstrument", "medieval_boomsticks", "hearth_and_home",
-           "wonderoussea", "vs_sails", "valkyrienskies", "supplementaries", "Swappable"]
+           "wonderoussea", "vs_sails", "valkyrienskies", "supplementaries", "Swappable", "chipped"]
 BUILTIN = ("minecraft", "neoforge", "forge")
 
 
