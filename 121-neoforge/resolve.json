@@ -1451,24 +1451,17 @@
     "sha256": "ff67cf3e1439bedf4659da3da3b29f0460b1d4dba6ef25ce9b9064ab44aeaca2"
   },
   {
-    "jar": "immersive-smithing-1.3.1-empirecraft.9.jar",
+    "jar": "immersive-smithing-neoforge-1.21.1-1.3.4.jar",
     "key": "immersive-smithing",
     "modrinth": null,
     "curseforge": "immersive-smithing",
     "kind": "third",
-    "cf_status": "NONE",
-    "cf_file": null,
-    "cf_count": 0,
-    "cf_latest": "immersive-smithing-1.3.2.jar",
-    "cf_latest_versions": [
-      "Client",
-      "1.20.1",
-      "Forge",
-      "Server"
-    ],
-    "resolution": "OWN_PORT",
-    "note": "апстрим 1.3.1 (GPL-3.0, otectus/ImmersiveSmithing) перепортирован на NeoForge 21.1: neoforge.mods.toml, pack_format 34, data/<ns>/recipe/advancement/loot_table/tags/item, neoforge:conditions вместо forge:conditions, loot-модификаторы в data/neoforge, компоненты предметов вместо nbt; .7 — ServerConfigSource.clearSynced больше не вызывает acceptConfig до загрузки конфига; .8 — clearSynced ловит RuntimeException от acceptConfig, выход из мира не падает, когда ModConfig ещё не зарегистрирован",
-    "sha256": "cac975627131102d05598476cd4bb84b08b1826b32d796382977d70b9d56fa0f"
+    "cf_status": "OK",
+    "cf_file": "immersive-smithing-neoforge-1.21.1-1.3.4.jar",
+    "cf_count": 1,
+    "resolution": "UPSTREAM_RELEASE",
+    "note": "наш неофорж-порт 1.3.1-empirecraft.9 заменён официальным 1.3.4 от автора (GPL-3.0, Otectus): тот же набор интеграций (Thirty Years War, Epic Fight, Boomsticks) уже в апстриме; наши зависимости geckolib/patchouli в паке есть",
+    "sha256": "fcaab7e64e460c1e3999ea048f1b514523305d2e5b433431c22d08e1100387df"
   },
   {
     "jar": "immersive-tanning-1.4.1-empirecraft.3.jar",
@@ -2486,13 +2479,13 @@
     "note": "1.0.0: рани й крововтрата (обсяг крові 0..100, кровотеча від фізичної шкоди), бинт і джгут, затемнення зору та приглушення звуку при падінні крові; нокаут лишається на downedstate, але поки кровотеча не зупинена прогрес підйому скидається"
   },
   {
-    "jar": "empirecraft-perelom-1.21.1-1.2.0.jar",
+    "jar": "empirecraft-perelom-1.21.1-1.4.12.jar",
     "key": "perelom",
     "kind": "own",
     "modrinth": "perelom",
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "sha256": "37b1de6ae496a675da50c5d60956cf0619f35f2267481c355cfd0f4dcd456ed0",
+    "sha256": "c8b2c354a54fdcecdd8c0a8ec4007eb7d3bd3bc8f0e1cd1875b34f5e9dae67ef",
     "note": "1.2.0: середньовічні медикаменти з prototype-pain — спирт (антисептик), джгут (зупиняє кровотечу), макова настоянка (обезбол), трав'яна припарка (лікує вдвічі швидше); втрата слуху від вибуху з дзвоном; пульсуюче потемніння при низькій свідомості та зеленуватий відтінок при інфекції; температура тіла в панелі (клімат TFC, гарячка від інфекції)"
   },
   {
