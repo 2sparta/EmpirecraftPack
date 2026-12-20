@@ -1203,14 +1203,14 @@
     "note": "1.3.6: VanillaStackSizeMixin тепер скасовує виклик (callback.cancel()) і повертає 64 для всього, що не є нестакованим — TFC-ваги більше не ріжуть стак (сир 32 → 64)"
   },
   {
-    "jar": "empirecraft-perelom-1.21.1-1.4.15.jar",
+    "jar": "empirecraft-perelom-1.21.1-1.4.16.jar",
     "key": "perelom",
     "kind": "own",
     "modrinth": "perelom",
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "sha256": "c02570ed01751cae349173d7bbeaad0acf54ec6baf79782bd4d88dee788d759f",
-    "note": "1.4.15: показ захисту по частинах тіла в меню організму (кнопка, відсотки, оцінки за типами урону), решта — 1.4.14"
+    "sha256": "f65796578992047fd16522fe939d15fcbcb5d3c56ae67bd34dedddae4f966b1f",
+    "note": "1.4.16: нормалізатор річкової води більше не вішає сервер на старті (бюджет на тік, без завантаження сусідніх чанків)"
   },
   {
     "jar": "empirecraft-potato-1.0.0.jar",
