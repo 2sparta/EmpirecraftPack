@@ -1203,14 +1203,14 @@
     "note": "1.3.6: VanillaStackSizeMixin тепер скасовує виклик (callback.cancel()) і повертає 64 для всього, що не є нестакованим — TFC-ваги більше не ріжуть стак (сир 32 → 64)"
   },
   {
-    "jar": "empirecraft-perelom-1.21.1-1.4.16.jar",
+    "jar": "empirecraft-perelom-1.21.1-1.4.17.jar",
     "key": "perelom",
     "kind": "own",
     "modrinth": "perelom",
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "sha256": "f65796578992047fd16522fe939d15fcbcb5d3c56ae67bd34dedddae4f966b1f",
-    "note": "1.4.16: нормалізатор річкової води більше не вішає сервер на старті (бюджет на тік, без завантаження сусідніх чанків)"
+    "sha256": "8aa14d905e2f630a97cd36a87f046a94d6e589d96c68d5e4114a3b249f67eee1",
+    "note": "1.4.17: хук рендера воды перенесён с SectionCompiler.compile (ломался на патче NeoForge) на BlockRenderDispatcher.renderLiquid"
   },
   {
     "jar": "empirecraft-potato-1.0.0.jar",
