@@ -2576,5 +2576,15 @@
   "resolution": "OWN_PORT",
   "note": "монети (сервер і клієнт): золота, срібна, бронзова, 1 золота = 10 срібних = 100 бронзових; ПКМ розмінює одну на 10 дрібніших, Shift + ПКМ збирає 10 в одну більшу; /coins, /coins tidy, /coins give (адмін); рекрути наймаються за золоті монети",
   "sha256": "626dfb34682d96e2e91ee07a2a51e06cc5158cf75f51de8b706843d14f17ee2b"
+ },
+ {
+  "jar": "tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+  "key": "tacz",
+  "kind": "third",
+  "modrinth": null,
+  "curseforge": null,
+  "resolution": "ADDED",
+  "note": "Timeless & Classics Guns: Zero 1.2.0-hotfix2 (NeoForge 1.21.1, ліцензія GPL3 / CC BY-NC-ND 4.0), jar не змінено; паки зброї лежать у теці tacz/ (KhanPowder v0.9.23)",
+  "sha256": "b7e1ce718ae38d62fa20d50708038265128350c1f9b363c21ca084613c8d6ce1"
  }
 ]
