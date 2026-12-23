@@ -1104,21 +1104,21 @@
   "note": "1.21.1 port: hide mounting, silver frames (tfc silver), gem tags on c:, conditions on neoforge:conditions, mixin treats immersive_tanning:finished_leather as harness leather (ModTags, binding leather and scraps excluded)"
  },
  {
-  "jar": "empirecraft-interactions-1.2.3.jar",
+  "jar": "empirecraft-interactions-1.3.1.jar",
   "key": "gameplay-interactions",
   "kind": "own",
   "resolution": "OWN_PORT",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "1e7639f2c83c9df5e502ed9099b7d8185075072212e2b982ff5f6d16d87f6edd",
+  "sha256": "b3c965b4b2492b24f09eb5a90a99baec8bef04706397cca9cb36bb766a7f1ed4",
   "note": "вода більше не знімає спрагу: TFC тримає thirst як борг, тож addThirst тепер зі знаком мінус"
  },
  {
-  "jar": "empirecraft-interactions-1.2.3.jar",
+  "jar": "empirecraft-interactions-1.3.1.jar",
   "kind": "own",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "1e7639f2c83c9df5e502ed9099b7d8185075072212e2b982ff5f6d16d87f6edd",
+  "sha256": "b3c965b4b2492b24f09eb5a90a99baec8bef04706397cca9cb36bb766a7f1ed4",
   "note": "вода більше не знімає спрагу: TFC тримає thirst як борг, тож addThirst тепер зі знаком мінус"
  },
  {
@@ -2392,7 +2392,7 @@
   "resolution": "OWN_PORT",
   "modrinth": null,
   "curseforge": null,
-  "sha256": "90a07ee0d1425faf6113a6964072ee37c8086d8a417389ad8a728f666ffc8e6d",
+  "sha256": "3c3abfc750d81c3735383868104bf922c03319790a512fdef1a1fb91f358de0e",
   "note": "порт Towny Recruits 1.5.0 на NeoForge 21.1 (сорці в neoforge/towny-recruits, з jar .5); 1.5.2-empirecraft.7: TownyAccess читає міста з townyforge (integrationSnapshot + townAt), Bukkit-шлях прибрано; .6 був помилково зібраний зі старих Forge 1.20.1 сорців і на NeoForge не працював; .8: ліміт армії нації — сума лімітів її міст із показників empirecraft-towns 1.4.0, найм списує людський ресурс і розвиток (повертає, якщо найм не відбувся), щитоносці лише після розблокування, у розбійників їх немає; виправлено падіння сервера NoClassDefFoundError ewewukek/musketmod/GunItem, коли існував найманий рекрут, а musketmod не встановлено; .9: прибрано JourneyMap-шар (ARM) і залежність від JourneyMap"
  },
  {
