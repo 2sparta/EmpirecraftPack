@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "recruits:recruit",
+    "recruits:recruit_shieldman",
+    "recruits:bowman",
+    "recruits:crossbowman",
+    "recruits:scout",
+    "recruits:nomad",
+    "recruits:horseman",
+    "recruits:messenger",
+    "recruits:captain",
+    "recruits:commander",
+    "recruits:siege_engineer"
+  ]
+}

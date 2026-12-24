@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "tacz:modern_kinetic_gun",
+    "tacz:ammo",
+    "tacz:attachment",
+    "tacz:gun_smith_table",
+    "weaversparadise:weavers_shears",
+    "weaversparadise:needle",
+    "weaversparadise:needle_with_thread",
+    "weaversparadise:empty_spool",
+    "weaversparadise:button",
+    "handbook:book",
+    "empirecraft:coin"
+  ]
+}

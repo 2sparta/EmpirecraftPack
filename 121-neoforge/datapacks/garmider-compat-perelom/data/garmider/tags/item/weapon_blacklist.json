@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "perelom:bandage",
+    "perelom:plaster",
+    "perelom:cloth",
+    "perelom:poultice",
+    "perelom:forceps",
+    "perelom:tourniquet",
+    "perelom:alcohol",
+    "perelom:poppy_tincture"
+  ]
+}

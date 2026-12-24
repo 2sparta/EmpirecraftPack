@@ -1,0 +1,31 @@
+{
+  "entity": "recruits:bowman",
+  "profile": "humanoid",
+  "scale": 1.0,
+  "mass": 1.0,
+  "limb_hp": 40.0,
+  "bleeds": true,
+  "blood_material": "flesh_red",
+  "ai_duelist": false,
+  "dismember": [
+    "HEAD",
+    "ARM_L",
+    "ARM_R",
+    "LEG_L",
+    "LEG_R"
+  ],
+  "zone_mult": {
+    "HEAD": 1.2,
+    "CHEST": 1.0,
+    "ARM": 0.7,
+    "LEG": 0.75
+  },
+  "bone_map": {
+    "head": "head",
+    "body": "body",
+    "arm_r": "right_arm",
+    "arm_l": "left_arm",
+    "leg_r": "right_leg",
+    "leg_l": "left_leg"
+  }
+}
