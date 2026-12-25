@@ -2521,14 +2521,14 @@
     "sha256": "60d6ae3d6ac1b191799aa8a09b6c9cc85d3259b6ff6ee20e35cc6b927b859a8a"
   },
   {
-    "jar": "empirecraft-atlas-1.0.0-neoforge.jar",
+    "jar": "empirecraft-atlas-1.1.0-neoforge.jar",
     "key": "empirecraft_atlas",
     "kind": "own",
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "sha256": "e74c8e44d058149c41d75575adae7227db61003c54da03f51521d2084e2a89ef",
-    "note": "власна клієнтська мапа замість JourneyMap (ARM): мінімапа, повноекранна мапа з перетягуванням/зумом, мітки вимірів (M — мапа, N — мітка, K — мінімапа, I на мапі — відомості про ділянку)"
+    "sha256": "0395c84321aa189f478e430e6838d9f429d5175a1c379293408a23811623ffae",
+    "note": "власна клієнтська мапа в стилі Xaero замість JourneyMap (ARM): мінімапа з рамкою/компасом/поворотом/радаром/інфо, повноекранна мапа з перетягуванням/зумом/сіткою, мітки з кольорами та видимістю, точка смерті, список меток (J), редактор метки, налаштування (O), команди /atlas (M — мапа, N — мітка, K — мінімапа)"
   },
   {
     "jar": "empirecraft-diplomacy-2.5.0.jar",
