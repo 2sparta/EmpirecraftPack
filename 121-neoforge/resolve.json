@@ -1188,14 +1188,14 @@
     "note": "1.3.6: VanillaStackSizeMixin тепер скасовує виклик (callback.cancel()) і повертає 64 для всього, що не є нестакованим — TFC-ваги більше не ріжуть стак (сир 32 → 64)"
   },
   {
-    "jar": "empirecraft-perelom-1.21.1-1.4.43.jar",
+    "jar": "empirecraft-perelom-1.21.1-1.4.44.jar",
     "key": "perelom",
     "kind": "own",
     "modrinth": "perelom",
     "curseforge": null,
     "resolution": "OWN_PORT",
-    "sha256": "cb8075f9509a9fcd3507092d48aa286f88e07c9469ecad508a6ce29d05a20127",
-    "note": "1.4.43: вылеченная часть тела больше не поднимает урон Garmider (общая группа нога+ступня и кровотечение): лечение больше не «бьёт» игрока."
+    "sha256": "729dbb74b77827a6b1cd3be9f3c3efcbde7560431f6deef63336578ae09bcb78",
+    "note": "1.4.44: GarmiderCompat сбрасывает накопление кровотечения Garmider (BLEED_ACCUM_100) при синхронизации, ветка урона от кровотечения не срабатывает; хук на hurt от кровотечения остаётся."
   },
   {
     "jar": "empirecraft-potato-1.0.0.jar",
