@@ -2279,13 +2279,13 @@
     "note": "прислан вручную"
   },
   {
-    "jar": "townyrecruits-1.5.2-empirecraft.24.jar",
+    "jar": "townyrecruits-1.5.2-empirecraft.25.jar",
     "key": "townyrecruits",
     "kind": "own",
     "resolution": "OWN_PORT",
     "modrinth": null,
     "curseforge": null,
-    "sha256": "053d4c8c5708c23e20435ed49cf62d67b333d67cd572e86ab5cb595077bd46b1",
+    "sha256": "2d0705495dce1fa2c5ae3a3e3e97811cf7c1dad5afdaf1c7a875c1139fa26cb0",
     "note": "порт Towny Recruits 1.5.0 на NeoForge 21.1 (сорці в neoforge/towny-recruits, з jar .5); 1.5.2-empirecraft.7: TownyAccess читає міста з townyforge (integrationSnapshot + townAt), Bukkit-шлях прибрано; .6 був помилково зібраний зі старих Forge 1.20.1 сорців і на NeoForge не працював; .8: ліміт армії нації — сума лімітів її міст із показників empirecraft-towns 1.4.0, найм списує людський ресурс і розвиток (повертає, якщо найм не відбувся), щитоносці лише після розблокування, у розбійників їх немає; виправлено падіння сервера NoClassDefFoundError ewewukek/musketmod/GunItem, коли існував найманий рекрут, а musketmod не встановлено; .9: прибрано JourneyMap-шар (ARM) і залежність від JourneyMap"
   },
   {
@@ -2514,24 +2514,24 @@
     "sha256": "79f9b61e0bc9b5a2377bdd9146194338fedfd914731aadc1099ab41335b39ae6"
   },
   {
-    "jar": "empirecraft-perelom-1.21.1-1.5.1.jar",
+    "jar": "empirecraft-perelom-1.21.1-1.5.2.jar",
     "key": "perelom",
     "modrinth": null,
     "curseforge": null,
     "kind": "own",
-    "sha256": "9dc99d5a359802d606ed1f93160daa381e7498191660a8aefbb0087e46cc8ec8",
+    "sha256": "7d5b7b03cba93a5b0f12fd72d0ad61e2bfe9fe8c42c33f4c80a09879e84a0fb3",
     "resolution": "OWN_PORT",
     "note": "1.4.44: GarmiderCompat сбрасывает накопление кровотечения Garmider (BLEED_ACCUM_100) при синхронизации, ветка урона от кровотечения не срабатывает; хук на hurt от кровотечения остаётся. 1.4.45. Захист від рубання, проколу й відсікання за ділянкою тіла, збереження прогресу лікування."
   },
   {
-    "jar": "empirecraft-survival-1.1.0.jar",
+    "jar": "empirecraft-survival-1.2.0.jar",
     "key": "empirecraft-survival",
     "kind": "own",
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
     "note": "1.1.0: Сумісність TFC з їжею, розмірами стосів і TreeChop, втеча тварин; колоди, дошки (lumber), верстаки та яблуневі блоки в стилі TFC для модових дерев; вимкнено ванільні дерева FloraExpansion і замінено ванільні стовбури FruitsDelight на колоди TFC. Код у neoforge/survival.",
-    "sha256": "980aac44dd69f2d148e93f26e586b5602100c6449a402968ed6cb48a705db238"
+    "sha256": "4467e05e3deab2cc560271da4faf6113f10ab9196173773574c52e33e3b8fee2"
   },
   {
     "jar": "empirecraft-towns-1.15.0.jar",
