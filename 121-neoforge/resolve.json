@@ -2279,13 +2279,13 @@
     "note": "прислан вручную"
   },
   {
-    "jar": "townyrecruits-1.5.2-empirecraft.23.jar",
+    "jar": "townyrecruits-1.5.2-empirecraft.24.jar",
     "key": "townyrecruits",
     "kind": "own",
     "resolution": "OWN_PORT",
     "modrinth": null,
     "curseforge": null,
-    "sha256": "7a4da75f8df54e93d0b00a16e1ada4107462c0bdc8e0bdb9e74b9d6f1c1dbf88",
+    "sha256": "053d4c8c5708c23e20435ed49cf62d67b333d67cd572e86ab5cb595077bd46b1",
     "note": "порт Towny Recruits 1.5.0 на NeoForge 21.1 (сорці в neoforge/towny-recruits, з jar .5); 1.5.2-empirecraft.7: TownyAccess читає міста з townyforge (integrationSnapshot + townAt), Bukkit-шлях прибрано; .6 був помилково зібраний зі старих Forge 1.20.1 сорців і на NeoForge не працював; .8: ліміт армії нації — сума лімітів її міст із показників empirecraft-towns 1.4.0, найм списує людський ресурс і розвиток (повертає, якщо найм не відбувся), щитоносці лише після розблокування, у розбійників їх немає; виправлено падіння сервера NoClassDefFoundError ewewukek/musketmod/GunItem, коли існував найманий рекрут, а musketmod не встановлено; .9: прибрано JourneyMap-шар (ARM) і залежність від JourneyMap"
   },
   {
@@ -2514,12 +2514,12 @@
     "sha256": "79f9b61e0bc9b5a2377bdd9146194338fedfd914731aadc1099ab41335b39ae6"
   },
   {
-    "jar": "empirecraft-perelom-1.21.1-1.4.46.jar",
+    "jar": "empirecraft-perelom-1.21.1-1.5.0.jar",
     "key": "perelom",
     "modrinth": null,
     "curseforge": null,
     "kind": "own",
-    "sha256": "81773c69d4ef4682b5cdfe62399f0be04d06bb3bc98be009d3321ed4e390767b",
+    "sha256": "4fdc4d9d63f0f46273899c39af4b08769599c566e1df0ad8af93c70f2322d1da",
     "resolution": "OWN_PORT",
     "note": "1.4.44: GarmiderCompat сбрасывает накопление кровотечения Garmider (BLEED_ACCUM_100) при синхронизации, ветка урона от кровотечения не срабатывает; хук на hurt от кровотечения остаётся. 1.4.45. Захист від рубання, проколу й відсікання за ділянкою тіла, збереження прогресу лікування."
   },
@@ -2554,13 +2554,13 @@
     "sha256": "85bf36fb620b2fa7faeb0afe082055d34ff7d711c91b99c108a74395732db094"
   },
   {
-    "jar": "empirecraft-wildlife-1.2.0.jar",
+    "jar": "empirecraft-wildlife-1.3.0.jar",
     "key": "Empirecraft Wildlife",
     "kind": "own",
     "note": "Спавн животных и диких растений по TFC-климату (карты TFC Real World) и сезону TFC; замена полигонов earth-geography и таблицы nearby-fauna. 1.0.3: Правила видів завантажуються на старті сервера після реєстрації. Додано сезонні спроби появи оленя, кроля, тетерука й перепілки TFC з перевіркою SpawnPlacements. Водні види з’являються під поверхнею води ; 1.0.4: регионы мира (Natural Earth) через широту/долготу TFC Real World — правила видов с полем \"regions\" (африка/европа/азия/ближний восток/...), жираф только в Африке, слон Африка+Азия; гейт работает в SpawnGate, NearbySpawner и PlantSeeder ; 1.1.0: 116 країв світу (69 у Європі) замість 8: рослини, дерева й тварини лише на батьківщині; руди лише в 507 історичних гірничих районах; команда /region 1.2.0: real soils, natural zones and landforms.",
     "mr_status": "NONE",
     "cf_status": "NONE",
-    "sha256": "08639241834116c3800af999ad6e77870974609e11a39ed7a4b854cb2ab7dc96"
+    "sha256": "7564c2bcbe54a66e1c2ddf64d2c298e241a83a05e4f32538275a31a05fd9ee8c"
   },
   {
     "jar": "empirecraft-world-rules-1.0.1.jar",
