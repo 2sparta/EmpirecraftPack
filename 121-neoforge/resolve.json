@@ -1050,14 +1050,14 @@
     "sha256": "d62874519ac5a65e6fcd9789c7a370a8a9917d9af70046892985535415162953"
   },
   {
-    "jar": "empirecraft-forging-1.2.4.jar",
+    "jar": "empirecraft-forging-1.2.5.jar",
     "key": "forging",
     "kind": "own",
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
     "note": "порт forging-balance 1.2.1 на NeoForge 21.1: SRG→mojmap, CUSTOM_DATA замість тегів, DeferredHolder/Registries, LivingDamageEvent.Pre, BuildCreativeModeTabContentsEvent, MobEffectEvent.Applicable.Result; overgeared прибрано повністю — його роль на immersive_smithing (сталеві листи tfc:metal/sheet/steel, maximilian через immersive_smithing:smithing proto-рецепти); pack_format 34, neoforge.mods.toml. 1.2.3: TfcMetals — інгредієнти рецептів Epic Knights та аддонів (сталь, бронза, залізо/wrought iron, золото, мідь, олово, срібло) переведено на метали TFC і empirecraft_armory:steel_nugget; Gunsmith без приватного CreativeModeTabs.TOOLS_AND_UTILITIES",
-    "sha256": "937fb15c450ac9634921da20e8967ea261a2ba67b5bec12c0ea294cbdae774ca"
+    "sha256": "4f43cd71aba5325939ca7695d900553f69b094527538a5fc8168e8b62c49cbc3"
   },
   {
     "jar": "empirecraft-handbook-1.0.9-neoforge.jar",
@@ -1270,10 +1270,11 @@
     "sha256": "267a3e3eca93f80c349e03f75f6e9d1a4c15bedd27c8992f5ee4f9c162752461"
   },
   {
-    "jar": "empirecraft-world-rules-1.0.4.jar",
+    "jar": "empirecraft-world-rules-1.0.2.jar",
     "kind": "own",
     "modrinth": null,
-    "curseforge": null
+    "curseforge": null,
+    "sha256": "55047efe6282ae415096126d4fdaa510f48eeacc639cee4fde53979b89ee1713"
   },
   {
     "jar": "entityculling-forge-1.11.3-mc1.20.1.jar",
@@ -2524,14 +2525,14 @@
     "note": "1.4.44: GarmiderCompat сбрасывает накопление кровотечения Garmider (BLEED_ACCUM_100) при синхронизации, ветка урона от кровотечения не срабатывает; хук на hurt от кровотечения остаётся. 1.4.45. Захист від рубання, проколу й відсікання за ділянкою тіла, збереження прогресу лікування."
   },
   {
-    "jar": "empirecraft-survival-1.2.0.jar",
+    "jar": "empirecraft-survival-1.2.1.jar",
     "key": "empirecraft-survival",
     "kind": "own",
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
     "note": "1.1.0: Сумісність TFC з їжею, розмірами стосів і TreeChop, втеча тварин; колоди, дошки (lumber), верстаки та яблуневі блоки в стилі TFC для модових дерев; вимкнено ванільні дерева FloraExpansion і замінено ванільні стовбури FruitsDelight на колоди TFC. Код у neoforge/survival.",
-    "sha256": "4467e05e3deab2cc560271da4faf6113f10ab9196173773574c52e33e3b8fee2"
+    "sha256": "e8f14a6bc97e0fd5b87bcd0a6fe0b0d1e5b66a7abe09af1c49ca96dbec4dc73e"
   },
   {
     "jar": "empirecraft-towns-1.15.0.jar",
@@ -2563,12 +2564,12 @@
     "sha256": "7564c2bcbe54a66e1c2ddf64d2c298e241a83a05e4f32538275a31a05fd9ee8c"
   },
   {
-    "jar": "empirecraft-world-rules-1.0.1.jar",
+    "jar": "empirecraft-world-rules-1.0.2.jar",
     "key": "world-rules",
     "kind": "own",
     "resolution": "OWN_FORK",
     "modrinth": null,
     "note": "правила мира для 1.21.1: чары и зельеварение закрыты (миксины на EnchantmentMenu.clickMenuButton, BrewingStandBlockEntity.doBrew/isBrewable, рецепты верстака/варильной стойки с neoforge:false), двери Create не ставятся, сохранённые сделки жителей чистятся от выведенных предметов, семена и саженцы у странствующего торговца 1.0.1. Прибрано товари Ecologics.",
-    "sha256": "df44c2f489def7f40b77e00259574b1af6f0800e2e122b57db0095efac7a0cbb"
+    "sha256": "55047efe6282ae415096126d4fdaa510f48eeacc639cee4fde53979b89ee1713"
   }
 ]
