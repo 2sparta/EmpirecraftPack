@@ -1210,12 +1210,12 @@
     "sha256": "e20a75c0b3fefa0c01e2c6691194cb9f57a8209af8fd2b43b2797305d5839536"
   },
   {
-    "jar": "empirecraft-stamina-1.4.11.jar",
+    "jar": "empirecraft-stamina-1.4.12.jar",
     "kind": "own",
     "note": "1.4.11: смужка стаміни вище над бронею і нижче без броні",
     "modrinth": null,
     "curseforge": null,
-    "sha256": "15b3b069f850d3a6cdcf3b3f3094da5d8d98b3da39bc252c13359f17ade1f121"
+    "sha256": "33c7e8fbb982e6d34ee2a13348a83ab443c77d8ad9c704be79f324ca1b940175"
   },
   {
     "jar": "empirecraft-tfc-1.1.5.jar",
@@ -2514,12 +2514,12 @@
     "sha256": "79f9b61e0bc9b5a2377bdd9146194338fedfd914731aadc1099ab41335b39ae6"
   },
   {
-    "jar": "empirecraft-perelom-1.21.1-1.5.0.jar",
+    "jar": "empirecraft-perelom-1.21.1-1.5.1.jar",
     "key": "perelom",
     "modrinth": null,
     "curseforge": null,
     "kind": "own",
-    "sha256": "4fdc4d9d63f0f46273899c39af4b08769599c566e1df0ad8af93c70f2322d1da",
+    "sha256": "9dc99d5a359802d606ed1f93160daa381e7498191660a8aefbb0087e46cc8ec8",
     "resolution": "OWN_PORT",
     "note": "1.4.44: GarmiderCompat сбрасывает накопление кровотечения Garmider (BLEED_ACCUM_100) при синхронизации, ветка урона от кровотечения не срабатывает; хук на hurt от кровотечения остаётся. 1.4.45. Захист від рубання, проколу й відсікання за ділянкою тіла, збереження прогресу лікування."
   },
