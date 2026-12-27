@@ -1200,14 +1200,14 @@
     "note": "наш мод на VS-API; физику отдаём Sable (Create: Aeronautics)"
   },
   {
-    "jar": "empirecraft-siegeworks-0.1.0-beta.11.4-empirecraft.1.jar",
+    "jar": "empirecraft-siegeworks-0.1.0-beta.11.4-empirecraft.2.jar",
     "key": "empirecraft_siegeworks",
     "kind": "own",
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
     "note": "аддон до siegeworks на NeoForge 21.1: TownyGate тепер читає претензії з empirecraft-towns (TownyForge.isClaimed/atWarWith), бомби й уламки не проходять крізь чужі клейми, лагоджений кеш драбин; JEI-плагін і blueprint-дані перенесені, overgeared:* замінено на tfc:metal/ingot|sheet/steel, рецепт бочки переписано на crafting_shaped",
-    "sha256": "e20a75c0b3fefa0c01e2c6691194cb9f57a8209af8fd2b43b2797305d5839536"
+    "sha256": "bc3f76bd03ce9db5d0d6709a8f90ac29a407e94936f8a9accdff919d299607e6"
   },
   {
     "jar": "empirecraft-stamina-1.4.12.jar",
@@ -2525,14 +2525,14 @@
     "note": "1.4.44: GarmiderCompat сбрасывает накопление кровотечения Garmider (BLEED_ACCUM_100) при синхронизации, ветка урона от кровотечения не срабатывает; хук на hurt от кровотечения остаётся. 1.4.45. Захист від рубання, проколу й відсікання за ділянкою тіла, збереження прогресу лікування."
   },
   {
-    "jar": "empirecraft-survival-1.2.1.jar",
+    "jar": "empirecraft-survival-1.2.2.jar",
     "key": "empirecraft-survival",
     "kind": "own",
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
     "note": "1.1.0: Сумісність TFC з їжею, розмірами стосів і TreeChop, втеча тварин; колоди, дошки (lumber), верстаки та яблуневі блоки в стилі TFC для модових дерев; вимкнено ванільні дерева FloraExpansion і замінено ванільні стовбури FruitsDelight на колоди TFC. Код у neoforge/survival.",
-    "sha256": "e8f14a6bc97e0fd5b87bcd0a6fe0b0d1e5b66a7abe09af1c49ca96dbec4dc73e"
+    "sha256": "b6a33b78068737bf988c0a492cea2489157611f1e5d86bb1bd28a3e014ffd28d"
   },
   {
     "jar": "empirecraft-towns-1.15.0.jar",
