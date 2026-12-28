@@ -15,6 +15,8 @@ def sha256(path):
     return h.hexdigest()
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     M = json.load(open(MANIFEST, encoding="utf-8"))
     bad = miss = 0
     items = list(M.get("files", []))
