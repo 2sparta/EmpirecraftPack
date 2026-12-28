@@ -136,6 +136,17 @@ def git(*args: str) -> str:
     ).stdout.strip()
 
 
+def read_repo_bytes(src: Path, repo_rel: str) -> bytes:
+    """Read exact git blob bytes (matching raw.githubusercontent.com) when tracked, else disk bytes."""
+    proc = subprocess.run(
+        ["git", "-C", str(ROOT), "cat-file", "-p", f"HEAD:{repo_rel}"],
+        capture_output=True,
+    )
+    if proc.returncode == 0:
+        return proc.stdout
+    return src.read_bytes()
+
+
 def walk_files(directory: Path) -> list[Path]:
     if not directory.is_dir():
         return []
@@ -159,8 +170,8 @@ def main() -> None:
         if low in seen:
             raise SystemExit(f"Duplicate client path: {client_path}")
         seen.add(low)
-        data = src.read_bytes()
         repo_rel = src.relative_to(ROOT).as_posix()
+        data = read_repo_bytes(src, repo_rel)
         entry = {
             "path": client_path,
             "size": len(data),
