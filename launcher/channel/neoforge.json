@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798474582,
- "commit": "622a65649bac9a39da6de772b8c131d8f46d2572",
+ "sequence": 1798475998,
+ "commit": "48652792e657099b488ae302d77a1a33c0bc90a7",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -189,8 +189,8 @@
   },
   {
    "path": "kubejs/data/antiquelegacy/neoforge/biome_modifier/add_tin_ore.json",
-   "size": 26,
-   "sha256": "45d1aba2f2f185cfb7337f8972f3240fbb1b908ebf140c7d38f50c95a64767a7",
+   "size": 27,
+   "sha256": "3515660c22758434071fb9e43614fb551d932883582c79aa58746e9bfed446e4",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/antiquelegacy/neoforge/biome_modifier/add_tin_ore.json"
    ]
@@ -4549,8 +4549,8 @@
   },
   {
    "path": "options.txt",
-   "size": 2949,
-   "sha256": "75d8948f5c51d32adf9dd80fb059fabf67579b32d3c4baf23f765901ac610cf2",
+   "size": 3012,
+   "sha256": "b0edff6c0fec16a381f2046ee28aae32981f4b872845d3e348fa38688fabf677",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/options.txt"
    ],
@@ -4591,8 +4591,8 @@
  ],
  "launcher": {
   "version": "1.0.1",
-  "size": 12761088,
-  "sha256": "7bb66f08e56f6d5d2431bb24b91a68f5dfd1794c92310c34d300da44e5b8238b",
+  "size": 11824640,
+  "sha256": "cda3be7d2849abd4f65044a7065046ba2f89aa6a50f916741a5bfeabf5fc2174",
   "urls": [
    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/launcher/EmpireCraft.exe"
   ]
