@@ -1,0 +1,4591 @@
+{
+ "schema": 2,
+ "sequence": 1798466396,
+ "commit": "6d56a99139b4d48d1d0b9076c4d435ec1d4a0ef8",
+ "minecraft": "1.21.1",
+ "neoforge": "21.1.268",
+ "installer": {
+  "size": 6992416,
+  "sha256": "6e9da1f350ab34b303ebdec2d446389bd176632d84b61f7ba52eb5a80086c8ff",
+  "urls": [
+   "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.268/neoforge-21.1.268-installer.jar"
+  ]
+ },
+ "server": {
+  "name": "EmpireCraft",
+  "address": ""
+ },
+ "news": [
+  {
+   "date": "26.12.2026",
+   "title": "Нові документи",
+   "text": "Укази, вироки, шлюбні грамоти, розписки: 14 паперів, у кожного свій аркуш. Дивіться /t menu, «Папери»."
+  },
+  {
+   "date": "26.12.2026",
+   "title": "Карта держав",
+   "text": "На карті (M) видно кордони, назви та володіння. Кнопка «Чанки» показує кожен шматок землі."
+  },
+  {
+   "date": "26.12.2026",
+   "title": "Швидші чанки",
+   "text": "Сервер створює світ на кількох ядрах: нові землі з'являються швидше."
+  }
+ ],
+ "manual": [],
+ "files": [
+  {
+   "path": "config/aeronauticswinds-client.toml",
+   "size": 344,
+   "sha256": "dd80a68f3de1819f5e56aa4393f62589be15f95ebb8c2ac5724300148d6538b6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/aeronauticswinds-client.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/aeronauticswinds-common.toml",
+   "size": 57790,
+   "sha256": "5bb4a754d8a36e19f20728aa155d456fb865f5767a61a1b2cc0ee7b25fbe88b0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/aeronauticswinds-common.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/farmersrespite-common.toml",
+   "size": 28,
+   "sha256": "4850c04bc13cb62ee81a988b54b526753533c0ab0b7c3ef946cb7498775c8767",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/farmersrespite-common.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/handson_delight.properties",
+   "size": 322,
+   "sha256": "ed849a79ac04293766fbb7d1e6ec33e05b2cb6121aa232634e58a342adbf3d72",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/handson_delight.properties"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/rusticdelight-common.toml",
+   "size": 831,
+   "sha256": "bff4684aa8f646046392cd149437e096402d8b84b1a80734f4f35fda51431dc2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/rusticdelight-common.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/tfc-client.toml",
+   "size": 61,
+   "sha256": "a1674c4de0b917b836416d03467098709923574de19915e83234ca9b3294475d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/tfc-client.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/tfc/common.toml",
+   "size": 295,
+   "sha256": "55f0b932c310c642c3c163e43f86eaa6d28592b349b907e6dc8e009ad1267ed2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/tfc/common.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/tfc_real_world/common.toml",
+   "size": 4380,
+   "sha256": "7129c5396b39fbe119a417cfe8d07638f8afee9f47ea371fa4a24bed5a175b43",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/tfc_real_world/common.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/thirtyyearswar/guns.json5",
+   "size": 451,
+   "sha256": "16ddd5ff29dd05a3854712f63ca794574db0e0614f8b5f82c87a174ac86c9253",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/thirtyyearswar/guns.json5"
+   ],
+   "keep": true
+  },
+  {
+   "path": "kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/en_us/entries/drinks/tea_kitchen.json",
+   "size": 2035,
+   "sha256": "6d54487b739a479014d62cf9d621fae38e4222143f0f0933af50f3e21f94b692",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/en_us/entries/drinks/tea_kitchen.json"
+   ]
+  },
+  {
+   "path": "kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/en_us/entries/metals/thirtyyearswar.json",
+   "size": 1816,
+   "sha256": "fcba7f89379bdb7980636a5052c4165e94ec371f43afa88d273104cff4c314de",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/en_us/entries/metals/thirtyyearswar.json"
+   ]
+  },
+  {
+   "path": "kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/uk_ua/entries/drinks/tea_kitchen.json",
+   "size": 4288,
+   "sha256": "de7baa0effa58697aaa1eea10fd533378f9b7bbcf5dc841a0e6c0020109ab91c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/uk_ua/entries/drinks/tea_kitchen.json"
+   ]
+  },
+  {
+   "path": "kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/uk_ua/entries/metals/thirtyyearswar.json",
+   "size": 3015,
+   "sha256": "bbc40db26ceaa6c2c590e1d5347b02f5d332eec04a899b2c19ab9e3fc36212e8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/uk_ua/entries/metals/thirtyyearswar.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/aeronauticswinds/tags/worldgen/biome/has_wild_cotton.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/aeronauticswinds/tags/worldgen/biome/has_wild_cotton.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/aeronauticswinds/tags/worldgen/biome/not_sea.json",
+   "size": 71,
+   "sha256": "c92073a1aafe2bddfb3af20eaba2042f495ad20b7755a72e380e117fe1796123",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/aeronauticswinds/tags/worldgen/biome/not_sea.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/aeronauticswinds/tags/worldgen/biome/sea.json",
+   "size": 74,
+   "sha256": "424102d45b81c60ec5f73246055186915c676e22d345563492122e36f61addd3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/aeronauticswinds/tags/worldgen/biome/sea.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/aeronauticswinds/tags/worldgen/biome/snowless.json",
+   "size": 132,
+   "sha256": "02b27f87a3f7ce6e219a23e1354c2dd9210430e867ef6f426a018ac9de08646e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/aeronauticswinds/tags/worldgen/biome/snowless.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/antiquelegacy/garmider/weapons/iron_sarissa.json",
+   "size": 84,
+   "sha256": "4fd7d4e0cf11fab87190a37453dbeb2f2ca06693e51fdc4b39d067580bfad722",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/antiquelegacy/garmider/weapons/iron_sarissa.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/antiquelegacy/neoforge/biome_modifier/add_tin_ore.json",
+   "size": 26,
+   "sha256": "45d1aba2f2f185cfb7337f8972f3240fbb1b908ebf140c7d38f50c95a64767a7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/antiquelegacy/neoforge/biome_modifier/add_tin_ore.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/brewinandchewin/recipe/fermenting/dread_nog_from_egg_grog.json",
+   "size": 573,
+   "sha256": "5cc3fdc9ddd6be83e539b5aa8dd5141b84a27077d29f3275c331e4961e7c06ad",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/brewinandchewin/recipe/fermenting/dread_nog_from_egg_grog.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/brewinandchewin/recipe/fermenting/red_rum_from_bloody_mary.json",
+   "size": 614,
+   "sha256": "2e6e31515fab578b214e5e9acbd38367ecc00706400f565c23f3414979fcc6e2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/brewinandchewin/recipe/fermenting/red_rum_from_bloody_mary.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/brewinandchewin/recipe/fermenting/scarlet_cheese_from_milk.json",
+   "size": 541,
+   "sha256": "8293ed41f231f24992d3c35ede2a6c94a049c38a4ced8079077fbcb818590870",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/brewinandchewin/recipe/fermenting/scarlet_cheese_from_milk.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/brewinandchewin/recipe/fermenting/steel_toe_stout_from_strongroot_ale.json",
+   "size": 614,
+   "sha256": "bdf809785a9269f336905493aeb3e8589d9a0d26b840f3a1826d7a089e9b9977",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/brewinandchewin/recipe/fermenting/steel_toe_stout_from_strongroot_ale.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/brewinandchewin/recipe/fermenting/withering_dross_from_salty_folly.json",
+   "size": 593,
+   "sha256": "41d2a8128a1d32652c55e63e8cd896cb0ad04570afe81d285645173e38621d3d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/brewinandchewin/recipe/fermenting/withering_dross_from_salty_folly.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/brewinandchewin/recipe/heating_cask.json",
+   "size": 504,
+   "sha256": "5d66995edf8d910923a8a5ea44bd88a12caf07744f522b3602fefb3346559bd4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/brewinandchewin/recipe/heating_cask.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/c/tags/item/hidden_from_recipe_viewers.json",
+   "size": 23743,
+   "sha256": "c38f5a93348581dffbcb3def4f7220008c4c4c711eb14ec6278aed322a4e4e11",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/c/tags/item/hidden_from_recipe_viewers.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/c/tags/item/tools/knives.json",
+   "size": 173,
+   "sha256": "3ebf108e5c88a2d4f7a08de1c69990f129a32a1f7b0da3e47e3eaeb8b23ff177",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/c/tags/item/tools/knives.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/create/neoforge/biome_modifier/striated_ores_overworld.json",
+   "size": 158,
+   "sha256": "8193673f259eeb78497d7ea40fa99bb660c8d6e6c4e1e8de4de620a8f3bf3ec5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/create/neoforge/biome_modifier/striated_ores_overworld.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/create/neoforge/biome_modifier/zinc_ore.json",
+   "size": 143,
+   "sha256": "e16d6dc40c413c48c1304183f1c35599e1688919a93d7c6f15f4341a70e83bee",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/create/neoforge/biome_modifier/zinc_ore.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_beach_features.json",
+   "size": 184,
+   "sha256": "29cb3397bb3c6d03d0746fc0562d542739bb80e39ed983da15fc4bca2f270737",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/add_beach_features.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_green_maple_tree.json",
+   "size": 153,
+   "sha256": "44272ccf377b0e92a70a41c49f015d915c4a6618d3a40cc9e98ab861d3633892",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/add_green_maple_tree.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_maple_tree_bees.json",
+   "size": 152,
+   "sha256": "a1308f4094974ae8ec4a6069427381cb0d641d311df6aa5260f676a2b505c29f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/add_maple_tree_bees.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_orange_maple_tree.json",
+   "size": 154,
+   "sha256": "76a91341de1df28a6c7e281cde669996cd7dc00b383c6290711ee7b98806a003",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/add_orange_maple_tree.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_prickly_pear.json",
+   "size": 149,
+   "sha256": "b1dd70acffa60cff757b3860f7f9d7cf71d9ccab2da363f198e721ba40adc6ac",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/add_prickly_pear.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_red_maple_tree.json",
+   "size": 151,
+   "sha256": "0537bc333579172e41d2c0d9b66c5a1533cbc68d115adb3664376a17a07410ef",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/add_red_maple_tree.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_thin_ice_patch.json",
+   "size": 161,
+   "sha256": "2aaa9ea551e9d3e4fc512c4c8c389e78fd7d34b18535d7f8898d08ddfabb680c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/add_thin_ice_patch.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_walnut_tree.json",
+   "size": 148,
+   "sha256": "b6bd852d3e80383cd0e15ae56c37354521bf80d891f6986f327ebc4ad1a9de41",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/add_walnut_tree.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_yellow_maple_tree.json",
+   "size": 154,
+   "sha256": "3fc15c0a2e570076a22391c2d3d5a0c4e05b5b175884bb75fba23545ae062428",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/add_yellow_maple_tree.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/spawn_camel.json",
+   "size": 33,
+   "sha256": "19007f531461a3799fe76c9041927bd7773820ef27d62e0d54404dd52c832859",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/spawn_camel.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/spawn_penguin.json",
+   "size": 193,
+   "sha256": "a957ec9688aca35841cd086bf86a943d54d70a005bc24e96f34a4f238e08b096",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/spawn_penguin.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/neoforge/biome_modifier/spawn_squirrel.json",
+   "size": 194,
+   "sha256": "c4a53c5a409b23dda908836fc3ae786d5799c7a52a3563aab5685482efd430f9",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/neoforge/biome_modifier/spawn_squirrel.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/ecologics/worldgen/structure_set/desert_ruins.json",
+   "size": 153,
+   "sha256": "b038e5900cd77484bdecb444f1d7c0c108924918def10b54b575bff785ae3530",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/ecologics/worldgen/structure_set/desert_ruins.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/neoforge/biome_modifier/remove_vanilla_animals.json",
+   "size": 949,
+   "sha256": "0c9bd9484c7d6271e09d32a3aa13b536aaf5cf0cdbb3c144b5931d94eec61eab",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/neoforge/biome_modifier/remove_vanilla_animals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/item/hidden.json",
+   "size": 26740,
+   "sha256": "c229dd5b81cea3a4cbc623b333cacdce677367042751b9b84eb0c582743448db",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/item/hidden.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/all_tfc.json",
+   "size": 3661,
+   "sha256": "bbae9d8cd138e18935eff22c1590fb6c145fe75adc8214d27ab22ba7fd1a2d93",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/all_tfc.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/arid.json",
+   "size": 494,
+   "sha256": "303b5dc4a87a92bd7292577f7aaa0a2d376185f00c682a08535f9ba2489fb646",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/arid.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/cold.json",
+   "size": 1078,
+   "sha256": "ee3942f363032a691713f887807b592f0c57cb8aeb6933c4ad608cb4985f25c9",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/cold.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/cold_ocean.json",
+   "size": 367,
+   "sha256": "8fdc11b4155aed769862e65c26ae70b03ea63e7af19e9705a58fd9cd25decf82",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/cold_ocean.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/deep_ocean.json",
+   "size": 165,
+   "sha256": "ca862cdc37abbeaded51ec2b707cae6a47ef531fc9b25c0e8d879170031405ea",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/deep_ocean.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/land.json",
+   "size": 2122,
+   "sha256": "45195652d1f1158282628dbdae504fef01e7cb290fb1153c380cae758d58b767",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/land.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/mountains.json",
+   "size": 806,
+   "sha256": "87971a76e9af542161e5a42fb46a52532c11549c2c24cad1bfb836214633afd2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/mountains.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/oceanic.json",
+   "size": 968,
+   "sha256": "b10931df4aede470d4775bcca89b2fbdb34a1b1d10c84d802e3514964d50561a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/oceanic.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/river_lake.json",
+   "size": 384,
+   "sha256": "4d940a7fe72d67a1e58c6f689e43dcfa99f60fe381c8d8e400ea16047c9f6d58",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/river_lake.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/shallow_ocean.json",
+   "size": 486,
+   "sha256": "ed40f62adffeceacc86109af1c93071add0057fb5b489435a590584b7ada9cf8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/shallow_ocean.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/shore.json",
+   "size": 389,
+   "sha256": "9aae42ccc93cc81653d9e784091bbb6007394cb607984aaaa8d1642d2ce756c7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/shore.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/temperate.json",
+   "size": 572,
+   "sha256": "4697fec10f994e6dacb9715cd744d12249ecb022d8ac1e612ac16c6761a3dde6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/temperate.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/tropical.json",
+   "size": 786,
+   "sha256": "fea971418f1ea2293c3ed2bd63d0b95bca6a9516daf3f1879cc436e1ee1a36e5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/tropical.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/tags/worldgen/biome/wetland.json",
+   "size": 476,
+   "sha256": "10c8ec3e16077f6bcbd57944b3bb553d1aa377869fbc2c00e2309a52e58cab35",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/wetland.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_kitchen/tags/item/brewing_coffee.json",
+   "size": 125,
+   "sha256": "39e3d42007ba049322672d379b85d8fd955508ac753669f624ee9325c1bca300",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_kitchen/tags/item/brewing_coffee.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_thirtyyearswar/tfc/item_heat/steel_equipment.json",
+   "size": 4340,
+   "sha256": "70b7306fb1266794d6868087685175f4fbcc46a7966e5432635a7516c77e99ef",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_thirtyyearswar/tfc/item_heat/steel_equipment.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/brown_mushroom_colony.json",
+   "size": 198,
+   "sha256": "9e50ccfc1cacd8a8d7a0b84f40bf6d95a48407741017354143e25f04c6977508",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/brown_mushroom_colony.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/red_mushroom_colony.json",
+   "size": 196,
+   "sha256": "52dde8cfba70e941c45aa1b36310ac123912792fbac2bd21bac053657189f23e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/red_mushroom_colony.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_beetroots.json",
+   "size": 191,
+   "sha256": "2637b0a48bc49a468d07fa275207a4391af0480e537443f4715248d55a0390f5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_beetroots.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_cabbages.json",
+   "size": 186,
+   "sha256": "c82ae3880a2ebb7adcff910071ead9810cbaa0f6c243e5f8fdab1e4da86e298d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_cabbages.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_carrots.json",
+   "size": 243,
+   "sha256": "6d97f450340b344c0baf559787dadcb087f3200ef8a92eb14d9ac56fb23b5181",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_carrots.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_onions.json",
+   "size": 242,
+   "sha256": "0e2e6cd21b3579356c18311f6c221ad09b5385b2cdb4c7552279858719a58975",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_onions.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_potatoes.json",
+   "size": 244,
+   "sha256": "90f0742155e1baeaaa7d400dea3b7a85dd1fb52f0cfc80cba1b106cfc1358678",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_potatoes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_rice.json",
+   "size": 184,
+   "sha256": "dce1e70282af3e84afc61df2ae624caaf3869a56ac2356993abe4c56c7903370",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_rice.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_tomatoes.json",
+   "size": 189,
+   "sha256": "3e5321b8ec848f79d9c67e3bbf2e45d1164b6ec1b42d16dbe99c42e45c2fad05",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_tomatoes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/recipe/cutting/tag_dough.json",
+   "size": 253,
+   "sha256": "77fc310bc063b479b9bfa75ee71447fba863ea0a00060472b106f6a51df327bd",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/recipe/cutting/tag_dough.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/tags/item/tools/knives.json",
+   "size": 173,
+   "sha256": "3ebf108e5c88a2d4f7a08de1c69990f129a32a1f7b0da3e47e3eaeb8b23ff177",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/tags/item/tools/knives.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersrespite/recipe/brewing/coffee_from_water.json",
+   "size": 396,
+   "sha256": "80844f175da6778013d2e25228f916fb868a0665188d8e2bb613362250cc6994",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersrespite/recipe/brewing/coffee_from_water.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersrespite/recipe/coffee_cake.json",
+   "size": 512,
+   "sha256": "aa63e92e2995e3cf43563ff6def973a2a8f947684e527fc93ff59474ec93f946",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersrespite/recipe/coffee_cake.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersrespite/recipe/green_tea_cookie.json",
+   "size": 369,
+   "sha256": "c1dcf12b4024f79410736314270946adae1e2274198455cd952477cabcc37311",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersrespite/recipe/green_tea_cookie.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersrespite/tags/worldgen/biome/coffee_biomes.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersrespite/tags/worldgen/biome/coffee_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersrespite/tags/worldgen/biome/tea_biomes.json",
+   "size": 106,
+   "sha256": "4cdf5510de9e71106d414cb4d1524626b73a6267f870a544f384f95734fa0736",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersrespite/tags/worldgen/biome/tea_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/item/empirecraft_hidden.json",
+   "size": 243,
+   "sha256": "87a66532bc14e755cf1c38d5ea8ef1529cc1249d022c79296e1b0859631915d6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/item/empirecraft_hidden.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_apple_trees_dark_forest.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_apple_trees_dark_forest.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_apple_trees_forest.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_apple_trees_forest.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_apple_trees_sparse.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_apple_trees_sparse.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_blueberry_bushes.json",
+   "size": 102,
+   "sha256": "a7e617177848885221bdc7492d21a4ff03211f393006abba25287a0d31854418",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_blueberry_bushes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_fallen_giant_cactus.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_fallen_giant_cactus.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_fancy_apple_trees_jungle.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_fancy_apple_trees_jungle.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_fancy_apple_trees_rare.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_fancy_apple_trees_rare.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_giant_cactus.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_giant_cactus.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_needle_litter.json",
+   "size": 102,
+   "sha256": "a7e617177848885221bdc7492d21a4ff03211f393006abba25287a0d31854418",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_needle_litter.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_orchard_cherry_trees.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_orchard_cherry_trees.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_pebble_clusters.json",
+   "size": 135,
+   "sha256": "74042402f5b541e74362e91672da5126df62fd78c8bdf57012c4da295211d8e0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_pebble_clusters.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_prickly_pear_cactus.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_prickly_pear_cactus.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_salt_deposit.json",
+   "size": 132,
+   "sha256": "2b54670b7631dc293cf5deb70dea70b7c93809aec6231d4454076e051938e20f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_salt_deposit.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_salt_formation.json",
+   "size": 98,
+   "sha256": "6751a0430d2809e9de4a450c74db070bc7f2345252abdbbf099e6e0923258157",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_salt_formation.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_small_cactus.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_small_cactus.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_wild_flax.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_wild_flax.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/tags/worldgen/biome/has_wild_strawberries.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/tags/worldgen/biome/has_wild_strawberries.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/villager_trade/farmer/3/emerald_apple_jam.json",
+   "size": 175,
+   "sha256": "103b6dcbff86048c757dd996e62994ae1f39c382f14415ae4f26e624b884dc02",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/villager_trade/farmer/3/emerald_apple_jam.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/villager_trade/farmer/3/emerald_blueberry_jam.json",
+   "size": 179,
+   "sha256": "d4d92349ff86fa8fe9be492163aa47b728b2b1c709dd470ef54c09330abf73fc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/villager_trade/farmer/3/emerald_blueberry_jam.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/villager_trade/leatherworker/3/emerald_spiked_leather_helmet.json",
+   "size": 205,
+   "sha256": "316fe3a34746a1fc0e1168a21a23e0dab63095ded3f6aed05d6b6ccc229e6244",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/villager_trade/leatherworker/3/emerald_spiked_leather_helmet.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/villager_trade/wandering_trader/emerald_apple_jam.json",
+   "size": 173,
+   "sha256": "2a4bc669984ba6fa7d57ea863a9c23b80bebcf28712f2da608e8d2b07000cce7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/villager_trade/wandering_trader/emerald_apple_jam.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/floraexpansion/villager_trade/wandering_trader/emerald_blueberry_jam.json",
+   "size": 177,
+   "sha256": "0641f7b1a4c7844c5552ed5564a403fa4c003807f88a6262984449ed3c840014",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/floraexpansion/villager_trade/wandering_trader/emerald_blueberry_jam.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/recipe/cooking/melon_jam.json",
+   "size": 555,
+   "sha256": "5a40b6bc7e933990acbd96593cbc44b11f5878635a4d24cf8a8ddb5b37e4d96a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/recipe/cooking/melon_jam.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/apple_biomes.json",
+   "size": 106,
+   "sha256": "46b7e05bc90a0664720840d00cca222702124f7af40094ac35a6b1f0e79306ca",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/apple_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/bayberry_biomes.json",
+   "size": 104,
+   "sha256": "ca3ea2ac467e354a43acc2777f3f16b84c0b5c2ff448b5b2e09a900d08ec69c4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/bayberry_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/blueberry_biomes.json",
+   "size": 102,
+   "sha256": "a7e617177848885221bdc7492d21a4ff03211f393006abba25287a0d31854418",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/blueberry_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/cranberry_biomes.json",
+   "size": 104,
+   "sha256": "bac3941f124b57dfd505694db4407f3bdc215224a8d0d1756e854da13d729836",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/cranberry_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/durian_biomes.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/durian_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/fig_biomes.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/fig_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/hamimelon_biomes.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/hamimelon_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/hawberry_biomes.json",
+   "size": 102,
+   "sha256": "a7e617177848885221bdc7492d21a4ff03211f393006abba25287a0d31854418",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/hawberry_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/kiwi_biomes.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/kiwi_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/lemon_biomes.json",
+   "size": 106,
+   "sha256": "46b7e05bc90a0664720840d00cca222702124f7af40094ac35a6b1f0e79306ca",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/lemon_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/lychee_biomes.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/lychee_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/mango_biomes.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/mango_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/mangosteen_biomes.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/mangosteen_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/orange_biomes.json",
+   "size": 106,
+   "sha256": "46b7e05bc90a0664720840d00cca222702124f7af40094ac35a6b1f0e79306ca",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/orange_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/peach_biomes.json",
+   "size": 106,
+   "sha256": "46b7e05bc90a0664720840d00cca222702124f7af40094ac35a6b1f0e79306ca",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/peach_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/pear_biomes.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/pear_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/persimmon_biomes.json",
+   "size": 102,
+   "sha256": "a7e617177848885221bdc7492d21a4ff03211f393006abba25287a0d31854418",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/persimmon_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/fruitsdelight/tags/worldgen/biome/plants/pineapple_biomes.json",
+   "size": 102,
+   "sha256": "ac102792e6a60076a4f1aa6ec19b1ceede9ca4fc99127989f145a83702d06176",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/fruitsdelight/tags/worldgen/biome/plants/pineapple_biomes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_boxwood_bush.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_boxwood_bush.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_camellia.json",
+   "size": 106,
+   "sha256": "4cdf5510de9e71106d414cb4d1524626b73a6267f870a544f384f95734fa0736",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_camellia.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_commelina.json",
+   "size": 74,
+   "sha256": "43aa5835f6130184f4e3a509feed2647e7bc91e73709533cbc362b103d966e0c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_commelina.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_cypress.json",
+   "size": 101,
+   "sha256": "938b13a639e9cbe6ecab24e8895c408dfc66264cdd570a906d7e25fe3e3841f2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_cypress.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_orange.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_orange.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_pink.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_pink.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_purple.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_purple.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_purpleish.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_purpleish.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_red.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_red.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_white.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_geranium_white.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_green_maple.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_green_maple.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_ivy.json",
+   "size": 106,
+   "sha256": "46b7e05bc90a0664720840d00cca222702124f7af40094ac35a6b1f0e79306ca",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_ivy.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_mulberry.json",
+   "size": 102,
+   "sha256": "a7e617177848885221bdc7492d21a4ff03211f393006abba25287a0d31854418",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_mulberry.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_orange_maple.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_orange_maple.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_quetzal.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_quetzal.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_red_maple.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_red_maple.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/tags/worldgen/biome/has_structure/rotten_trees.json",
+   "size": 74,
+   "sha256": "43aa5835f6130184f4e3a509feed2647e7bc91e73709533cbc362b103d966e0c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/tags/worldgen/biome/has_structure/rotten_trees.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/gardentrails/worldgen/structure_set/rotten_trees.json",
+   "size": 156,
+   "sha256": "7aaadb61ae82ee9653ea6f98eed42b06359ed511be54e7e56142a5b13d7ee7ee",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/gardentrails/worldgen/structure_set/rotten_trees.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/cracked.json",
+   "size": 195,
+   "sha256": "736e962d57c006433e622ff183f177aab76589650259a186f97ba677fc82bbc1",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/cracked.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/cut_in_wedges.json",
+   "size": 824,
+   "sha256": "edc2a3ea45465dd546b749a7ae5aa2067748b94099436333c619c55c9176750b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/cut_in_wedges.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/dissolves.json",
+   "size": 255,
+   "sha256": "a5f22b23d301822cd1fb74b879a27336627ae9d00b8d643a8823569910d321a2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/dissolves.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/grains.json",
+   "size": 605,
+   "sha256": "99827e0cd406eb434bf3494aa054761f4181668ea4d4457e3a3a8194d469824d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/grains.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/not_assembled.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/not_assembled.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/poured.json",
+   "size": 1111,
+   "sha256": "d101eb18ed1e016ebf02737f8d8a13eadf25eb7a0bb5e7f033312967d1484b43",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/poured.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/sliced_straight.json",
+   "size": 126,
+   "sha256": "44d91acd50035e621a90a5031bfea1af56556013bb1ec705b1d1abe6ce0ed4ea",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/sliced_straight.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/strained.json",
+   "size": 75,
+   "sha256": "bd39f12a83b0f7c3888aa4b7283e54c1b30a7f280611959a0b3c991c6bde012a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/strained.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/tossed.json",
+   "size": 303,
+   "sha256": "80818aaa5180ff2cae16df982bf2cc6267ae6516ae44a72ae88b3139e4b2e7be",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/tossed.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/handson_delight/tags/item/workshop.json",
+   "size": 603,
+   "sha256": "d20bd4c085e400aab796ebd18d498c356b7efab297b13afedce4c8362cbb3f44",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/handson_delight/tags/item/workshop.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/abandoned_mineshaft.json",
+   "size": 607,
+   "sha256": "63178a79ed7910d6c509e92b43094648e09182dd2f80754ef5f1135a5d6d17e4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/abandoned_mineshaft.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/buried_treasure.json",
+   "size": 803,
+   "sha256": "68ef8f94ace4b00cf918bd5bc563df0c817d65dd18f50c1f23af79e484e1aaa4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/buried_treasure.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/desert_pyramid.json",
+   "size": 607,
+   "sha256": "63178a79ed7910d6c509e92b43094648e09182dd2f80754ef5f1135a5d6d17e4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/desert_pyramid.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/jungle_temple.json",
+   "size": 606,
+   "sha256": "3b51f923ba9d864ac02eec4e0f5f8702845050836767a0e9166edc23b49a28c5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/jungle_temple.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/pillager_outpost.json",
+   "size": 607,
+   "sha256": "9461003f213d7d520713f1d5bd67a0571443f46490000084fa114c726785b3ab",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/pillager_outpost.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/shipwreck_supply.json",
+   "size": 49,
+   "sha256": "2b2a39695a5154a86390917e8f8c2a37f5464eb3e223f27da871930759dac249",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/shipwreck_supply.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/shipwreck_treasure.json",
+   "size": 803,
+   "sha256": "605760a8ba663574a95b4ce25b983c1c457508986eb76a76d7f723e4d77eb5d0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/shipwreck_treasure.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/simple_dungeon.json",
+   "size": 607,
+   "sha256": "63178a79ed7910d6c509e92b43094648e09182dd2f80754ef5f1135a5d6d17e4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/simple_dungeon.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/stronghold_corridor.json",
+   "size": 606,
+   "sha256": "3b51f923ba9d864ac02eec4e0f5f8702845050836767a0e9166edc23b49a28c5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/stronghold_corridor.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/stronghold_crossing.json",
+   "size": 606,
+   "sha256": "3b51f923ba9d864ac02eec4e0f5f8702845050836767a0e9166edc23b49a28c5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/stronghold_crossing.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/underwater_ruin_big.json",
+   "size": 871,
+   "sha256": "b840ddbf70e659eb5c41110518458192d2bc53e924bd511b071b5d477eb6a03f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/underwater_ruin_big.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/underwater_ruin_small.json",
+   "size": 49,
+   "sha256": "2b2a39695a5154a86390917e8f8c2a37f5464eb3e223f27da871930759dac249",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/underwater_ruin_small.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/village/village_toolsmith.json",
+   "size": 606,
+   "sha256": "3b51f923ba9d864ac02eec4e0f5f8702845050836767a0e9166edc23b49a28c5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/village/village_toolsmith.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/loot_table/inject/chests/woodland_mansion.json",
+   "size": 607,
+   "sha256": "63178a79ed7910d6c509e92b43094648e09182dd2f80754ef5f1135a5d6d17e4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/loot_table/inject/chests/woodland_mansion.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/locks/neoforge/biome_modifier/add_steel_ore.json",
+   "size": 143,
+   "sha256": "cc4e49a6c746fbb368fb3a68f0518d8a6cb9c69a455fc0d7322147be2b88b608",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/neoforge/biome_modifier/add_steel_ore.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/magistuarmoryaddon/weapon_attributes/steel_bar_mace.json",
+   "size": 42,
+   "sha256": "42615e1041059e73431ef5fedadbadb95f4d1b22569c05541229c3adae63d508",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/magistuarmoryaddon/weapon_attributes/steel_bar_mace.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/tags/block/fence_gates.json",
+   "size": 1662,
+   "sha256": "ba37a2ee91a67c634921a54d3266499448181ddbf763679c76b8c9502d9d5404",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/tags/block/fence_gates.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/tags/block/fences.json",
+   "size": 2050,
+   "sha256": "504138533123ed1fbde969b0ca37be9df2c4f4fdb1918360fb88edf95d171b5c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/tags/block/fences.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/tags/block/wall_post_override.json",
+   "size": 9357,
+   "sha256": "b6f61d79cdcb13a5343378c48cea968aef25cbe900d9f64cea865dbef5a7f070",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/tags/block/wall_post_override.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/tags/block/walls.json",
+   "size": 10069,
+   "sha256": "9918defe5035fe32f5dd4c1cb006a05fbe21bfe437d333df604ef15fdb6d3548",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/tags/block/walls.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/tags/fluid/water.json",
+   "size": 100,
+   "sha256": "c15a4bb17689c91f2c2345282f0eea716f03fdb375d6827e5891257a225a7c7a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/tags/fluid/water.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/ancient_cities.json",
+   "size": 154,
+   "sha256": "4fa7806392a13e78969578d1c9f2d6080c5fc78debb8f4655e2af3387f2be6a0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/ancient_cities.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/buried_treasures.json",
+   "size": 283,
+   "sha256": "2737a9c4b444566b1c2b828fda0e9894a030132921943a683cb2fba436959a07",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/buried_treasures.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/desert_pyramids.json",
+   "size": 154,
+   "sha256": "617b5342fbc192b1f896759bfe0b4211701a4dae444edf161fb0cea46e0529cc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/desert_pyramids.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/end_cities.json",
+   "size": 189,
+   "sha256": "4e31593f914c07115fbf29c75367a513f26fd346ed58188c830d80301b3a2871",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/end_cities.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/igloos.json",
+   "size": 154,
+   "sha256": "e6a978f75c37bf15981249f6ebb78e76d39c6c47457d8b9edf1f9f7142fe5ca7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/igloos.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/jungle_temples.json",
+   "size": 154,
+   "sha256": "7f6445650bfc85f0cb8caa5cabac93aab4da14dc2ee3f628f169af3c899610e2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/jungle_temples.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/mineshafts.json",
+   "size": 223,
+   "sha256": "75de8cd0ff7ae384e369dae729f52332778339980114b3ce81eb9338c30e43c1",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/mineshafts.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/nether_complexes.json",
+   "size": 154,
+   "sha256": "73409e31176bffa9a346ec6da14d879007cb806d2236868486117779a42f3c9f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/nether_complexes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/nether_fossils.json",
+   "size": 153,
+   "sha256": "b62115f36cc6ef84c1f76c345d7ade3940445fa2ed28c13b274451e3afdb1453",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/nether_fossils.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/ocean_monuments.json",
+   "size": 188,
+   "sha256": "29a0e0d1305c3f9b016037ddcbd8824652d9c62480a0730326b58cae177b5815",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/ocean_monuments.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/ocean_ruins.json",
+   "size": 154,
+   "sha256": "9f9eebd4325f228bf00d1d81e97e1fffa225c8a5acce1fee19a599237abab181",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/ocean_ruins.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/pillager_outposts.json",
+   "size": 330,
+   "sha256": "3cb02c0a43737d5b55c41364283f714bc5b18453e0f1e050bea069834363aeaf",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/pillager_outposts.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/ruined_portals.json",
+   "size": 155,
+   "sha256": "d08ce167fd201548e24aa774d1f50395589bf30630132b953a8dcf3cb95e978b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/ruined_portals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/shipwrecks.json",
+   "size": 155,
+   "sha256": "3f5ed6bfa15276cbe7849e4626161d0dc5e1689313633e4a25320e0727bf7dd5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/shipwrecks.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/strongholds.json",
+   "size": 226,
+   "sha256": "b4bac0f57917bdbca9b4ed5a0287a36404e40474d929eb4547d9c09d9ef60062",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/strongholds.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/swamp_huts.json",
+   "size": 154,
+   "sha256": "18670b96355d4ea47aed3be163aa85ac49bbcf6ba6c0d4995b15a6f41ab5ae76",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/swamp_huts.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/trail_ruins.json",
+   "size": 154,
+   "sha256": "95462a95808fe80ab7b0fcc5dca6fe4d0a3512c9efc465f38bcdd7152bcf63bb",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/trail_ruins.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/trial_chambers.json",
+   "size": 155,
+   "sha256": "387cafcd1cd4a9d233d48d5fab8e7920d2c0f6029cce6c83c02f5608e0562f36",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/trial_chambers.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/villages.json",
+   "size": 154,
+   "sha256": "078e2f3cae74758e4779de9ce1c069bf37ada348527539a34598e4c36d4bb783",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/villages.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/minecraft/worldgen/structure_set/woodland_mansions.json",
+   "size": 189,
+   "sha256": "2babd1d8a093e2df6ee4ab070e2270681393c4b2fff87525d1eac1c3d5840b82",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/minecraft/worldgen/structure_set/woodland_mansions.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/entity_type/tiger_hostiles.json",
+   "size": 170,
+   "sha256": "cb09ce149f467ff7dfbd9af4145f76c8c215f878fddd3dac4aa5618b682c3351",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/entity_type/tiger_hostiles.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_alligator.json",
+   "size": 104,
+   "sha256": "bac3941f124b57dfd505694db4407f3bdc215224a8d0d1756e854da13d729836",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_alligator.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_anglerfish.json",
+   "size": 77,
+   "sha256": "2ee204daa649ca775f4188dd2710556112d91f017582e594fd83bf5670fddc62",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_anglerfish.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_ant_hill.json",
+   "size": 101,
+   "sha256": "938b13a639e9cbe6ecab24e8895c408dfc66264cdd570a906d7e25fe3e3841f2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_ant_hill.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_bass.json",
+   "size": 106,
+   "sha256": "34b559c537c66e65593faf7fd5ebfaca1223505399182c7d38e81f7cb5a69bb7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_bass.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_bear.json",
+   "size": 102,
+   "sha256": "c18affe99af692f463907305a1ecc35f5f5fa374e4b1d6ca1ebb0111fa8b4304",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_bear.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_black_bear.json",
+   "size": 102,
+   "sha256": "c18affe99af692f463907305a1ecc35f5f5fa374e4b1d6ca1ebb0111fa8b4304",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_black_bear.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_blobfish.json",
+   "size": 77,
+   "sha256": "2ee204daa649ca775f4188dd2710556112d91f017582e594fd83bf5670fddc62",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_blobfish.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_bluejay.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_bluejay.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_boar.json",
+   "size": 106,
+   "sha256": "46b7e05bc90a0664720840d00cca222702124f7af40094ac35a6b1f0e79306ca",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_boar.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_butterfly.json",
+   "size": 132,
+   "sha256": "02b27f87a3f7ce6e219a23e1354c2dd9210430e867ef6f426a018ac9de08646e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_butterfly.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_canary.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_canary.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_capybara.json",
+   "size": 104,
+   "sha256": "ca3ea2ac467e354a43acc2777f3f16b84c0b5c2ff448b5b2e09a900d08ec69c4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_capybara.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_cardinal.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_cardinal.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_catfish.json",
+   "size": 106,
+   "sha256": "34b559c537c66e65593faf7fd5ebfaca1223505399182c7d38e81f7cb5a69bb7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_catfish.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_clam.json",
+   "size": 107,
+   "sha256": "004569a94e7ee14d3b63b8ac2b659087ebf65652ac79f006adc56eb17b716b8d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_clam.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_coral_snake.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_coral_snake.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_crab.json",
+   "size": 107,
+   "sha256": "004569a94e7ee14d3b63b8ac2b659087ebf65652ac79f006adc56eb17b716b8d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_crab.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_deer.json",
+   "size": 102,
+   "sha256": "c18affe99af692f463907305a1ecc35f5f5fa374e4b1d6ca1ebb0111fa8b4304",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_deer.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_desert_scorpion.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_desert_scorpion.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_dragonfly.json",
+   "size": 135,
+   "sha256": "4e901e52c9a69bf0139cb28926103b964d91c477e4c57a55ebab56885e97fb7a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_dragonfly.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_duck.json",
+   "size": 106,
+   "sha256": "a31683cf6d07ed1ec9267a4bb280da3364bbd98988f94bcda3ef6438eb9bb62d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_duck.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_elephant.json",
+   "size": 101,
+   "sha256": "938b13a639e9cbe6ecab24e8895c408dfc66264cdd570a906d7e25fe3e3841f2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_elephant.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_finch.json",
+   "size": 102,
+   "sha256": "8bba2eb1193abc6af2e2f075cf2bde622cef19b48eb7cc9a55253ba9ed262a08",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_finch.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_firefly.json",
+   "size": 106,
+   "sha256": "46b7e05bc90a0664720840d00cca222702124f7af40094ac35a6b1f0e79306ca",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_firefly.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_giant_isopod.json",
+   "size": 112,
+   "sha256": "82e3c05e07e48aee669c8fab19d2cb496c1c1dbe53cdb49ae1896abc1d551910",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_giant_isopod.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_giraffe.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_giraffe.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_great_white_shark.json",
+   "size": 112,
+   "sha256": "82e3c05e07e48aee669c8fab19d2cb496c1c1dbe53cdb49ae1896abc1d551910",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_great_white_shark.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_hedgehog.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_hedgehog.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_hippo.json",
+   "size": 104,
+   "sha256": "ca3ea2ac467e354a43acc2777f3f16b84c0b5c2ff448b5b2e09a900d08ec69c4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_hippo.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_jellyfish.json",
+   "size": 74,
+   "sha256": "424102d45b81c60ec5f73246055186915c676e22d345563492122e36f61addd3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_jellyfish.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_jungle_scorpion.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_jungle_scorpion.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_komodo_dragon.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_komodo_dragon.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_lion.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_lion.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_lizard.json",
+   "size": 101,
+   "sha256": "95c924e747e5f7cfaab1706a46973aaae0631fd818bd429cdcd1a9cc33b27453",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_lizard.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_mammoth.json",
+   "size": 71,
+   "sha256": "a6d6ffad52aafb3f469707d20bebc73606f0a4a8e2a768f79373fdc028ba0bfc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_mammoth.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_mole.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_mole.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_ostrich.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_ostrich.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_piranha.json",
+   "size": 107,
+   "sha256": "04abd26f0053f40e585c11c9c72c14fe7f9c137ea3a2aef5913f9f18617fa5d8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_piranha.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_rat.json",
+   "size": 106,
+   "sha256": "46b7e05bc90a0664720840d00cca222702124f7af40094ac35a6b1f0e79306ca",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_rat.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_rattlesnake.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_rattlesnake.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_ray.json",
+   "size": 112,
+   "sha256": "b1fc0cf26d472accc23775715de75b54de036745bab3abb467da2835ecf8a154",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_ray.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_rhino.json",
+   "size": 101,
+   "sha256": "95c924e747e5f7cfaab1706a46973aaae0631fd818bd429cdcd1a9cc33b27453",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_rhino.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_robin.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_robin.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_snail.json",
+   "size": 135,
+   "sha256": "e42039abd02c0697e76dd29bc9cf2a5a1f7eece84157461fa47436ed07fcf439",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_snail.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_snake.json",
+   "size": 132,
+   "sha256": "02b27f87a3f7ce6e219a23e1354c2dd9210430e867ef6f426a018ac9de08646e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_snake.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_sparrow.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_sparrow.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_starfish.json",
+   "size": 107,
+   "sha256": "004569a94e7ee14d3b63b8ac2b659087ebf65652ac79f006adc56eb17b716b8d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_starfish.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_tiger.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_tiger.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_tortoise.json",
+   "size": 101,
+   "sha256": "938b13a639e9cbe6ecab24e8895c408dfc66264cdd570a906d7e25fe3e3841f2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_tortoise.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_turkey.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_turkey.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_vulture.json",
+   "size": 102,
+   "sha256": "45f82a3b7f809ddfb0752844bdbd3557288b3081c78f84d69907440b45f60770",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_vulture.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_whale.json",
+   "size": 77,
+   "sha256": "2ee204daa649ca775f4188dd2710556112d91f017582e594fd83bf5670fddc62",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_whale.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/naturalist/tags/worldgen/biome/has_zebra.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/naturalist/tags/worldgen/biome/has_zebra.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json",
+   "size": 2073,
+   "sha256": "8a0a55d1f8bbc9eeb0e4759b8b748c111461fc329c6d35a068ea5f9975aca74d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/rusticdelight/tags/item/coffee_ingredients.json",
+   "size": 124,
+   "sha256": "e510d76e0a04ecf0ab8eca16067bf7c35664969a731eff8e4ea10109acda748b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/rusticdelight/tags/item/coffee_ingredients.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/rusticdelight/tags/worldgen/biome/has_bell_pepper_block_patch.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/rusticdelight/tags/worldgen/biome/has_bell_pepper_block_patch.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/rusticdelight/tags/worldgen/biome/has_wild_bell_peppers.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/rusticdelight/tags/worldgen/biome/has_wild_bell_peppers.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/rusticdelight/tags/worldgen/biome/has_wild_coffee.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/rusticdelight/tags/worldgen/biome/has_wild_coffee.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/rusticdelight/tags/worldgen/biome/has_wild_cotton.json",
+   "size": 106,
+   "sha256": "46b7e05bc90a0664720840d00cca222702124f7af40094ac35a6b1f0e79306ca",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/rusticdelight/tags/worldgen/biome/has_wild_cotton.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_barbed.json",
+   "size": 213,
+   "sha256": "ae78d523705cb92ca1d14b45ae8702b76a98234704195b79ad4e67a9feae2c14",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_barbed.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_dead_sea_star.json",
+   "size": 147,
+   "sha256": "b67dade6eac50eaae75ce7e91422718647262358fa09eb798ca150cb9749ab9f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_dead_sea_star.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_dead_sea_urchin.json",
+   "size": 149,
+   "sha256": "c15d89f25290a98b3f813e50984b56f9d58d8782d567e344ed282701161fce10",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_dead_sea_urchin.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_dragon_reeds_mangrove_swamp.json",
+   "size": 169,
+   "sha256": "38bd1dbb13a1504fe003af125eb2de8116324f54baadfc8853a5bfe7d0e4f036",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_dragon_reeds_mangrove_swamp.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_dragon_reeds_river.json",
+   "size": 160,
+   "sha256": "ee17cccf1d539b5a7c9e9f80753305af0d20f121edc261e67f2661d43ef5d9d3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_dragon_reeds_river.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_dragon_reeds_swamp.json",
+   "size": 160,
+   "sha256": "91e75f46eb1ac770880605dd9e4e9ee1ccbe7f323c67781942ed439e057cb8b2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_dragon_reeds_swamp.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_flies.json",
+   "size": 33,
+   "sha256": "19007f531461a3799fe76c9041927bd7773820ef27d62e0d54404dd52c832859",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_flies.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_flukeshroom.json",
+   "size": 215,
+   "sha256": "15220f917f88d3ef31ffe7cf0e1e5fe09bfe9546ed8cafa184a3cb82fd1d0be6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_flukeshroom.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_item_in_a_bottle_beach.json",
+   "size": 168,
+   "sha256": "6a86657955bd962bd236d6c38816a650a379459fff2837a32c239c389b2f6f5c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_item_in_a_bottle_beach.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_item_in_a_bottle_ocean.json",
+   "size": 170,
+   "sha256": "24f2364e7ed8656ac49e157f951ac8aacff10b7df2dff0ceefc64eecb15dbade",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_item_in_a_bottle_ocean.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_reefstone.json",
+   "size": 165,
+   "sha256": "b924ffbdf2ce3c63279152abaa7e4ccee7ab4ff2d4b1293b2001621ce1512ac0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_reefstone.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_seal.json",
+   "size": 209,
+   "sha256": "3d9eae19cf23001408335a128e444b144ce904c058e8ecb365ebb6b4039ea4c9",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_seal.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_spider_crab.json",
+   "size": 216,
+   "sha256": "ad1e913e774bcc4ff36d9444d95040a71a177329b622edb1dbbe752d4a5c49ab",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_spider_crab.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_windswept_grass.json",
+   "size": 167,
+   "sha256": "d0df476b48172e6fddfbd790286d57ed912b20a9e67f84e732dd12caea696e03",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_windswept_grass.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/add_zombified_flower.json",
+   "size": 33,
+   "sha256": "19007f531461a3799fe76c9041927bd7773820ef27d62e0d54404dd52c832859",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/add_zombified_flower.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/neoforge/biome_modifier/stranded_spawns.json",
+   "size": 161,
+   "sha256": "b15e1148141d13afef5c41636d6c805232cb3d980aaea9420530fdb3b39c13f5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/neoforge/biome_modifier/stranded_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/block/spawns_flies_on_break.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/block/spawns_flies_on_break.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/entity_type/spawns_flies.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/entity_type/spawns_flies.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/entity_type/spawns_many_flies.json",
+   "size": 42,
+   "sha256": "da190105bc91c8d1370b26d87d4f0cb2ec06a05355fdcd05590b56766c908589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/entity_type/spawns_many_flies.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/deep_warm_island_generates.json",
+   "size": 107,
+   "sha256": "9a1e324c3f100152e5da0ccf5b6de90f05549b554c2a154c1c1fd35c8cf0b818",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/deep_warm_island_generates.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/dodo_island_generates.json",
+   "size": 77,
+   "sha256": "2ee204daa649ca775f4188dd2710556112d91f017582e594fd83bf5670fddc62",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/dodo_island_generates.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/has_flies.json",
+   "size": 135,
+   "sha256": "390fe0656cb3b67025fa634e7c8a4d09bb83df0edab97f9e1ffd29356cfefe1b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/has_flies.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/is_cold_ocean.json",
+   "size": 77,
+   "sha256": "f23bead6ad539259f7c6ed900efdffbb65b154b32c38cea61b54dd198071090e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/is_cold_ocean.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/is_island.json",
+   "size": 107,
+   "sha256": "004569a94e7ee14d3b63b8ac2b659087ebf65652ac79f006adc56eb17b716b8d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/is_island.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/is_lukewarm_ocean.json",
+   "size": 80,
+   "sha256": "578bbe99379c7799f4fc858dd2ae0909b3872c7d9df464f9aa60df1b0606640a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/is_lukewarm_ocean.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/is_saltwater.json",
+   "size": 101,
+   "sha256": "fddc10a1b66d3daeaec4165c04bf8f62af497d3581c03300f763a50e7dfcb9a0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/is_saltwater.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/is_warm_ocean.json",
+   "size": 80,
+   "sha256": "578bbe99379c7799f4fc858dd2ae0909b3872c7d9df464f9aa60df1b0606640a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/is_warm_ocean.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/lighter_inland_water.json",
+   "size": 106,
+   "sha256": "34b559c537c66e65593faf7fd5ebfaca1223505399182c7d38e81f7cb5a69bb7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/lighter_inland_water.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/angler_fish_spawns.json",
+   "size": 109,
+   "sha256": "f19aa0b57498e4e489879228d4868657802deaa45829af51a71437a4a0897375",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/angler_fish_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/barracuda_spawns.json",
+   "size": 107,
+   "sha256": "9a1e324c3f100152e5da0ccf5b6de90f05549b554c2a154c1c1fd35c8cf0b818",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/barracuda_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/bluefish_spawns.json",
+   "size": 112,
+   "sha256": "b1fc0cf26d472accc23775715de75b54de036745bab3abb467da2835ecf8a154",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/bluefish_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/clam_spawns.json",
+   "size": 107,
+   "sha256": "004569a94e7ee14d3b63b8ac2b659087ebf65652ac79f006adc56eb17b716b8d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/clam_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/coastal_crab_spawns.json",
+   "size": 107,
+   "sha256": "004569a94e7ee14d3b63b8ac2b659087ebf65652ac79f006adc56eb17b716b8d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/coastal_crab_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/giant_clam_spawns.json",
+   "size": 110,
+   "sha256": "b77f0d81381ba21796c60c071f685afc9b3722fb516fb97e90607aaaa9dc0770",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/giant_clam_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/hamster_frequently_spawns.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/hamster_frequently_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/hamster_spawns.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/hamster_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/herring_spawns.json",
+   "size": 112,
+   "sha256": "b1fc0cf26d472accc23775715de75b54de036745bab3abb467da2835ecf8a154",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/herring_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/octopus_spawns.json",
+   "size": 112,
+   "sha256": "b1fc0cf26d472accc23775715de75b54de036745bab3abb467da2835ecf8a154",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/octopus_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/sea_cow_spawns.json",
+   "size": 110,
+   "sha256": "b77f0d81381ba21796c60c071f685afc9b3722fb516fb97e90607aaaa9dc0770",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/sea_cow_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/sea_star_generates.json",
+   "size": 80,
+   "sha256": "578bbe99379c7799f4fc858dd2ae0909b3872c7d9df464f9aa60df1b0606640a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/sea_star_generates.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/sea_urchin_generates.json",
+   "size": 80,
+   "sha256": "578bbe99379c7799f4fc858dd2ae0909b3872c7d9df464f9aa60df1b0606640a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/sea_urchin_generates.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/seahorse_spawns.json",
+   "size": 110,
+   "sha256": "b77f0d81381ba21796c60c071f685afc9b3722fb516fb97e90607aaaa9dc0770",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/seahorse_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/snail_spawns.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/snail_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/sunfish_spawns.json",
+   "size": 77,
+   "sha256": "2ee204daa649ca775f4188dd2710556112d91f017582e594fd83bf5670fddc62",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/sunfish_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/mob_spawns/tuna_spawns.json",
+   "size": 77,
+   "sha256": "2ee204daa649ca775f4188dd2710556112d91f017582e594fd83bf5670fddc62",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/mob_spawns/tuna_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/small_anthill_generates.json",
+   "size": 102,
+   "sha256": "5e800620c5491c573d563bf178b8715625a2ff380e798c47ab056f8230a6764a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/small_anthill_generates.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/variant_spawns/base_cold_spawns.json",
+   "size": 71,
+   "sha256": "a6d6ffad52aafb3f469707d20bebc73606f0a4a8e2a768f79373fdc028ba0bfc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/variant_spawns/base_cold_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/variant_spawns/base_warm_spawns.json",
+   "size": 101,
+   "sha256": "938b13a639e9cbe6ecab24e8895c408dfc66264cdd570a906d7e25fe3e3841f2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/variant_spawns/base_warm_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/variant_spawns/coastal_crab_cold_spawns.json",
+   "size": 104,
+   "sha256": "711259d90dd42ae20cf8aaecf103c10995d7b692c05f01199c1518100a7c230b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/variant_spawns/coastal_crab_cold_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/variant_spawns/coastal_crab_lukewarm_spawns.json",
+   "size": 107,
+   "sha256": "004569a94e7ee14d3b63b8ac2b659087ebf65652ac79f006adc56eb17b716b8d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/variant_spawns/coastal_crab_lukewarm_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/variant_spawns/colorful_seahorses_spawn.json",
+   "size": 110,
+   "sha256": "b77f0d81381ba21796c60c071f685afc9b3722fb516fb97e90607aaaa9dc0770",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/variant_spawns/colorful_seahorses_spawn.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/variant_spawns/sea_life_deco_base_spawns.json",
+   "size": 74,
+   "sha256": "424102d45b81c60ec5f73246055186915c676e22d345563492122e36f61addd3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/variant_spawns/sea_life_deco_base_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/tags/worldgen/biome/variant_spawns/seal_cold_spawns.json",
+   "size": 77,
+   "sha256": "f23bead6ad539259f7c6ed900efdffbb65b154b32c38cea61b54dd198071090e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/tags/worldgen/biome/variant_spawns/seal_cold_spawns.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/worldgen/structure_set/ant_mount.json",
+   "size": 154,
+   "sha256": "dcd0222415bbfce7db95957e62c5e3edfb05be3da10918dd1ffd589c70cd9c7c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/worldgen/structure_set/ant_mount.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/worldgen/structure_set/cold_island.json",
+   "size": 260,
+   "sha256": "4d96c2a766a4d3491c58d42004e9c96d97e7ed1f52d6a67f37b984ccaa333247",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/worldgen/structure_set/cold_island.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/worldgen/structure_set/dodo_island.json",
+   "size": 237,
+   "sha256": "a0928a70b0e2f7b764c0204b1cd4c3392f03767d857578799d50c974e56821e7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/worldgen/structure_set/dodo_island.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/worldgen/structure_set/octopolis.json",
+   "size": 155,
+   "sha256": "b27e74ad2d0085b5f57280352103c1b17a1d8e8e598a2a73d852cf2e9831576a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/worldgen/structure_set/octopolis.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/worldgen/structure_set/sandy_island.json",
+   "size": 260,
+   "sha256": "4d96c2a766a4d3491c58d42004e9c96d97e7ed1f52d6a67f37b984ccaa333247",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/worldgen/structure_set/sandy_island.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/worldgen/structure_set/tide_pool.json",
+   "size": 261,
+   "sha256": "dac6fa105892dac503d615a3b98505f7d85b0914eb0827b07a93527b14446c38",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/worldgen/structure_set/tide_pool.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/worldgen/structure_set/tropical_island.json",
+   "size": 260,
+   "sha256": "4d96c2a766a4d3491c58d42004e9c96d97e7ed1f52d6a67f37b984ccaa333247",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/worldgen/structure_set/tropical_island.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/spawn/worldgen/structure_set/volcanic_island.json",
+   "size": 261,
+   "sha256": "dac6fa105892dac503d615a3b98505f7d85b0914eb0827b07a93527b14446c38",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/spawn/worldgen/structure_set/volcanic_island.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_black_dye_from_charcoal.json",
+   "size": 115,
+   "sha256": "b73e30bc86f5a8995e2af01558c4c29b324472468b5a9564d2a7b777c069abd5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_black_dye_from_charcoal.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_black_dye_from_coal.json",
+   "size": 111,
+   "sha256": "d583d5925cba794a1c674cbd96826630f6047f0c845357793afe874ff0542aff",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_black_dye_from_coal.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_black_dye_from_ink_sac.json",
+   "size": 114,
+   "sha256": "dce205c37251d7b374051ce06521d5a6c488264aad4a5e4a976ad27e3654dccd",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_black_dye_from_ink_sac.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_black_dye_from_wither_rose.json",
+   "size": 118,
+   "sha256": "4a09c0b74f071dd6a103ec12a3f5cce27869e5ecad86f6b717d6c4a759f2b093",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_black_dye_from_wither_rose.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_blaze_powder_from_blaze_rod.json",
+   "size": 119,
+   "sha256": "4acf1981d5da282aa6ebef52d3658be0bed88d081f9ac6d7ba53442b73fae892",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_blaze_powder_from_blaze_rod.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_blue_dye_from_cornflower.json",
+   "size": 116,
+   "sha256": "a920f6521112aba836cabf6e0804d24b7ee9183ba593bf2e343406607667f81a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_blue_dye_from_cornflower.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_blue_dye_from_lapis_lazuli.json",
+   "size": 118,
+   "sha256": "4d8a4177db175eb57b335818f3fbfb55db4f56308fab7845bc12d28868d49858",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_blue_dye_from_lapis_lazuli.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_bone_meal_from_bone.json",
+   "size": 111,
+   "sha256": "a66ed39e42c2be41f5b22858af730889bc94d83777755d6bda2d7293c42b30c6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_bone_meal_from_bone.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_brown_dye_from_apple_core.json",
+   "size": 122,
+   "sha256": "d6013aaabb00397e100a1d340d3af758d9ac2f8647fdeab0472ae3f0128e7946",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_brown_dye_from_apple_core.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_brown_dye_from_cherry_pit.json",
+   "size": 122,
+   "sha256": "24298adb8dc0b4cb81ca398d029a3c1d574887e40140024a6736e98c673ecb5b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_brown_dye_from_cherry_pit.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_brown_dye_from_cocoa_beans.json",
+   "size": 118,
+   "sha256": "669a4b7bbb18dce14966b3693b4903efb8c5c773543e535a69ce8499fc6863ec",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_brown_dye_from_cocoa_beans.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_cyan_dye_from_pitcher_plant.json",
+   "size": 119,
+   "sha256": "06add406cd7c5bdd45f90b0461702033026fa646206da3a2fbaa14079a88904e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_cyan_dye_from_pitcher_plant.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_gravel_from_cobbled_deepslate.json",
+   "size": 121,
+   "sha256": "e74429972683d0ccfebd41a46da8e437084d09f619230e0a796450501da7ae9a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_gravel_from_cobbled_deepslate.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_gravel_from_cobblestone.json",
+   "size": 115,
+   "sha256": "1cae15591268d1a58b2bf12fc69f674dffdc31e76496bdfce9d3a4344ecbef5d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_gravel_from_cobblestone.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_green_dye_from_cactus.json",
+   "size": 113,
+   "sha256": "859402f42505113fc5e55584dffc554a64976ea612dc4a5877c5bc543048ce37",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_green_dye_from_cactus.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_green_dye_from_cactus_slice.json",
+   "size": 124,
+   "sha256": "a5e1e9190a01e21bce9d53a5e660747bc5ef01f6fc9a50d13e38d9e4ad9be144",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_green_dye_from_cactus_slice.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_green_dye_from_small_cactus.json",
+   "size": 124,
+   "sha256": "14315f21a3044bda548a3c0696848a97fb1eb5efd9bfccb8d9bf9dd949055c3b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_green_dye_from_small_cactus.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_light_blue_dye_from_blue_orchid.json",
+   "size": 123,
+   "sha256": "fe04d8911eafd911e3e2dd007371edc2478821bd0f55c3d9bc65de0cef8a265a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_light_blue_dye_from_blue_orchid.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_light_blue_dye_from_flax_flower.json",
+   "size": 128,
+   "sha256": "24989e61668ed55d9ea1384aa2a4ecc13e1e9e0847deb3da1332e55d4118c0bd",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_light_blue_dye_from_flax_flower.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_light_gray_dye_from_azure_bluet.json",
+   "size": 123,
+   "sha256": "eda776dcc9a7566e7d846a11a4e2837a3a0a23df9fcc71aa0293c6d15637fbfd",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_light_gray_dye_from_azure_bluet.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_light_gray_dye_from_oxeye_daisy.json",
+   "size": 123,
+   "sha256": "6e87c9b6a832e33fbaf6f14f2f4d565b7be7cae338709fc92ca798663239e114",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_light_gray_dye_from_oxeye_daisy.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_light_gray_dye_from_white_tulip.json",
+   "size": 123,
+   "sha256": "91c55cc332e80f2272cc21838c0be332dba83e3e652b883c5ea90f8ba6070f2c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_light_gray_dye_from_white_tulip.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_lime_dye_from_sea_pickle.json",
+   "size": 116,
+   "sha256": "63e5eca436017c0a98ece25a3991b0e514db8d597f7a10f92c48f4818735a492",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_lime_dye_from_sea_pickle.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_magenta_dye_from_allium.json",
+   "size": 115,
+   "sha256": "b7eee23d4896bda87cda4b027fe9f764a37cb055ebd6cf71d00bff9c9da6742c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_magenta_dye_from_allium.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_magenta_dye_from_lilac.json",
+   "size": 114,
+   "sha256": "b6ca2d6e5929f968bd1d208e7933bf4edf91cb6fecb0ad2b7031039fd731d3fb",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_magenta_dye_from_lilac.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_orange_dye_from_orange_tulip.json",
+   "size": 120,
+   "sha256": "8088bcfc3c12fa8c55e69dfcd9bdb406a598ed2d68e484edc5f01dd1ead98829",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_orange_dye_from_orange_tulip.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_orange_dye_from_torchflower.json",
+   "size": 119,
+   "sha256": "6d3b4240f71a1efe19c4a745afc243781492cd583a04763ebbefd81e0e1271d9",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_orange_dye_from_torchflower.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_pink_dye_from_giant_cactus_shoot.json",
+   "size": 129,
+   "sha256": "b8d0894fba50c40723afdde417af9f9f13c2ec4eec16ca6db873a2df87c26f3b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_pink_dye_from_giant_cactus_shoot.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_pink_dye_from_peony.json",
+   "size": 111,
+   "sha256": "9059eada2dcf0a0cfd1b7c19224dadeb6960aaae2b986ed8ce8021e36042cd2b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_pink_dye_from_peony.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_pink_dye_from_pink_petals.json",
+   "size": 117,
+   "sha256": "15d5b6a62b9b2dd349eea6e2959ce9b3fbfdfa7658200b67467d1f749e1d8a5f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_pink_dye_from_pink_petals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_pink_dye_from_pink_tulip.json",
+   "size": 116,
+   "sha256": "d54221ba99a697f622d65784a5c226210ffaade044318069c21cc85cca8523b2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_pink_dye_from_pink_tulip.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_pink_dye_from_prickly_pear.json",
+   "size": 123,
+   "sha256": "bd9e5d7ef324d02596fa2dc3a01c3850f563f57447c280cbfd1ddcbcd1dd776f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_pink_dye_from_prickly_pear.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_purple_dye_from_blueberries.json",
+   "size": 124,
+   "sha256": "d81a148bad9b1c89d5679b9e2b22c7beef170dd423a21ff2dbde48a66cc1e916",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_purple_dye_from_blueberries.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_raw_salt_from_chiseled_salt.json",
+   "size": 129,
+   "sha256": "ddcee1061f65739009603476fda6f9da9b9166e04f549e2f28d071211f7d13f9",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_raw_salt_from_chiseled_salt.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_raw_salt_from_crystalline_salt.json",
+   "size": 132,
+   "sha256": "c9d62d0a61dad429eb1f2ff63f3b4bf2ba1ac7a6037cdc93dd268d98b300c058",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_raw_salt_from_crystalline_salt.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_raw_salt_from_cut_salt.json",
+   "size": 124,
+   "sha256": "8c4bfc7bbbf62b7b52ba665808b52dc9776dce5d84e4b79b5b55fa2f5cc8fec0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_raw_salt_from_cut_salt.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_raw_salt_from_salt_spike.json",
+   "size": 126,
+   "sha256": "2a091eb3d0bea6e20c1801a2fe525a9392c7ab11bcdc836e0346dcbc2cf279d2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_raw_salt_from_salt_spike.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_raw_salt_from_smooth_salt.json",
+   "size": 127,
+   "sha256": "088ba3c8a0544ba083eef9545cff4d89dc94c77274b8fb5932672095113759d1",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_raw_salt_from_smooth_salt.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_red_dye_from_beetroot.json",
+   "size": 113,
+   "sha256": "faba21aec0b1cdb92101b14849df2ffbb4715cd521757811dabf500dc0becc49",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_red_dye_from_beetroot.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_red_dye_from_cherries.json",
+   "size": 118,
+   "sha256": "930d7d5bfb76bef1f1416433fe7da5a604924ba30e0017da171af7b9a5527db4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_red_dye_from_cherries.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_red_dye_from_poppy.json",
+   "size": 110,
+   "sha256": "dbcdcea2091a510dd9a3012aa8d2b2212261661c8785c1862240f4d4ba7beb9d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_red_dye_from_poppy.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_red_dye_from_red_tulip.json",
+   "size": 114,
+   "sha256": "6b1e9b9533f19bfc6ae27dd9054ef34ef86c4cd306dded061820843fc2786ecf",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_red_dye_from_red_tulip.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_red_dye_from_rose_bush.json",
+   "size": 114,
+   "sha256": "a20ab50532c06f9141feb3be18da8cb7c193ef554cfbfbb97ed3291d63620739",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_red_dye_from_rose_bush.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_red_dye_from_strawberry.json",
+   "size": 120,
+   "sha256": "c0a8f145c32c6add4e701a7562e1b1cf82c2d9fed2bcc6a048cb474bcdeee2a2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_red_dye_from_strawberry.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_red_dye_from_sweet_berries.json",
+   "size": 118,
+   "sha256": "d2a5620ccfc05b41011852747ec01187a1f2b0929b895379f2bdc9bc711d7fbc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_red_dye_from_sweet_berries.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_red_sand_from_red_sandstone.json",
+   "size": 119,
+   "sha256": "e6446d5a54dc58944915f6b28a50f9a136e6bcfa9976768c730697c2683253a7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_red_sand_from_red_sandstone.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_sand_from_gravel.json",
+   "size": 108,
+   "sha256": "ff8e5088dae9d152c89409e64e2590caa6c627437fd2628f258107d660bda306",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_sand_from_gravel.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_sand_from_sandstone.json",
+   "size": 111,
+   "sha256": "839a7162b9917afe2bd80e98c6a8c2187e9ffc9a530c774da0ba38874e65166e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_sand_from_sandstone.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_spruce_nuts_from_spruce_cone.json",
+   "size": 130,
+   "sha256": "cbe241f66b348da0f4d9a67c5583e8a550643c718421282043683a2194d98c1e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_spruce_nuts_from_spruce_cone.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_sugar_from_sugar_cane.json",
+   "size": 113,
+   "sha256": "278104786d719d253acb310251f4f73fb2612fd67b0a31718fe6c6c307079579",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_sugar_from_sugar_cane.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_white_dye_from_bone_meal.json",
+   "size": 116,
+   "sha256": "c0e47ea9c0b7f49ca820fd69e6aa45ee579c4475b4a96ad32fca01b86c594e00",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_white_dye_from_bone_meal.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_white_dye_from_lily_of_the_valley.json",
+   "size": 125,
+   "sha256": "447e5aeed0f5eee6f35bf74480f33e193b3df952c81e232f3d0592f9be027199",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_white_dye_from_lily_of_the_valley.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_yellow_dye_from_dandelion.json",
+   "size": 117,
+   "sha256": "2440de06f6e46af5fdef08d03dff6b6537b44127a782d50852d74b5ffc51aec3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_yellow_dye_from_dandelion.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/recipe/quern/flora_yellow_dye_from_sunflower.json",
+   "size": 117,
+   "sha256": "75aac46243fce9f17003cf0d773376dbe98c62f1fe653210f4d4e212be377619",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_yellow_dye_from_sunflower.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/item/deals_piercing_damage.json",
+   "size": 385,
+   "sha256": "1ad7b06e411e5a76df0838602193ebb753442fea92ba85b1579bfd0514a5c354",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/item/deals_piercing_damage.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/item/deals_slashing_damage.json",
+   "size": 135,
+   "sha256": "1a3a6a8c86855171db5b12ec7a6750347f2b0c9fc736fd216ebb055e67c82b61",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/item/deals_slashing_damage.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/vinery/tags/worldgen/biome/spawns_cherry_tree.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/vinery/tags/worldgen/biome/spawns_cherry_tree.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/vinery/tags/worldgen/biome/spawns_grape.json",
+   "size": 76,
+   "sha256": "cb143bd431f1bb1ed7ddcf83f1efd92d7dd4ee0496172c2c462a51c0ea786ea7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/vinery/tags/worldgen/biome/spawns_grape.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/vinery/tags/worldgen/biome/spawns_jungle_grape.json",
+   "size": 75,
+   "sha256": "f5864c330999fcea2348e32affcaffd78b4e9d2bfc38902e79ce787c20683f18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/vinery/tags/worldgen/biome/spawns_jungle_grape.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/vinery/tags/worldgen/biome/spawns_savanna_grape.json",
+   "size": 71,
+   "sha256": "6f3a741d8ff881cc538df652da2652606f533321a5c19799a77012f78171c4b5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/vinery/tags/worldgen/biome/spawns_savanna_grape.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/vinery/tags/worldgen/biome/spawns_taiga_grape.json",
+   "size": 71,
+   "sha256": "a6d6ffad52aafb3f469707d20bebc73606f0a4a8e2a768f79373fdc028ba0bfc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/vinery/tags/worldgen/biome/spawns_taiga_grape.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/weaversparadise/neoforge/biome_modifier/chroma_flower_feature_biome_modifier.json",
+   "size": 27,
+   "sha256": "3515660c22758434071fb9e43614fb551d932883582c79aa58746e9bfed446e4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/weaversparadise/neoforge/biome_modifier/chroma_flower_feature_biome_modifier.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/weaversparadise/neoforge/biome_modifier/chromatic_bloom_feature_biome_modifier.json",
+   "size": 27,
+   "sha256": "3515660c22758434071fb9e43614fb551d932883582c79aa58746e9bfed446e4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/weaversparadise/neoforge/biome_modifier/chromatic_bloom_feature_biome_modifier.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/weaversparadise/neoforge/biome_modifier/starbloom_feature_biome_modifier.json",
+   "size": 27,
+   "sha256": "3515660c22758434071fb9e43614fb551d932883582c79aa58746e9bfed446e4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/weaversparadise/neoforge/biome_modifier/starbloom_feature_biome_modifier.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/weaversparadise/neoforge/biome_modifier/witchroot_feature_biome_modifier.json",
+   "size": 27,
+   "sha256": "3515660c22758434071fb9e43614fb551d932883582c79aa58746e9bfed446e4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/weaversparadise/neoforge/biome_modifier/witchroot_feature_biome_modifier.json"
+   ]
+  },
+  {
+   "path": "kubejs/server_scripts/zzzzzzzzzzzz_thirtyyearswar.js",
+   "size": 26256,
+   "sha256": "206158f95a199a1d725f6f2c6cd8ed3e376bcd386e333d3f71aaf346c67c4924",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzz_thirtyyearswar.js"
+   ]
+  },
+  {
+   "path": "kubejs/server_scripts/zzzzzzzzzzzzz_empirecraft_kitchen.js",
+   "size": 3523,
+   "sha256": "8691220e5457e27184b4136b81a57dbf38fedc110be1e5c2c7171805711f2f98",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzzz_empirecraft_kitchen.js"
+   ]
+  },
+  {
+   "path": "kubejs/server_scripts/zzzzzzzzzzzzzzz_empirecraft_content_cuts.js",
+   "size": 9284,
+   "sha256": "cd3fe14c6cba5175fb8843c1bb5ae8d1aefa2b246a568f7dd2cd50b03f81c6bb",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzzzzz_empirecraft_content_cuts.js"
+   ]
+  },
+  {
+   "path": "kubejs/server_scripts/zzzzzzzzzzzzzzzz_empirecraft_medical.js",
+   "size": 339,
+   "sha256": "bb0ff0f67cb5834602318e48944349ec2ac775ee8e22282db736d9d2388db8cf",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzzzzzz_empirecraft_medical.js"
+   ]
+  },
+  {
+   "path": "kubejs/server_scripts/zzzzzzzzzzzzzzzzzz_empirecraft_age_cuts.js",
+   "size": 3891,
+   "sha256": "6249c202aed724ede1b1c6720c712d92c4839ae4b7bc676c3168525d01af0410",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzzzzzzzz_empirecraft_age_cuts.js"
+   ]
+  },
+  {
+   "path": "mods/AI-Improvements-1.21-0.5.3.jar",
+   "size": 28984,
+   "sha256": "795618769ff1ac782750be9e8faaf3e3d212f1687c3baab98c1282a98a63a41e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/AI-Improvements-1.21-0.5.3.jar"
+   ]
+  },
+  {
+   "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+   "size": 122050,
+   "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
+   ]
+  },
+  {
+   "path": "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+   "size": 1575453,
+   "sha256": "31e2d091ea404b0a888f42e8abe0e7dcba26dac5a2f08d4c73cbc9ed4626a9dd",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+   "size": 18382,
+   "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Clumps-neoforge-1.21.1-19.0.0.1.jar"
+   ]
+  },
+  {
+   "path": "mods/Contact-neoforge-1.21.1-1.2.3.jar",
+   "size": 636082,
+   "sha256": "2a595782f70d01be34e3939b24ba94b0d5c8bf0a052f36e53db798b612697841",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Contact-neoforge-1.21.1-1.2.3.jar"
+   ]
+  },
+  {
+   "path": "mods/DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.2.jar",
+   "size": 432992,
+   "sha256": "b45af6e2cc1e1d6e78a4ef4a89d256d067c4f3711ce9153e048a2acd2db59dac",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.2.jar"
+   ]
+  },
+  {
+   "path": "mods/DragNs_Livestock_Overhaul-1.21.1-4.0.1.jar",
+   "size": 7018499,
+   "sha256": "1d6cb55eb9bd300f3f37abfcdf0f5dff6cd74feb5afed266a6c0cdf8a65e328e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/DragNs_Livestock_Overhaul-1.21.1-4.0.1.jar"
+   ]
+  },
+  {
+   "path": "mods/DumplingsDelightRewrapped-1.21.1-1.4.1.jar",
+   "size": 323537,
+   "sha256": "a377ad9735a6a975afe0ce20c04f514bbd55daf307bbdbd4616203987f2baf84",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/DumplingsDelightRewrapped-1.21.1-1.4.1.jar"
+   ]
+  },
+  {
+   "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+   "size": 3160257,
+   "sha256": "007bb0451b5fa19219dd0a1b9c36758123aeeca15dcfe88d01b0ac1b81046155",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/FarmersDelight-1.21.1-1.3.4.jar"
+   ]
+  },
+  {
+   "path": "mods/FastFurnace-1.21.1-9.0.1.jar",
+   "size": 4623,
+   "sha256": "4a8743c5d870aa9885d65e20d728c76fec894e01e81d1b49ef0f4459a67f0eea",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/FastFurnace-1.21.1-9.0.1.jar"
+   ]
+  },
+  {
+   "path": "mods/FastSuite-1.21.1-6.0.7.jar",
+   "size": 28192,
+   "sha256": "cf4be0fb960654527d971b6848087c29cbef5fbe849ec9945a5259f75a72c354",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/FastSuite-1.21.1-6.0.7.jar"
+   ]
+  },
+  {
+   "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+   "size": 368896,
+   "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+   "size": 726853,
+   "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Jade-1.21.1-NeoForge-15.10.6.jar"
+   ]
+  },
+  {
+   "path": "mods/Patchouli-1.21.1-93-NEOFORGE.jar",
+   "size": 646777,
+   "sha256": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Patchouli-1.21.1-93-NEOFORGE.jar"
+   ]
+  },
+  {
+   "path": "mods/Placebo-1.21.1-9.9.4.jar",
+   "size": 326063,
+   "sha256": "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Placebo-1.21.1-9.9.4.jar"
+   ]
+  },
+  {
+   "path": "mods/Quick-Skin-NeoForge-1.21.1-5.0.2.jar",
+   "size": 6170718,
+   "sha256": "382174dff844279538894db61b178595a0883a7630feaad0ecc8d3bd9580048b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Quick-Skin-NeoForge-1.21.1-5.0.2.jar"
+   ]
+  },
+  {
+   "path": "mods/SellingBin-mc1.21.1-v1.1.1-neoforge.jar",
+   "size": 1166983,
+   "sha256": "35a3d6398d5990bc440cf8586dac89aab10bc16cb2779aed2730428ca994e23a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/SellingBin-mc1.21.1-v1.1.1-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/TFC-Real-World-NeoForge-1.21.1-4.2.3.jar",
+   "size": 3022444,
+   "sha256": "70517d1241e10d07f0a63b91b208ea2daa7d9919ea1d109b88349c440ce7ea7b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/TFC-Real-World-NeoForge-1.21.1-4.2.3.jar"
+   ]
+  },
+  {
+   "path": "mods/TFC-items-1.21.1-neoforge-1.2.1.jar",
+   "size": 1086659,
+   "sha256": "a6f24df3ce40c5e1d22c3d08b3a421cab4137a1618619842dc91b32d45fed357",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/TFC-items-1.21.1-neoforge-1.2.1.jar"
+   ]
+  },
+  {
+   "path": "mods/TFCAstikorCarts-1.21.x-1.2.4.jar",
+   "size": 717655,
+   "sha256": "692ead4bc518a142c288c9709ce4cdb49a42c0bc62ffdd65a9ea8a343e97bcfc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/TFCAstikorCarts-1.21.x-1.2.4.jar"
+   ]
+  },
+  {
+   "path": "mods/TFCHotOrNot-1.21.1-1.2.jar",
+   "size": 461852,
+   "sha256": "3144bbb79252fe46b13c95551082afd396797fb1cb823d53e68ac8c3f3e4ccbd",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/TFCHotOrNot-1.21.1-1.2.jar"
+   ]
+  },
+  {
+   "path": "mods/TFCRegistryAPI-1.21.x-1.2.jar",
+   "size": 91559,
+   "sha256": "c546be1e27e78786a1c0b8749a41765824aab8fdd79ed31fcf01690e6335ada8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/TFCRegistryAPI-1.21.x-1.2.jar"
+   ]
+  },
+  {
+   "path": "mods/TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
+   "size": 65126173,
+   "sha256": "00e1deef9580cf84648f77b57b676633f99b50aaa24eda6c859a2c5bd283f8d2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar"
+   ]
+  },
+  {
+   "path": "mods/TreeChop-1.21.1-neoforge-0.19.3.jar",
+   "size": 517750,
+   "sha256": "2a5ec9cca187b4a031e9dd7e5eec8d0872f7d2bc355d88bda633021fa7eb71b0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/TreeChop-1.21.1-neoforge-0.19.3.jar"
+   ]
+  },
+  {
+   "path": "mods/accurate_hitboxes-neoforge-2.1.1.jar",
+   "size": 51029,
+   "sha256": "a995c6a1bcc76d6689944a690f5ae5865ec80e87e9e02c9d5cabca41c3726e7c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/accurate_hitboxes-neoforge-2.1.1.jar"
+   ]
+  },
+  {
+   "path": "mods/alternate_current-mc1.21-1.9.0.jar",
+   "size": 50425,
+   "sha256": "d23731fcb31cf561544fd7a97b0076b3abb42a0ece0631f86de9a1425fe046f5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/alternate_current-mc1.21-1.9.0.jar"
+   ]
+  },
+  {
+   "path": "mods/anvilrepairing-neoforge-1.21.1-21.1.1.jar",
+   "size": 20344,
+   "sha256": "7341196cc4df2f00f3deac2c5d307b01b35d731557df29fc22179a07559cd14c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/anvilrepairing-neoforge-1.21.1-21.1.1.jar"
+   ]
+  },
+  {
+   "path": "mods/architectury-13.0.12-neoforge.jar",
+   "size": 584731,
+   "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/architectury-13.0.12-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/astikorcartsredux-1.2.4.jar",
+   "size": 576717,
+   "sha256": "eb03ea0c246df3d465e7a7634e283c80489df91399075191f815f1b954a5e3fe",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/astikorcartsredux-1.2.4.jar"
+   ]
+  },
+  {
+   "path": "mods/athena-neoforge-1.21.1-4.0.6.jar",
+   "size": 99944,
+   "sha256": "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/athena-neoforge-1.21.1-4.0.6.jar"
+   ]
+  },
+  {
+   "path": "mods/axiomata-neoforge-0.1.0-beta.10+1.21.1.jar",
+   "size": 922378,
+   "sha256": "31578d8985fc6d07834cdb748f66a749cb5b2665f2730dbe98dbac01665eea9c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/axiomata-neoforge-0.1.0-beta.10%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/betsyross-3.1.1+mc.1.21.1-neoforge.jar",
+   "size": 198584,
+   "sha256": "395d3909c439f8c154a2a06d7ab23d5bb22a0871a55679f591c5acd3fb8358be",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/betsyross-3.1.1%2Bmc.1.21.1-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/better-advanced-tooltips-2101.1.0-build.5.jar",
+   "size": 37653,
+   "sha256": "0f76d46f2f18eb67e67c7974170d7b27deb66473396461c8dc50d6949de1449b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/better-advanced-tooltips-2101.1.0-build.5.jar"
+   ]
+  },
+  {
+   "path": "mods/blockandboard-neoforge-1.21.1-0.6.1.jar",
+   "size": 2875131,
+   "sha256": "8211c74005c8e927a199e1335777bd1a6b361d877e4fd4c550044ab0fd1f9d58",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/blockandboard-neoforge-1.21.1-0.6.1.jar"
+   ]
+  },
+  {
+   "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+   "size": 328813,
+   "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
+   ]
+  },
+  {
+   "path": "mods/chatplus-neoforge-2.10.0-empirecraft.2.jar",
+   "size": 27014054,
+   "sha256": "05e9ba8ce3ab12d02028c5cd7c6646cceb74683d91e4ed13dd6325077822aa55",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/chatplus-neoforge-2.10.0-empirecraft.2.jar"
+   ]
+  },
+  {
+   "path": "mods/chineseweapons-neoforge-1.21.1-1.2.2.2-empirecraft.6.jar",
+   "size": 1992499,
+   "sha256": "733717cdae1c419caba5309fcc7c76779d20acc1883560870fa8768e6f74767b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/chineseweapons-neoforge-1.21.1-1.2.2.2-empirecraft.6.jar"
+   ]
+  },
+  {
+   "path": "mods/citadel-2.7.1-1.21.1.jar",
+   "size": 3033076,
+   "sha256": "a2d4c5dd17375090467db9f66d2aae41e17cb0b324902534580078bd23944925",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/citadel-2.7.1-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/client_audit-2.1.5.jar",
+   "size": 372278,
+   "sha256": "bb0ff3b22cef21a92d0e0b909feaeae45ebee4fcbda447e8369f786c4fa93337",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/client_audit-2.1.5.jar"
+   ]
+  },
+  {
+   "path": "mods/cloth-config-15.0.140-neoforge.jar",
+   "size": 1163890,
+   "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/cloth-config-15.0.140-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/combatlog-2.8.7-neoforge-1.21.1.jar",
+   "size": 77413,
+   "sha256": "e6d57c6e938b33a4317df9ee06cf0d4a8c60e43bbff310d2c75885f6bf6ee52d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/combatlog-2.8.7-neoforge-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/coolrain-1.1.0-1.21.1-neoforge-empirecraft.1.jar",
+   "size": 3127510,
+   "sha256": "152f60cde5a27d2149d5c25fa1ae73bbf7b87bb99498deb74ce5abbb37502070",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/coolrain-1.1.0-1.21.1-neoforge-empirecraft.1.jar"
+   ]
+  },
+  {
+   "path": "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar",
+   "size": 1805121,
+   "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/coroutil-neoforge-1.21.0-1.3.8.jar",
+   "size": 63981,
+   "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/coroutil-neoforge-1.21.0-1.3.8.jar"
+   ]
+  },
+  {
+   "path": "mods/corpse-neoforge-1.21.1-1.1.22.jar",
+   "size": 256780,
+   "sha256": "3733d86452b9ac572e924c2946e15e6b7052cc8fc990911f1c79b36ac3651b9f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/corpse-neoforge-1.21.1-1.1.22.jar"
+   ]
+  },
+  {
+   "path": "mods/create-1.21.1-6.0.10.jar",
+   "size": 19123028,
+   "sha256": "3e419d62ef0ea19986b07471460d1440d7c89368a0d469e547f9318784665fdf",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/create-1.21.1-6.0.10.jar"
+   ]
+  },
+  {
+   "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+   "size": 33133981,
+   "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/create-aeronautics-bundled-1.21.1-1.3.3.jar"
+   ]
+  },
+  {
+   "path": "mods/create-drafting-posters-1.21.1-1.5.0.jar",
+   "size": 149674,
+   "sha256": "c7a90fb4087295285f55ef0010bfbab2a48b10e6970a7ade21f81f820f598220",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/create-drafting-posters-1.21.1-1.5.0.jar"
+   ]
+  },
+  {
+   "path": "mods/create_aeronautics_impact-1.10.0.jar",
+   "size": 254922,
+   "sha256": "eff0a7d6ac963e749ddeb520ecfc224a7686c4b003e61d0fda5abe5c65e04d3b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/create_aeronautics_impact-1.10.0.jar"
+   ]
+  },
+  {
+   "path": "mods/create_atmospherics-2.1.0.jar",
+   "size": 14681956,
+   "sha256": "ed5b869358f95a955c1e1ebe2a1c87131ec60644897b4211bae16a3a09912382",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/create_atmospherics-2.1.0.jar"
+   ]
+  },
+  {
+   "path": "mods/createbigcannons-5.11.7+mc.1.21.1.jar",
+   "size": 3430712,
+   "sha256": "1781f7537d5c52c2293ad56ef5047ba28cca2f4ed55f2d323deb9216cefa86d4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/createbigcannons-5.11.7%2Bmc.1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+   "size": 411934,
+   "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/curios-neoforge-9.6.1%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/dawn-of-time-extra-additions-neoforge-1.21.1-1.0.4.jar",
+   "size": 8440169,
+   "sha256": "2014328d10993462c78e0dbdb93f01c1f310437e668ef8bd75ab355fbefb6c2c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/dawn-of-time-extra-additions-neoforge-1.21.1-1.0.4.jar"
+   ]
+  },
+  {
+   "path": "mods/dawnoftimebuilder-neoforge-1.21.1-1.6.8.jar",
+   "size": 3384023,
+   "sha256": "3bdbc8cff283e4ff722b92d13cda14dcf5ec8b59cd507b5cb6ff5c7a28157325",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/dawnoftimebuilder-neoforge-1.21.1-1.6.8.jar"
+   ]
+  },
+  {
+   "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.21.jar",
+   "size": 1421902,
+   "sha256": "495a6a2b10e75dbd880d97997aa247e7914b7c41b3772e49899616cb8d088d22",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/diegesis-neoforge-1.21.1-1.0.0-beta.21.jar"
+   ]
+  },
+  {
+   "path": "mods/downedstate-neoforge-1.21.1-1.0.0.jar",
+   "size": 705831,
+   "sha256": "8c2e8b771a1ac12b9e8e6cf01da8c637d1031a3a2753389ad584dbca71370c3f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/downedstate-neoforge-1.21.1-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+   "size": 220193,
+   "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-aim-1.0.0.jar",
+   "size": 2621,
+   "sha256": "024c9e9a6c7048e3f786b76d6ac5e88ee2df2b36f7027906548ffc123633f951",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-aim-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-armor-1.3.12.jar",
+   "size": 81798,
+   "sha256": "be5f718781afbceef05cb0ada78fef6a93133e56f36c5b728173c32940201d09",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armor-1.3.12.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-armory-1.3.3.jar",
+   "size": 93905,
+   "sha256": "7ed9a431b5d99497436c5225afc92c3abe6d916db4daf078385818c3a4a83e68",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-1.3.3.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-atlas-2.4.0-neoforge.jar",
+   "size": 573797,
+   "sha256": "102cc6e069c4dfc879f067ce9bdeb950bfde50379972d8ac156bbe03463e1589",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.4.0-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-casting-1.4.1.jar",
+   "size": 134060,
+   "sha256": "7b26367e7f1a326a2d3b05874d140cc4fc47a518e0f3e36c39feb7b459bcd4d4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-casting-1.4.1.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-chinese-1.1.2.jar",
+   "size": 17249,
+   "sha256": "f2ce46f99403b0ecf013b569df8661368d4051177f336c934fbd4155053b04a1",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-chinese-1.1.2.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-client-debug-1.1.0.jar",
+   "size": 26454,
+   "sha256": "14e0bacc33ff14b720c7071d6a6c5fed553a67f59b8ab9b138525fdc00a493af",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-client-debug-1.1.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-coins-1.0.0.jar",
+   "size": 14430,
+   "sha256": "626dfb34682d96e2e91ee07a2a51e06cc5158cf75f51de8b706843d14f17ee2b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-coins-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-content-policy-1.2.7.jar",
+   "size": 108745,
+   "sha256": "ded80f012c37806da93ac51d801d7a6c23e9c74b88d4570ee5454459691de216",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-policy-1.2.7.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-content-trim-1.1.0.jar",
+   "size": 14200,
+   "sha256": "2037c183a4d2b8a2eb04e61a86809742b862b7ef914dd8a59855398801be4e33",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-trim-1.1.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-corpse-armor-1.1.0.jar",
+   "size": 2607,
+   "sha256": "1046e0b3be4e2d16a6249a964a18ef4812d23c40c9189568725c11d19c30041c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-corpse-armor-1.1.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-diplomacy-2.5.1.jar",
+   "size": 2566440,
+   "sha256": "97e3cdfaddafc3fde31df561ea25f5ebded1cc976a06afdba892efeb11bba8b3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-diplomacy-2.5.1.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-drinks-1.0.0.jar",
+   "size": 3595,
+   "sha256": "8040081db4f622d073fdbfa706de6e1ee1c3161b9fe71fc99bba8d8a625db1d2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-drinks-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-fauna-1.0.0.jar",
+   "size": 5609,
+   "sha256": "09b15ecf20d61a9b52ef933db81d2c7970f83d9446fe452b0ec4e98843188e92",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-fauna-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-feudal-1.3.3.jar",
+   "size": 425581,
+   "sha256": "cc61207725dc2658b363d4a10cd65bc1b6654f7e86f7e50683946540637a2bd6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-feudal-1.3.3.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-flags-1.0.0.jar",
+   "size": 9216,
+   "sha256": "479f1510bad2dec95834f16ea5e6c2c62a99cfc4f6e68bb1c8494cc577555dae",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-flags-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-flora-rules-1.0.4.jar",
+   "size": 6696,
+   "sha256": "d62874519ac5a65e6fcd9789c7a370a8a9917d9af70046892985535415162953",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-flora-rules-1.0.4.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-forging-1.2.5.jar",
+   "size": 59567,
+   "sha256": "4f43cd71aba5325939ca7695d900553f69b094527538a5fc8168e8b62c49cbc3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-forging-1.2.5.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-handbook-1.0.9-neoforge.jar",
+   "size": 754062,
+   "sha256": "12859cb9411f84938e4e3c17440db8a578e9f9376f5687d08a350b8ed88f3583",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-handbook-1.0.9-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-home-1.21.1-1.2.1.jar",
+   "size": 1962830,
+   "sha256": "bef7917fd53336801338a0f4404061547ec4d9ed41d5075e0ac3434d1660d6eb",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-home-1.21.1-1.2.1.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-immersive-crafts-1.1.1.jar",
+   "size": 10077,
+   "sha256": "28498cf25f6a7d23d6d0183974e84ef3951d57102a55379ee83c736546d8b11d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-immersive-crafts-1.1.1.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-interactions-1.4.0.jar",
+   "size": 35319,
+   "sha256": "f320b16e4b8ec6a09b27935de2071b4e83d316ac50ed914643c82043116f4b60",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-interactions-1.4.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-kitchen-1.2.0.jar",
+   "size": 3768,
+   "sha256": "aa0464f3a48c19041bb448c04c833449925c9f18e7b38591d46e2c8594635270",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-kitchen-1.2.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-locks-1.0.2.jar",
+   "size": 16476,
+   "sha256": "a26da573da29c60f4e45521251a885c60b7dc2be546d9a9a0360f28c69d5b2a6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-locks-1.0.2.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-medical-1.0.0.jar",
+   "size": 17504,
+   "sha256": "15c6f01862a1ecb7d35eaa86735d43ea6317a5e5aa56265d8ac5b339bcc046dc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-medical-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-menu-art-1.12.0.jar",
+   "size": 1626676,
+   "sha256": "ba0bea1b7ca09588cc890a0464cbbe38dfdd70b84321bb104a150c07ecb15103",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-menu-art-1.12.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-no-end-1.1.3.jar",
+   "size": 177844,
+   "sha256": "79f9b61e0bc9b5a2377bdd9146194338fedfd914731aadc1099ab41335b39ae6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-no-end-1.1.3.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-ore-retrogen-1.1.0.jar",
+   "size": 17977,
+   "sha256": "9598d063897794760960df3abe5d75e7007ae3570f3a38e4348b082e88cb0984",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-ore-retrogen-1.1.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-pack-fixes-1.21.1-1.3.6.jar",
+   "size": 1978558,
+   "sha256": "ac412725c228ba40ef19331d921c75042e19230fbe79035bb728cee30dd63e44",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-pack-fixes-1.21.1-1.3.6.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-perelom-1.21.1-1.6.0.jar",
+   "size": 348849,
+   "sha256": "0068b0fcccd9f2be7d5718da80efbbc3f7105031a5cfb2cdfba54b60bad0aa54",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-potato-1.0.0.jar",
+   "size": 14819,
+   "sha256": "988acd61288ba5075344ca1d225322219c76b853ebdd90d5b0a2783714a54663",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-potato-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-provenance-1.1.0.jar",
+   "size": 7772,
+   "sha256": "88e894de818a04aa277d96b98cfc6405bb47f3ebb74a64ace2ff7371c21f6edf",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-provenance-1.1.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-siegeworks-0.1.0-beta.11.4-empirecraft.2.jar",
+   "size": 95321,
+   "sha256": "bc3f76bd03ce9db5d0d6709a8f90ac29a407e94936f8a9accdff919d299607e6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-siegeworks-0.1.0-beta.11.4-empirecraft.2.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-stamina-1.4.12.jar",
+   "size": 499754,
+   "sha256": "33c7e8fbb982e6d34ee2a13348a83ab443c77d8ad9c704be79f324ca1b940175",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-stamina-1.4.12.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-survival-1.3.3.jar",
+   "size": 605299,
+   "sha256": "571405f7126945e61b00c581b0be8052eaa8d82527e7ee627225774a9d4011c3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.3.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-tfc-1.1.5.jar",
+   "size": 104273,
+   "sha256": "4f9c9eb8f5fd4bb4d743d88be0e7ee25ad3b0afee5efd394532c78f63b1c6106",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-1.1.5.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-town-menus-3.0.0.jar",
+   "size": 47005,
+   "sha256": "ca23a937b01a21522709d5f88087855935c0e24a63974efbcb60e7a34fcbc940",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-town-menus-3.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-towns-1.15.0.jar",
+   "size": 206759,
+   "sha256": "b9517101fb5b2dbc34aef2348785ff605f335421444a6d38e2519c7473226c3f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-towns-1.15.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-townymap-1.16.0-neoforge.jar",
+   "size": 329250,
+   "sha256": "85bf36fb620b2fa7faeb0afe082055d34ff7d711c91b99c108a74395732db094",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-townymap-1.16.0-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-weavers-1.2.2.jar",
+   "size": 36887,
+   "sha256": "35e2787723eff61b7d4d687b0bd3ebaf248eeb90a5c957ac5671cd3aea54dea8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-weavers-1.2.2.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-wildlife-1.3.0.jar",
+   "size": 244324,
+   "sha256": "7564c2bcbe54a66e1c2ddf64d2c298e241a83a05e4f32538275a31a05fd9ee8c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-workshop-1.0.0.jar",
+   "size": 19797,
+   "sha256": "267a3e3eca93f80c349e03f75f6e9d1a4c15bedd27c8992f5ee4f9c162752461",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-workshop-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-world-rules-1.0.2.jar",
+   "size": 22827,
+   "sha256": "55047efe6282ae415096126d4fdaa510f48eeacc639cee4fde53979b89ee1713",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-world-rules-1.0.2.jar"
+   ]
+  },
+  {
+   "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+   "size": 1524256,
+   "sha256": "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/epic-knights-1.21.1-neoforge-10.17.jar",
+   "size": 2818926,
+   "sha256": "4ee72a5d58f926f0d34a0c6add8a011b27e3a150f45da3212feeb0c02fcab09b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epic-knights-1.21.1-neoforge-10.17.jar"
+   ]
+  },
+  {
+   "path": "mods/epic-knights-addon-1.21.1-neoforge-2.5.jar",
+   "size": 2190328,
+   "sha256": "4795a2dc46c6275d8b75cc34895458fcc311f8092295abfe073870269ccfa8fc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epic-knights-addon-1.21.1-neoforge-2.5.jar"
+   ]
+  },
+  {
+   "path": "mods/epic-knights-antique-legacy-1.21.1-neoforge-1.14.jar",
+   "size": 5418161,
+   "sha256": "60d6ae3d6ac1b191799aa8a09b6c9cc85d3259b6ff6ee20e35cc6b927b859a8a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epic-knights-antique-legacy-1.21.1-neoforge-1.14.jar"
+   ]
+  },
+  {
+   "path": "mods/epic-knights-dark-ages-1.21.1-neoforge-1.6.jar",
+   "size": 1120588,
+   "sha256": "4a53d77d788ec47acefc3d9aa8f9c00cbb2579355d5ad1d85c0f1b22d9124472",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epic-knights-dark-ages-1.21.1-neoforge-1.6.jar"
+   ]
+  },
+  {
+   "path": "mods/epic-knights-slavic-armory-1.21.1-neoforge-2.4.jar",
+   "size": 997399,
+   "sha256": "c86463b311eb809d4294c66d398276158dd7188d97f661247a6885ca88506d0e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epic-knights-slavic-armory-1.21.1-neoforge-2.4.jar"
+   ]
+  },
+  {
+   "path": "mods/epic-knights-thirty-years-war-1.21.1-neoforge-1.3.jar",
+   "size": 608213,
+   "sha256": "26cc092aeb71861ee9e8e9870f47e04c0af99d1ea17f0ec38be4e5ac71d08dd5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epic-knights-thirty-years-war-1.21.1-neoforge-1.3.jar"
+   ]
+  },
+  {
+   "path": "mods/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.1.jar",
+   "size": 1849841,
+   "sha256": "f7e411710172ef8eb103c0205e085193cbb563d9ff19810121e07734c1bdd908",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.1.jar"
+   ]
+  },
+  {
+   "path": "mods/epicknights_open_helms-1.0.0-neoforge.jar",
+   "size": 1860024,
+   "sha256": "fff1c406c85ac0ce00db61c2bae14ba29e9993c8688e26605a5b71c696772d9b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epicknights_open_helms-1.0.0-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/etched-5.1.0.jar",
+   "size": 628299,
+   "sha256": "be4fa9704e3621acd55e738d7dd4d9bb229c13d4b82482044f8c3cba58e1f516",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/etched-5.1.0.jar"
+   ]
+  },
+  {
+   "path": "mods/fancytabsections-6.2.1-NEOFORGE-1.21.1.jar",
+   "size": 89474,
+   "sha256": "efd2484970f83a5cdc20365fc5e0a1ac7b779b8734b108519a9dec3a5f3193b2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fancytabsections-6.2.1-NEOFORGE-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/farmersrespite-1.21.1-3.0.1.jar",
+   "size": 673201,
+   "sha256": "12d80f652a2983d8324aa3afe0d35af63afd4db40a2004e924570e71ea3097ee",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/farmersrespite-1.21.1-3.0.1.jar"
+   ]
+  },
+  {
+   "path": "mods/ferritecore-7.0.3-neoforge.jar",
+   "size": 121559,
+   "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ferritecore-7.0.3-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/fieldguide-1.27.2+1.21.1-neoforge.jar",
+   "size": 1343943,
+   "sha256": "72a8ad4f641f800ce98d912ebef933f479a70eee685cab7ad6b604cd2b49cdc0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fieldguide-1.27.2%2B1.21.1-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/floraexpansion-0.5-neoforge-mc1.21.1.jar",
+   "size": 2827955,
+   "sha256": "78504425f7d8fb54f3f50be1b9b30641c6b8107816c4efad28b1f269769186c1",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/floraexpansion-0.5-neoforge-mc1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/foxrallsvisors-1.0.6.jar",
+   "size": 3591382,
+   "sha256": "85cadde3c08423596ea58d5202be7f518c5c6b8db36ee07aaa0ed9d3c8b41d58",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/foxrallsvisors-1.0.6.jar"
+   ]
+  },
+  {
+   "path": "mods/fruitsdelight-1.2.14+2.jar",
+   "size": 1928222,
+   "sha256": "985c36dc95e6a7f650d55a7ff74a03ab614ca92863cc6764510e8e3656071c6c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fruitsdelight-1.2.14%2B2.jar"
+   ]
+  },
+  {
+   "path": "mods/fusion-1.3.16-neoforge-mc1.21.1.jar",
+   "size": 947335,
+   "sha256": "29920a6838f4f942947d208349480d7f5737f9fac6411c6eac5f3e824a438048",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fusion-1.3.16-neoforge-mc1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+   "size": 2392720,
+   "sha256": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/gardentrails-neoforge-1.21.1-0.2.4-empirecraft.8.jar",
+   "size": 877138,
+   "sha256": "61b61baa05d4657be096446ec06066a5c6180716958ee628eba6d929cbcf27c7",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/gardentrails-neoforge-1.21.1-0.2.4-empirecraft.8.jar"
+   ]
+  },
+  {
+   "path": "mods/garmider-neoforge-1.21.1-0.1.0.jar",
+   "size": 1377928,
+   "sha256": "ca6b2383b5f4aed1ca84d26ea9e5832434e53357b30ee9e47ea719f3d4ce8e6f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/garmider-neoforge-1.21.1-0.1.0.jar"
+   ]
+  },
+  {
+   "path": "mods/garmider-throwing-neoforge-1.21.1-0.5.0.jar",
+   "size": 25482,
+   "sha256": "956f85eb4d91796da1eb962c5d98f53da7fcbca888b7f8164c5872cb3aabb1b3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/garmider-throwing-neoforge-1.21.1-0.5.0.jar"
+   ]
+  },
+  {
+   "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+   "size": 639024,
+   "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/geckolib-neoforge-1.21.1-4.9.6.jar"
+   ]
+  },
+  {
+   "path": "mods/hamzabus_ottoman_mod-1.0.5-neoforge-1.21.1.jar",
+   "size": 6491594,
+   "sha256": "5718c8ce7d98699d55e1451dad0964ab69539195fdefdab2b692d21d48205d4b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/hamzabus_ottoman_mod-1.0.5-neoforge-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/handcrafted-neoforge-1.21.1-4.0.3.jar",
+   "size": 7132842,
+   "sha256": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/handcrafted-neoforge-1.21.1-4.0.3.jar"
+   ]
+  },
+  {
+   "path": "mods/handson_delight-neoforge-1.21.1-1.8.0.jar",
+   "size": 2105685,
+   "sha256": "a227090996bc8f15cfbf4b2865fba43c4d62061949e9f41b72d46450d8e05143",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/handson_delight-neoforge-1.21.1-1.8.0.jar"
+   ]
+  },
+  {
+   "path": "mods/highseas-0.2.2.jar",
+   "size": 52088,
+   "sha256": "81c084703bae5347021e96044de16fa010c16d5f6c2f5df92ad33b4b38ca7663",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/highseas-0.2.2.jar"
+   ]
+  },
+  {
+   "path": "mods/ihearttfc-1.21.1-1.1.3.jar",
+   "size": 104152,
+   "sha256": "2fabbba54e7b36ae5548e3e4c8416a63f146bda0420259b697c8356d0e9fdf65",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ihearttfc-1.21.1-1.1.3.jar"
+   ]
+  },
+  {
+   "path": "mods/immersive-jewelry-neoforge-1.21.1-1.4.0.jar",
+   "size": 1895930,
+   "sha256": "e55341b5ce9168ce61a7fd4109e0d21482dcd7e660e2f574e65b4561dabccfcf",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive-jewelry-neoforge-1.21.1-1.4.0.jar"
+   ]
+  },
+  {
+   "path": "mods/immersive-smithing-neoforge-1.21.1-1.3.4.jar",
+   "size": 2453877,
+   "sha256": "fcaab7e64e460c1e3999ea048f1b514523305d2e5b433431c22d08e1100387df",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive-smithing-neoforge-1.21.1-1.3.4.jar"
+   ]
+  },
+  {
+   "path": "mods/immersive-tanning-neoforge-1.21.1-1.4.1.jar",
+   "size": 1047129,
+   "sha256": "8f28c7c4976e27511f64131b62e07f39b49685ad25292f7e4109701355ef16dd",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive-tanning-neoforge-1.21.1-1.4.1.jar"
+   ]
+  },
+  {
+   "path": "mods/immersive_melodies-neoforge-0.8.5+1.21.1.jar",
+   "size": 5572863,
+   "sha256": "0b624c6a12186c417aedea93aae60407b703e4c42c520c2fe02962f4f85593c6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive_melodies-neoforge-0.8.5%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/immersive_paintings-neoforge-1.21.1-0.8.1.jar",
+   "size": 5549111,
+   "sha256": "b78691b58d5cd69f03b1b7c6b54b35083c9bbded666fad3213a8661c2d6aba41",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive_paintings-neoforge-1.21.1-0.8.1.jar"
+   ]
+  },
+  {
+   "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+   "size": 2540723,
+   "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/ismah-6.1.1-neoforge+1.21.1.jar",
+   "size": 47968,
+   "sha256": "e4f6e772aa7ad29e02b0e4bcea6dc0999c4118c505f0d6cf5ef7c220c0f8bf52",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ismah-6.1.1-neoforge%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+   "size": 7104181,
+   "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/jei-1.21.1-neoforge-19.76.1.484.jar"
+   ]
+  },
+  {
+   "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+   "size": 618842,
+   "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/konkrete_neoforge_1.9.9_MC_1.21.jar"
+   ]
+  },
+  {
+   "path": "mods/kotlinforforge-5.13.0-all.jar",
+   "size": 7364729,
+   "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/kotlinforforge-5.13.0-all.jar"
+   ]
+  },
+  {
+   "path": "mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+   "size": 1015871,
+   "sha256": "05ebe849611daafe533fc57ed9b5156edfa9157ced04d38a7860b1e2075984b9",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/kubejs-neoforge-2101.7.2-build.381.jar",
+   "size": 2295092,
+   "sha256": "07d8cb7ac1f7ef81f17ae00bfd84c92c18ac0398e83e64a27d91717969316bc0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/kubejs-neoforge-2101.7.2-build.381.jar"
+   ]
+  },
+  {
+   "path": "mods/letsdo-API-forge-1.3.0-beta-release-forge.jar",
+   "size": 1373607,
+   "sha256": "6a73ededf64e10b87a2a1c5c5186e9f8ad87d913413b61b5cd9c23790f1da09b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/letsdo-API-forge-1.3.0-beta-release-forge.jar"
+   ]
+  },
+  {
+   "path": "mods/letsdo-foundation-neoforge-1.1.0.jar",
+   "size": 784047,
+   "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/letsdo-foundation-neoforge-1.1.0.jar"
+   ]
+  },
+  {
+   "path": "mods/letsdo-vinery-neoforge-1.5.6-empirecraft.1.jar",
+   "size": 2523241,
+   "sha256": "0d7080850f2dd8dc225b4aebf529e90fb3b55863c8f1f80281d82eec37571549",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/letsdo-vinery-neoforge-1.5.6-empirecraft.1.jar"
+   ]
+  },
+  {
+   "path": "mods/libtooltips-3.0-NEOFORGE-1.21.1.jar",
+   "size": 90657,
+   "sha256": "08d9f950264b7ee0218a8453baabd566d923d026941f960ec9eb9afcf142b31f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/libtooltips-3.0-NEOFORGE-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+   "size": 774220,
+   "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/locks_reforged-neoforge-1.21.1-1.8.3.jar",
+   "size": 1375526,
+   "sha256": "38b9b3f2d1a61d94d74ce5a7f97a4458abe561bf2a69b1b4d68f2b8f77f3b5a8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/locks_reforged-neoforge-1.21.1-1.8.3.jar"
+   ]
+  },
+  {
+   "path": "mods/medieval_paintings-1.21.1-7.0.jar",
+   "size": 917024,
+   "sha256": "51685c41fcda3258d84e280b9682b52bb5d93b81f1d0c50ebec3b46ad0c20f73",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/medieval_paintings-1.21.1-7.0.jar"
+   ]
+  },
+  {
+   "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
+   "size": 36096,
+   "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/melody_neoforge_1.0.10_MC_1.21.jar"
+   ]
+  },
+  {
+   "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+   "size": 347249,
+   "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+   ]
+  },
+  {
+   "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+   "size": 643128,
+   "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/moonlight-1.21.1-3.9.2-neoforge.jar",
+   "size": 2392620,
+   "sha256": "e76335a75894a88cdb1991c49e7c6955a49c2a89e95207f8c659cd94ad3da87c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/moonlight-1.21.1-3.9.2-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+   "size": 11347884,
+   "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/naturalist-2.0.7-neoforge-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/nirvana-forge-2.0.11.jar",
+   "size": 3963759,
+   "sha256": "3b9fd0c9caf8a71bfa1c6e826e62188b9b472759fadf1c0c84ecf36fd392be29",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/nirvana-forge-2.0.11.jar"
+   ]
+  },
+  {
+   "path": "mods/noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+   "size": 60296,
+   "sha256": "e95209d593bc00d7c5de94f746ffd1dfbfa70ac8fbe938393ef930d00416109c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/noisium-neoforge-2.3.0%2Bmc1.21-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/oelib-neoforge-1.21.1-0.3.2.jar",
+   "size": 4020395,
+   "sha256": "c088828b332da215f428c93f55c033bef8357647c6eccafe01fcf6ac4dd2e3f3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/oelib-neoforge-1.21.1-0.3.2.jar"
+   ]
+  },
+  {
+   "path": "mods/ok_zoomer-neo-10.0.0-beta.13.jar",
+   "size": 208085,
+   "sha256": "61da322358127329d40b36a028faa7d91c370a3708e08becf1f1b8b242c5eb61",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ok_zoomer-neo-10.0.0-beta.13.jar"
+   ]
+  },
+  {
+   "path": "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+   "size": 46623,
+   "sha256": "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar"
+   ]
+  },
+  {
+   "path": "mods/particle_core-0.3.3+1.21+neoforge.jar",
+   "size": 138375,
+   "sha256": "38c05981d1dc8428c7ab1130b9ec7f05bca1b70f909aba9c454c9611702a8dda",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/particle_core-0.3.3%2B1.21%2Bneoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+   "size": 203149,
+   "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/player-animation-lib-forge-2.0.4%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/polytone-1.21-5.3.8-neoforge-empirecraft.4.jar",
+   "size": 1847037,
+   "sha256": "f163fca56e957d7d546dd33c8068f0f11966f6e144c3f148db15072db4bffa3c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/polytone-1.21-5.3.8-neoforge-empirecraft.4.jar"
+   ]
+  },
+  {
+   "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
+   "size": 84812,
+   "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/prickle-neoforge-1.21.1-21.1.11.jar"
+   ]
+  },
+  {
+   "path": "mods/recruits-1.21.1-1.15.2-empirecraft.1.jar",
+   "size": 2868966,
+   "sha256": "d338a97e03d30435b6ddec03c69677ca483366d5af0a8d705bdfeb4f6899fbdc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/recruits-1.21.1-1.15.2-empirecraft.1.jar"
+   ]
+  },
+  {
+   "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+   "size": 341009,
+   "sha256": "25b4f3502d25c535004acd4a9420272fff01d2f1e2df352239fec93fdab005d4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/resourcefulconfig-neoforge-1.21-3.0.11.jar"
+   ]
+  },
+  {
+   "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+   "size": 484332,
+   "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/resourcefullib-neoforge-1.21-3.0.12.jar"
+   ]
+  },
+  {
+   "path": "mods/rhino-2101.2.8-build.91.jar",
+   "size": 980936,
+   "sha256": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/rhino-2101.2.8-build.91.jar"
+   ]
+  },
+  {
+   "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+   "size": 76369,
+   "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/rusticdelight-neoforge-1.21-1.7.1.jar",
+   "size": 1031992,
+   "sha256": "b838e252721cb3910a8a2d213fbcdf25e837a1e8a2333bba6df60a74875d8472",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/rusticdelight-neoforge-1.21-1.7.1.jar"
+   ]
+  },
+  {
+   "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+   "size": 12986135,
+   "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/sable-neoforge-1.21.1-2.0.6.jar"
+   ]
+  },
+  {
+   "path": "mods/saturn-mc1.21.1-0.1.5.jar",
+   "size": 84147,
+   "sha256": "f49f4b51faeb4e9eb7568723fa259c0da1c3460f8019597f04a54c2137b76c32",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/saturn-mc1.21.1-0.1.5.jar"
+   ]
+  },
+  {
+   "path": "mods/scholar-neoforge-1.21.1-1.2.11.jar",
+   "size": 927710,
+   "sha256": "40327988ea3b2af8758245bdb4981ede24acdb925221aa462c56f19c1d1886e6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/scholar-neoforge-1.21.1-1.2.11.jar"
+   ]
+  },
+  {
+   "path": "mods/siegeworks-neoforge-0.1.0-beta.11+1.21.1.jar",
+   "size": 3456140,
+   "sha256": "9c0d5df8400a77d5e12ac26c4c8fce16afac3209aec9afa098fec73859985f79",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/siegeworks-neoforge-0.1.0-beta.11%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+   "size": 1292934,
+   "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/sodium-neoforge-0.8.13%2Bmc1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+   "size": 204230,
+   "sha256": "108cac1fe49d0dc210183d69787db5a359cdc03c5b580eb8ab0208be7f072982",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar"
+   ]
+  },
+  {
+   "path": "mods/spark-1.10.124-neoforge.jar",
+   "size": 3642581,
+   "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/spark-1.10.124-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/spawn-4.0.8-1.21.1.jar",
+   "size": 73681357,
+   "sha256": "e0159e36a57ca7318d7f24514ca19f11573d5d6242d2a3bbd36cda7b61e3bb8b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/spawn-4.0.8-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/structure_layout_optimizer-neoforge-1.0.13.jar",
+   "size": 95065,
+   "sha256": "6901b4ea78ac7ae91b9ae244b031c897731a32db03f436d22eb00a2ce83f35cf",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/structure_layout_optimizer-neoforge-1.0.13.jar"
+   ]
+  },
+  {
+   "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+   "size": 8175757,
+   "sha256": "fdaf183770313b3b47a38e9fcf1c988ebedfea6cc4113066ee0bffb7d441e8ff",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar"
+   ]
+  },
+  {
+   "path": "mods/teallib-1.3.teal.jar",
+   "size": 262609,
+   "sha256": "297004b131df16839a09f97ecd703ea20e89937289e5613d3711e385f9377218",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/teallib-1.3.teal.jar"
+   ]
+  },
+  {
+   "path": "mods/timber_joinery-1.2.0-neoforge-1.21.1.jar",
+   "size": 2058787,
+   "sha256": "4226d65eea8acfe8645b1def66c13cff0fac6f5fa57a6fba4071a9021b457790",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/timber_joinery-1.2.0-neoforge-1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/townyrecruits-1.5.2-empirecraft.25.jar",
+   "size": 12063935,
+   "sha256": "2d0705495dce1fa2c5ae3a3e3e97811cf7c1dad5afdaf1c7a875c1139fa26cb0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/townyrecruits-1.5.2-empirecraft.25.jar"
+   ]
+  },
+  {
+   "path": "mods/trmt-0.6-1.21.1-neoforge-empirecraft.7.jar",
+   "size": 629260,
+   "sha256": "4155c58c64889bd5fb750e4c3508f8d6d3289c7f0439c85ee3a96fa133752912",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/trmt-0.6-1.21.1-neoforge-empirecraft.7.jar"
+   ]
+  },
+  {
+   "path": "mods/ultrafastpregen-neoforge-1.21-1.21.1-16.jar",
+   "size": 750791,
+   "sha256": "2685cdd16e3e74d28178dda0aef1b30d16b75e97356e84d68eac6f43e15b1e18",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ultrafastpregen-neoforge-1.21-1.21.1-16.jar"
+   ]
+  },
+  {
+   "path": "mods/voicechat-neoforge-1.21.1-2.6.27.jar",
+   "size": 4936802,
+   "sha256": "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/voicechat-neoforge-1.21.1-2.6.27.jar"
+   ]
+  },
+  {
+   "path": "mods/vortylib-neoforge-1.3.1.jar",
+   "size": 832060,
+   "sha256": "aef2d10fe003f7ea539e71497629194d5bc9bcc93747313fe85e43faa983e99b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/vortylib-neoforge-1.3.1.jar"
+   ]
+  },
+  {
+   "path": "mods/weaversparadise-1.6.4-empirecraft.17.jar",
+   "size": 9345341,
+   "sha256": "6d1d293fbf6b76b9ec9c38b42d5d8ae3f18b79c89e4309c0d71c0a0008cc2c43",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/weaversparadise-1.6.4-empirecraft.17.jar"
+   ]
+  },
+  {
+   "path": "resourcepacks/EmpireCraft-Medieval-Atlas-1.0.0-neoforge.zip",
+   "size": 411880,
+   "sha256": "4e404ca54b4eda9c39d70e47ed01db5aaea9f8cb917beeca6ccb4307310ccc42",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/client/EmpireCraft-Medieval-Atlas-1.0.0-neoforge.zip"
+   ]
+  },
+  {
+   "path": "resourcepacks/EmpireCraft-Translations-1.0.0-neoforge.zip",
+   "size": 191807,
+   "sha256": "9b5bcc2dfe2eed0a9b2a7d501bbd02b6e0e290a0fbc64f052414c90e0d82748b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/client/EmpireCraft-Translations-1.0.0-neoforge.zip"
+   ]
+  },
+  {
+   "path": "tacz/ChocolateMan-V1.3.1-curseforge.zip",
+   "size": 13746545,
+   "sha256": "dd45d5d0363b7bb439c062fc0393cad70754c452e90ee88f47ed1a25875437bc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/tacz/ChocolateMan-V1.3.1-curseforge.zip"
+   ]
+  },
+  {
+   "path": "tacz/KhanPowder_v0.9.23.zip",
+   "size": 30421716,
+   "sha256": "8b244b852e1dc5380abd567442a095d8c12d83e7555f84075754ee407348f56a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/tacz/KhanPowder_v0.9.23.zip"
+   ]
+  }
+ ],
+ "launcher": {
+  "version": "1.0.0",
+  "size": 12761088,
+  "sha256": "7bb66f08e56f6d5d2431bb24b91a68f5dfd1794c92310c34d300da44e5b8238b",
+  "urls": [
+   "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/launcher/EmpireCraft.exe"
+  ]
+ }
+}
