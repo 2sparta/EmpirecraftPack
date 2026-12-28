@@ -10,6 +10,7 @@ import json
 import os
 import subprocess
 import time
+import tomllib
 from pathlib import Path
 from urllib.parse import quote
 
@@ -91,6 +92,8 @@ FORBIDDEN_CHARS = set('\\:%*?"<>|')
 
 
 def safe_path(path: str) -> bool:
+    if path == "options.txt":
+        return True
     parts = path.split("/")
     if len(path) >= 240 or len(parts) < 2 or parts[0] not in ALLOWED_ROOTS:
         return False
@@ -205,6 +208,11 @@ def main() -> None:
             continue
         add(src, f"resourcepacks/{src.name}")
 
+    # 6. Default keybindings / options.txt (keep=True so player edits are preserved after first download)
+    options_file = PACK_DIR / "options.txt"
+    if options_file.is_file():
+        add(options_file, "options.txt", keep=True)
+
     # Sort deterministically by path
     files.sort(key=lambda e: e["path"])
 
@@ -235,8 +243,14 @@ def main() -> None:
     if not exe_path.is_file():
         raise SystemExit(f"Missing launcher exe: {exe_path}")
     exe_data = exe_path.read_bytes()
+    cargo_toml = ROOT / "launcher/app/Cargo.toml"
+    launcher_ver = (
+        tomllib.loads(cargo_toml.read_text(encoding="utf-8"))["package"]["version"]
+        if cargo_toml.is_file()
+        else LAUNCHER_VERSION
+    )
     launcher_block = {
-        "version": LAUNCHER_VERSION,
+        "version": launcher_ver,
         "size": len(exe_data),
         "sha256": hashlib.sha256(exe_data).hexdigest(),
         "urls": [f"{RAW}/{REF}/launcher/EmpireCraft.exe"],

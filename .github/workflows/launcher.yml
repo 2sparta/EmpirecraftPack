@@ -1,0 +1,93 @@
+name: Build EmpireCraft Launcher & Update Channel
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'launcher/app/**'
+      - 'launcher/tools/make_channel.py'
+      - '121-neoforge/mods/**'
+      - '121-neoforge/config/**'
+      - '121-neoforge/kubejs/**'
+      - '121-neoforge/tacz/**'
+      - '121-neoforge/client/**'
+      - '121-neoforge/options.txt'
+      - '.github/workflows/launcher.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: empirecraft-pack-launcher
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c
+        with:
+          python-version: '3.12'
+
+      - name: Generate manifest before tests
+        run: python launcher/tools/make_channel.py
+
+      - name: Detect whether Rust launcher needs rebuild
+        id: check
+        shell: pwsh
+        run: |
+          if ("${{ github.event_name }}" -eq "workflow_dispatch") {
+            "rebuild=true" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+            exit 0
+          }
+          $changed = git diff --name-only HEAD~1 HEAD 2>$null
+          if ($changed -match '^launcher/app/' -or $changed -match '^\.github/workflows/launcher\.yml$') {
+            "rebuild=true" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          } else {
+            "rebuild=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+          }
+
+      - name: Test Rust launcher
+        if: steps.check.outputs.rebuild == 'true'
+        working-directory: launcher/app
+        run: cargo test --release --locked
+
+      - name: Build EmpireCraft.exe
+        if: steps.check.outputs.rebuild == 'true'
+        working-directory: launcher/app
+        run: cargo build --release --locked
+
+      - name: Copy built EmpireCraft.exe
+        if: steps.check.outputs.rebuild == 'true'
+        shell: pwsh
+        run: Copy-Item launcher/app/target/release/EmpireCraft.exe launcher/EmpireCraft.exe -Force
+
+      - name: Regenerate & verify channel manifest
+        run: |
+          python launcher/tools/make_channel.py
+          python verify_manifest.py
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: EmpireCraft-Launcher-Windows-x64
+          path: launcher/EmpireCraft.exe
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Commit updated EmpireCraft.exe and channel manifest
+        shell: pwsh
+        run: |
+          git config user.name 'Empirecraft release bot'
+          git config user.email 'empirecraft-release@users.noreply.github.com'
+          git add launcher/EmpireCraft.exe launcher/channel/neoforge.json
+          git diff --cached --quiet
+          if ($LASTEXITCODE -ne 0) {
+            git commit -m 'Publish EmpireCraft.exe and updated channel manifest [skip ci]'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          }

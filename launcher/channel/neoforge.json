@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798466396,
- "commit": "6d56a99139b4d48d1d0b9076c4d435ec1d4a0ef8",
+ "sequence": 1798474582,
+ "commit": "622a65649bac9a39da6de772b8c131d8f46d2572",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3796,11 +3796,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.3.jar",
-   "size": 605299,
-   "sha256": "571405f7126945e61b00c581b0be8052eaa8d82527e7ee627225774a9d4011c3",
+   "path": "mods/empirecraft-survival-1.3.4.jar",
+   "size": 610317,
+   "sha256": "3d4ffd8c7412e64d43a369327397239901c70746dc5c046e285f1771c5be20eb",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.3.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.4.jar"
    ]
   },
   {
@@ -4548,6 +4548,15 @@
    ]
   },
   {
+   "path": "options.txt",
+   "size": 2949,
+   "sha256": "75d8948f5c51d32adf9dd80fb059fabf67579b32d3c4baf23f765901ac610cf2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/options.txt"
+   ],
+   "keep": true
+  },
+  {
    "path": "resourcepacks/EmpireCraft-Medieval-Atlas-1.0.0-neoforge.zip",
    "size": 411880,
    "sha256": "4e404ca54b4eda9c39d70e47ed01db5aaea9f8cb917beeca6ccb4307310ccc42",
@@ -4581,7 +4590,7 @@
   }
  ],
  "launcher": {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "size": 12761088,
   "sha256": "7bb66f08e56f6d5d2431bb24b91a68f5dfd1794c92310c34d300da44e5b8238b",
   "urls": [
