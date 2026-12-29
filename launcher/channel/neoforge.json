@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798529947,
- "commit": "c5261641bffc156f0e2ae01b07c29e008b55e38d",
+ "sequence": 1798531617,
+ "commit": "6c041adce7844e7335e6a2a73dfa26e72fa3da70",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3818,6 +3818,14 @@
    "sha256": "4f9c9eb8f5fd4bb4d743d88be0e7ee25ad3b0afee5efd394532c78f63b1c6106",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-1.1.5.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-tfc-delight-1.0.0.jar",
+   "size": 137043,
+   "sha256": "0bf92ba29b277ed090eb9674be06f1d0e520aa78eada19b1373e7eb1ca5e9d6e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-delight-1.0.0.jar"
    ]
   },
   {
