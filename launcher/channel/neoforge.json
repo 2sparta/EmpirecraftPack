@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798478371,
- "commit": "7cb06a49a52a0690ed005969ae3f588bb7fbacc2",
+ "sequence": 1798529562,
+ "commit": "68ee75d0a3bf98db4774d63454e03a2bd28c7806",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -103,6 +103,15 @@
    "sha256": "56be33104a1f0d828ba8e314a52985625c45a542673eee989a821b289b7257a5",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/tfc_real_world/common.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/tfchotornot-startup.toml",
+   "size": 2199,
+   "sha256": "9a5afad6a91987af4b00b87313cd083d45bb50b783c67774c2538331d4ee8851",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/tfchotornot-startup.toml"
    ],
    "keep": true
   },
@@ -3756,11 +3765,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.6.0.jar",
-   "size": 348849,
-   "sha256": "0068b0fcccd9f2be7d5718da80efbbc3f7105031a5cfb2cdfba54b60bad0aa54",
+   "path": "mods/empirecraft-perelom-1.21.1-1.6.1.jar",
+   "size": 352446,
+   "sha256": "cb5d8e4a0964437164ef88072be6ef975f3e4830137f1691a41ca79acf34a12d",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.1.jar"
    ]
   },
   {
@@ -3796,11 +3805,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.5.jar",
-   "size": 610968,
-   "sha256": "c26b875aa291a861f4743b1e88278a8cd4e363cf9fd70ef9a1406945168d316f",
+   "path": "mods/empirecraft-survival-1.3.6.jar",
+   "size": 612507,
+   "sha256": "3833683ac52500e263d63aa76be5a5cb93f934409a021ae6f97681d0291990e7",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.5.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.6.jar"
    ]
   },
   {
@@ -3844,11 +3853,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-wildlife-1.3.0.jar",
-   "size": 244324,
-   "sha256": "7564c2bcbe54a66e1c2ddf64d2c298e241a83a05e4f32538275a31a05fd9ee8c",
+   "path": "mods/empirecraft-wildlife-1.3.1.jar",
+   "size": 246359,
+   "sha256": "d8d22d864810de69b5343a74141cacdca378486ee43e4459874871dcda770a70",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.1.jar"
    ]
   },
   {

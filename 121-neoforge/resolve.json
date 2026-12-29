@@ -2515,24 +2515,24 @@
     "sha256": "79f9b61e0bc9b5a2377bdd9146194338fedfd914731aadc1099ab41335b39ae6"
   },
   {
-    "jar": "empirecraft-perelom-1.21.1-1.6.0.jar",
+    "jar": "empirecraft-perelom-1.21.1-1.6.1.jar",
     "key": "perelom",
     "modrinth": null,
     "curseforge": null,
     "kind": "own",
-    "sha256": "0068b0fcccd9f2be7d5718da80efbbc3f7105031a5cfb2cdfba54b60bad0aa54",
+    "sha256": "cb5d8e4a0964437164ef88072be6ef975f3e4830137f1691a41ca79acf34a12d",
     "resolution": "OWN_PORT",
     "note": "1.4.44: GarmiderCompat сбрасывает накопление кровотечения Garmider (BLEED_ACCUM_100) при синхронизации, ветка урона от кровотечения не срабатывает; хук на hurt от кровотечения остаётся. 1.4.45. Захист від рубання, проколу й відсікання за ділянкою тіла, збереження прогресу лікування. 1.6.0: Опіки 1-4 ступеня (сумісність з TFCHotOrNot без подвійного урону), раннє лікування (листяний компрес, палична шина, груба пов'язка), відображення часу що залишився до загоєння."
   },
   {
-    "jar": "empirecraft-survival-1.3.5.jar",
+    "jar": "empirecraft-survival-1.3.6.jar",
     "key": "empirecraft-survival",
     "kind": "own",
     "modrinth": null,
     "curseforge": null,
     "resolution": "OWN_PORT",
     "note": "1.1.0: Сумісність TFC з їжею, розмірами стосів і TreeChop, втеча тварин; колоди, дошки (lumber), верстаки та яблуневі блоки в стилі TFC для модових дерев; вимкнено ванільні дерева FloraExpansion і замінено ванільні стовбури FruitsDelight на колоди TFC. Код у neoforge/survival. 1.3.1: Єдиний крафт усіх інструментів (наконечник + палка), переплавлення у 100 mB за повної міцності (200 mB для меча/булави), сумісність щипців TFCHotOrNot. 1.3.2: Швидкість рубки дерев TFC прирівняно до ванільних (твердість 2.0 без 2x штрафу природного стовбура). 1.3.3: Випадковий спавн у Європі при першому вході гравця (по карті суші TFC: Real World). 1.3.4: Зручні налаштування клавіш за замовчуванням без конфліктів (застосовуються й при скиданні налаштувань). 1.3.5: Захист від NPE SellingBin (CLIENT_TRADES == null) при відкритті інвентаря.",
-    "sha256": "c26b875aa291a861f4743b1e88278a8cd4e363cf9fd70ef9a1406945168d316f"
+    "sha256": "3833683ac52500e263d63aa76be5a5cb93f934409a021ae6f97681d0291990e7"
   },
   {
     "jar": "empirecraft-towns-1.15.0.jar",
@@ -2555,13 +2555,13 @@
     "sha256": "85bf36fb620b2fa7faeb0afe082055d34ff7d711c91b99c108a74395732db094"
   },
   {
-    "jar": "empirecraft-wildlife-1.3.0.jar",
+    "jar": "empirecraft-wildlife-1.3.1.jar",
     "key": "Empirecraft Wildlife",
     "kind": "own",
     "note": "Спавн животных и диких растений по TFC-климату (карты TFC Real World) и сезону TFC; замена полигонов earth-geography и таблицы nearby-fauna. 1.0.3: Правила видів завантажуються на старті сервера після реєстрації. Додано сезонні спроби появи оленя, кроля, тетерука й перепілки TFC з перевіркою SpawnPlacements. Водні види з’являються під поверхнею води ; 1.0.4: регионы мира (Natural Earth) через широту/долготу TFC Real World — правила видов с полем \"regions\" (африка/европа/азия/ближний восток/...), жираф только в Африке, слон Африка+Азия; гейт работает в SpawnGate, NearbySpawner и PlantSeeder ; 1.1.0: 116 країв світу (69 у Європі) замість 8: рослини, дерева й тварини лише на батьківщині; руди лише в 507 історичних гірничих районах; команда /region 1.2.0: real soils, natural zones and landforms.",
     "mr_status": "NONE",
     "cf_status": "NONE",
-    "sha256": "7564c2bcbe54a66e1c2ddf64d2c298e241a83a05e4f32538275a31a05fd9ee8c"
+    "sha256": "d8d22d864810de69b5343a74141cacdca378486ee43e4459874871dcda770a70"
   },
   {
     "jar": "empirecraft-world-rules-1.0.2.jar",
