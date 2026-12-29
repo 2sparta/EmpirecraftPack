@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798529654,
- "commit": "7267613566a01a06fd02754fcea132bd390f9203",
+ "sequence": 1798529865,
+ "commit": "afffd998b634927893e325a23e94bfa129ed830d",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3765,11 +3765,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.6.1.jar",
-   "size": 352446,
-   "sha256": "cb5d8e4a0964437164ef88072be6ef975f3e4830137f1691a41ca79acf34a12d",
+   "path": "mods/empirecraft-perelom-1.21.1-1.6.2.jar",
+   "size": 353625,
+   "sha256": "5f2a80340b5cfb72f1b42771c9dac57d42730dd86e1e0af510d190053b978634",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.2.jar"
    ]
   },
   {
