@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798634651,
- "commit": "cc7c27a5bd7d3dcb0ccc2ad1070aa1bd8793afe8",
+ "sequence": 1798645142,
+ "commit": "a217658a11cda2a6aad342a7a2360eca187fe5a6",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3703,11 +3703,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-garmider-combat-1.2.0.jar",
-   "size": 44539,
-   "sha256": "cc74aa0261d0ed013091e69cc4f51662531d19fad3e670dd06309001cb865990",
+   "path": "mods/empirecraft-garmider-combat-1.2.1.jar",
+   "size": 46361,
+   "sha256": "3e0cc2f7780ff0b8bb0acac03ee458cbf705b9dc885789100179dffb2ef886df",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.2.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.2.1.jar"
    ]
   },
   {
@@ -3847,11 +3847,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.11.jar",
-   "size": 655508,
-   "sha256": "1d7d1664147853bdb13d50efe93034638fba2331f783619b99a2fc01b35385b5",
+   "path": "mods/empirecraft-survival-1.3.12.jar",
+   "size": 659634,
+   "sha256": "b9f6db2490ee48e6291add58322afe1ef60b9da681c9e07177aebdff15222788",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.11.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.12.jar"
    ]
   },
   {
@@ -3879,11 +3879,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-towns-1.15.0.jar",
-   "size": 206759,
-   "sha256": "b9517101fb5b2dbc34aef2348785ff605f335421444a6d38e2519c7473226c3f",
+   "path": "mods/empirecraft-towns-1.15.1.jar",
+   "size": 208037,
+   "sha256": "892c74844b45971a9ae0e9ba3527f9e1e8b917824791b035579a1d569a00c3fa",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-towns-1.15.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-towns-1.15.1.jar"
    ]
   },
   {
@@ -4396,6 +4396,14 @@
    "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/player-animation-lib-forge-2.0.4%2B1.21.1.jar"
+   ]
+  },
+  {
+   "path": "mods/polymorph-neoforge-1.1.0+1.21.1.jar",
+   "size": 174972,
+   "sha256": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/polymorph-neoforge-1.1.0%2B1.21.1.jar"
    ]
   },
   {
