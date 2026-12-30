@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798625903,
- "commit": "bd6d5155403eb24e40d8c99a50f6c299791a180d",
+ "sequence": 1798627263,
+ "commit": "b0c70eff1aa597efda47121238d38e1ed8257acf",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3799,11 +3799,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.6.4.jar",
-   "size": 529256,
-   "sha256": "a0bdf10da0dd25035326cc4854d7c1e900b346095dbdb112d315fee21f1a60e8",
+   "path": "mods/empirecraft-perelom-1.21.1-1.6.5.jar",
+   "size": 528134,
+   "sha256": "305eef8432840092e4243543c746ba63a90374578ed937e614e76523fe84640f",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.4.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.5.jar"
    ]
   },
   {
@@ -3839,11 +3839,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.9.jar",
-   "size": 654325,
-   "sha256": "db700fe82bd95f5fd0dc8f6f24c79099035fb5a3b1199627b1bbf4b925d443e0",
+   "path": "mods/empirecraft-survival-1.3.10.jar",
+   "size": 655414,
+   "sha256": "c447329464ecb6f33330faae1b1660be03ea670b99066468ad6cfc04406e76bc",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.9.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.10.jar"
    ]
   },
   {
