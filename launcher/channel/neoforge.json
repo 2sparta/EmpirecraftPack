@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798660444,
- "commit": "89e44021593aaca4e72739efeb184ce3e44ccd84",
+ "sequence": 1798660547,
+ "commit": "39e7045a3751a9672762f05acb78d87f32ee428d",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -281,8 +281,8 @@
   },
   {
    "path": "kubejs/data/c/tags/item/hidden_from_recipe_viewers.json",
-   "size": 23190,
-   "sha256": "0df7085398606b605625ebb0437265d163acbc907e96387ae85324fb3dcd0884",
+   "size": 38033,
+   "sha256": "1d7504f17f5207e38cbea08188df7ccb8bc362d5b78cf60b75bcb41740f53ca6",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/c/tags/item/hidden_from_recipe_viewers.json"
    ]
@@ -425,8 +425,8 @@
   },
   {
    "path": "kubejs/data/empirecraft/tags/item/hidden.json",
-   "size": 26110,
-   "sha256": "19ff359549dead5f26725dd527ad31d637dc3f4bbfa913cb8e1f0af449f2d75e",
+   "size": 43032,
+   "sha256": "41d3a971fb95435b3d5493d37d06e0dfd61994baa28db8658dc755dadae5b144",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/item/hidden.json"
    ]
@@ -3089,8 +3089,8 @@
   },
   {
    "path": "kubejs/server_scripts/zzzzzzzzzzzzzzz_empirecraft_content_cuts.js",
-   "size": 9668,
-   "sha256": "5d677b31419fa3473b62a80a0b52f0fcb18c7ae91dd118ad03f321be77a9864c",
+   "size": 9365,
+   "sha256": "9591f67eb064db503526fd77f5b9e6ce6ed905a9f2777f07d5c3e6fe90c3f573",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzzzzz_empirecraft_content_cuts.js"
    ]
@@ -3609,8 +3609,8 @@
   },
   {
    "path": "mods/empirecraft-casting-1.4.1.jar",
-   "size": 134060,
-   "sha256": "7b26367e7f1a326a2d3b05874d140cc4fc47a518e0f3e36c39feb7b459bcd4d4",
+   "size": 134306,
+   "sha256": "1151aa3b1a63f62d0dab6842b9198de8783e9e3226211f28a8cd4fd335a7a6dd",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-casting-1.4.1.jar"
    ]
