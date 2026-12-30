@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798620570,
- "commit": "0272d084d6e5a533da60443c469766811f61b352",
+ "sequence": 1798625802,
+ "commit": "bee2eeb8b50ca1813902bf3b089466ce320d40aa",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -94,6 +94,15 @@
    "sha256": "751c932c589a45568757dca1ffc7eda809e50a959ac09fba286d879f902424b4",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/tfc-client.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/tfc-server.toml",
+   "size": 49671,
+   "sha256": "ac920c162a56581ea3c433f922cff24fd10e7583f74603350b04a808c97e7ad8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/tfc-server.toml"
    ],
    "keep": true
   },
@@ -3071,8 +3080,8 @@
   },
   {
    "path": "kubejs/server_scripts/zzzzzzzzzzzzzzz_empirecraft_content_cuts.js",
-   "size": 9080,
-   "sha256": "8ccdd23f242f8aab19444ccca116a89569bbdaf487d04e0330e0f8decbbcb330",
+   "size": 9668,
+   "sha256": "5d677b31419fa3473b62a80a0b52f0fcb18c7ae91dd118ad03f321be77a9864c",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzzzzz_empirecraft_content_cuts.js"
    ]
@@ -3622,11 +3631,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-content-trim-1.1.1.jar",
-   "size": 15462,
-   "sha256": "7f5cf5d06721fb449b4e423da391f1f3db5186d954e7574fa803c4ca94072204",
+   "path": "mods/empirecraft-content-trim-1.1.2.jar",
+   "size": 16148,
+   "sha256": "01d370585f37c0e8b844caa1c268c1f090fbc1a007343ec6262004c1c689972b",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-trim-1.1.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-trim-1.1.2.jar"
    ]
   },
   {
@@ -3782,11 +3791,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-pack-fixes-1.21.1-1.3.6.jar",
-   "size": 1978558,
-   "sha256": "ac412725c228ba40ef19331d921c75042e19230fbe79035bb728cee30dd63e44",
+   "path": "mods/empirecraft-pack-fixes-1.21.1-1.3.7.jar",
+   "size": 1979566,
+   "sha256": "7d32578bc429d3d9d225cbf7f3ff148e751f7c63325379020de31d7de11e5ea9",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-pack-fixes-1.21.1-1.3.6.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-pack-fixes-1.21.1-1.3.7.jar"
    ]
   },
   {
@@ -3822,11 +3831,19 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.8.jar",
-   "size": 636941,
-   "sha256": "ae9f65e1752ef4bcd30abaf2628bf17ea44d82a2deafe04aa13d55bb65f787a3",
+   "path": "mods/empirecraft-stamina-1.4.13.jar",
+   "size": 500228,
+   "sha256": "0cf6706c90fdea441569eccf1f03c3bc5134194934c09b2acf4ba9ca42fbdb61",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.8.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-stamina-1.4.13.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-survival-1.3.9.jar",
+   "size": 654325,
+   "sha256": "db700fe82bd95f5fd0dc8f6f24c79099035fb5a3b1199627b1bbf4b925d443e0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.9.jar"
    ]
   },
   {
@@ -3878,11 +3895,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-wildlife-1.3.2.jar",
-   "size": 248983,
-   "sha256": "7ec85740bfb02c194da24e8d0208596c7e23f0ded16a6c793a94579249f6e80e",
+   "path": "mods/empirecraft-wildlife-1.3.3.jar",
+   "size": 255625,
+   "sha256": "f394e3c7b75834eb94fe0f4d66009b5f7e763e7a474e685c41c40e9ff6f1a795",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.2.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.3.jar"
    ]
   },
   {
