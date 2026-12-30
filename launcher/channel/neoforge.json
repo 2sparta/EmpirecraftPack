@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798570692,
- "commit": "0d57fc8b81292a58a1a4d74b47c33c0d8fbb869b",
+ "sequence": 1798619586,
+ "commit": "1575e0dee3eb5b1b670bb35f18e1beea4960dd57",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -67,6 +67,15 @@
    "sha256": "2891f6febf31b888c9c14814b2441a89ff478e53c2bf3b79305440fc4ad5b611",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/handson_delight.properties"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/nirvana-common.toml",
+   "size": 1785,
+   "sha256": "db95345fd73810fea71451685a2e44a9058ad25f91eb3876dfabc41777db9580",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/nirvana-common.toml"
    ],
    "keep": true
   },
@@ -3605,11 +3614,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-content-trim-1.1.0.jar",
-   "size": 14200,
-   "sha256": "2037c183a4d2b8a2eb04e61a86809742b862b7ef914dd8a59855398801be4e33",
+   "path": "mods/empirecraft-content-trim-1.1.1.jar",
+   "size": 15462,
+   "sha256": "7f5cf5d06721fb449b4e423da391f1f3db5186d954e7574fa803c4ca94072204",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-trim-1.1.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-trim-1.1.1.jar"
    ]
   },
   {
