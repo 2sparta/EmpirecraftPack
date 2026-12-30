@@ -11,7 +11,7 @@ key_tfc.key.place_block:key.keyboard.v
 key_tfc.key.cycle_chisel_mode:key.keyboard.semicolon
 key_tfc.key.stack_food:key.keyboard.i
 key_key.fieldguide.open:key.keyboard.b
-key_key.treechop.key.open_settings_overlay:key.keyboard.apostrophe
+key_treechop.key.open_settings_overlay:key.keyboard.t:CONTROL
 key_key.tacz.reload.desc:key.keyboard.r
 key_key.tacz.unload.desc:key.keyboard.r:ALT
 key_key.tacz.crawl.desc:key.keyboard.z
@@ -21,6 +21,7 @@ key_key.tacz.zoom.desc:key.keyboard.z:ALT
 key_key.tacz.refit.desc:key.keyboard.k:ALT
 key_key.tacz.inspect.desc:key.keyboard.j:ALT
 key_key.tacz.interact.desc:key.keyboard.o:ALT
+key_key.tacz.open_config.desc:key.keyboard.t:ALT
 key_key.garmider.toggle_grip:key.keyboard.g
 key_key.garmider.show_doll:key.keyboard.unknown
 key_key.garmider.help_overlay:key.keyboard.unknown
@@ -42,11 +43,11 @@ key_atlas.key.compass:key.keyboard.k
 key_atlas.key.options:key.keyboard.p:ALT
 key_key.curios.open.desc:key.keyboard.o
 key_key.recruits.team_screen_key:key.keyboard.u
-key_key.recruits.command_screen_key:key.keyboard.backslash
+key_key.recruits.command_screen_key:key.keyboard.u:CONTROL
 key_key.recruits.map_screen_key:key.keyboard.m:ALT
 key_key.corpse.death_history:key.keyboard.p
 key_key.immersive_jewelry.jewelry_slots:key.keyboard.right.bracket
-key_key.weaversparadise.keybind.open_upper_wear:key.keyboard.left.bracket
+key_weaversparadise.keybind.open_upper_wear:key.keyboard.left.bracket
 key_key.empirecraft.save_ship:key.keyboard.l:ALT
 key_key.voice_chat:key.keyboard.grave.accent
 key_key.mute_microphone:key.keyboard.m:CONTROL
@@ -55,9 +56,12 @@ key_key.voice_chat_group:key.keyboard.g:CONTROL
 key_key.hide_icons:key.keyboard.h:CONTROL
 key_key.astikorcartsredux.action:key.keyboard.r:CONTROL
 key_key.astikorcartsredux.slow:key.keyboard.z:CONTROL
+key_iris.keybind.reload:key.keyboard.apostrophe:CONTROL
+key_iris.keybind.toggleShaders:key.keyboard.slash:ALT
+key_iris.keybind.shaderPackSelection:key.keyboard.backslash:ALT
 key_key.kubejs.kubedex:key.keyboard.unknown
 key_key.immersive_jewelry.handbook:key.keyboard.unknown
 key_key.skill.text:key.keyboard.unknown
-key_key.weaversparadise.keybind.trinket_sound:key.keyboard.unknown
+key_weaversparadise.keybind.trinket_sound:key.keyboard.unknown
 key_placebo.toggleTrails:key.keyboard.unknown
 key_placebo.toggleWings:key.keyboard.unknown
