@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798619680,
- "commit": "d45d930335349b6e7a0f81ee23d6057fa4ae947f",
+ "sequence": 1798620484,
+ "commit": "e77d2aa3f77b8911ee44631d4629d1843475cf51",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -523,6 +523,14 @@
    "sha256": "8c46bbec0592c5d45766463e4727923f5fc6607decbff20e83ef8d2c2e365d8e",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/tags/worldgen/biome/wetland.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_kitchen/recipe/cooperage/minecraft_barrel.json",
+   "size": 286,
+   "sha256": "c6b38f9e9df3d43b3518aa2d4841e01b6aa032b93f06f2741b28a603494a19ce",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_kitchen/recipe/cooperage/minecraft_barrel.json"
    ]
   },
   {
@@ -3686,11 +3694,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-garmider-combat-1.1.3.jar",
-   "size": 32803,
-   "sha256": "96f71cf1d6c6950daedb2403562536e707deaf0008b070ca59dc06f34b4c385c",
+   "path": "mods/empirecraft-garmider-combat-1.1.4.jar",
+   "size": 35797,
+   "sha256": "f63a2a6ff8bd3c1fd7e921840118118eb9051017444c1925eb58be4cb534bc5a",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.1.3.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.1.4.jar"
    ]
   },
   {
@@ -3782,11 +3790,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.6.3.jar",
-   "size": 518456,
-   "sha256": "fd0812bc5b65416486315020377fa843cffed452a532fa231343f1d905400536",
+   "path": "mods/empirecraft-perelom-1.21.1-1.6.4.jar",
+   "size": 529256,
+   "sha256": "a0bdf10da0dd25035326cc4854d7c1e900b346095dbdb112d315fee21f1a60e8",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.3.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.4.jar"
    ]
   },
   {
@@ -3870,11 +3878,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-wildlife-1.3.1.jar",
-   "size": 246359,
-   "sha256": "d8d22d864810de69b5343a74141cacdca378486ee43e4459874871dcda770a70",
+   "path": "mods/empirecraft-wildlife-1.3.2.jar",
+   "size": 248983,
+   "sha256": "7ec85740bfb02c194da24e8d0208596c7e23f0ded16a6c793a94579249f6e80e",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.2.jar"
    ]
   },
   {

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LSL",
+    "L L",
+    "LSL"
+  ],
+  "key": {
+    "L": {
+      "tag": "tfc:lumber"
+    },
+    "S": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "result": {
+    "id": "minecraft:barrel",
+    "count": 1
+  }
+}
