@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798627361,
- "commit": "65243bc26ba6ecfceb5e84b04fb8576e8b2682c3",
+ "sequence": 1798628708,
+ "commit": "9e1ffd041d47ff218d44632fdb8a3f4328eda406",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3583,11 +3583,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-atlas-2.4.0-neoforge.jar",
-   "size": 573797,
-   "sha256": "102cc6e069c4dfc879f067ce9bdeb950bfde50379972d8ac156bbe03463e1589",
+   "path": "mods/empirecraft-atlas-2.4.1-neoforge.jar",
+   "size": 574200,
+   "sha256": "465f3160137fbccef2faf790f6d5e67e9a08a002caa668ffc5b65c15090dce54",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.4.0-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.4.1-neoforge.jar"
    ]
   },
   {
