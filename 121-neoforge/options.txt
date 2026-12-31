@@ -1,4 +1,9 @@
+version:3955
 lang:uk_ua
+onboardAccessibility:false
+darkMojangStudiosBackground:true
+skipMultiplayerWarning:true
+joinedFirstServer:true
 key_key.sprint:key.keyboard.left.control
 key_key.empirecraft_stamina.jog:key.keyboard.caps.lock
 key_key.saveToolbarActivator:key.keyboard.unknown
