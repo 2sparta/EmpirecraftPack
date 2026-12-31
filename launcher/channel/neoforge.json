@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798751952,
- "commit": "52a51eeb3e97c3b5095372d9801c9ae52b3ea8df",
+ "sequence": 1798752601,
+ "commit": "e7422b5f32ee4e29358fcfe349bbd8e9b45f9a34",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3601,11 +3601,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-armory-2.1.0.jar",
-   "size": 2879698,
-   "sha256": "3878a2aaac32590d4456fbd5b39fab8f2b05d265deb8b4ee01b354606ff4affe",
+   "path": "mods/empirecraft-armory-2.1.1.jar",
+   "size": 2882215,
+   "sha256": "869cda09ecc12784edfbb2be9e8a45698e0810785ffd7d90e615b7cc2cc7068a",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.1.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.1.1.jar"
    ]
   },
   {
@@ -3841,11 +3841,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.7.1.jar",
-   "size": 620333,
-   "sha256": "2fb494e35c6afa4986d387c3392c47433248e7baabdb2b0dd4f942ebcd9c8d55",
+   "path": "mods/empirecraft-perelom-1.21.1-1.8.0.jar",
+   "size": 638610,
+   "sha256": "4fa6eaab47b6c5fa30ceb878e36eda11791eb7848464f359869b3739bc976138",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.7.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.8.0.jar"
    ]
   },
   {
@@ -3881,11 +3881,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.18.jar",
-   "size": 698684,
-   "sha256": "46fca0b6c9256ea3c75c992d76b6c59cb5872a4e977507a9e7084b87bc1a4806",
+   "path": "mods/empirecraft-survival-1.3.19.jar",
+   "size": 704215,
+   "sha256": "1dd861d51bd94744a5a625dd16e7150a360251985a9ea4a1e00eea30fb862ded",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.18.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.19.jar"
    ]
   },
   {
