@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798745396,
- "commit": "56ef7dda81e285b170e0db7e7e8df42dc872b4d4",
+ "sequence": 1798751863,
+ "commit": "efadafdcab3389f8bfb236e64e3940b0259643d5",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3729,11 +3729,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-forging-1.2.5.jar",
-   "size": 60620,
-   "sha256": "923f2bca4b72edbaf2507cea765887f250f6cf124347df2bbc824cba14261674",
+   "path": "mods/empirecraft-forging-1.2.6.jar",
+   "size": 60489,
+   "sha256": "146249a22e0b4426577c66f6a1b7990e799a0c111757275b5c52f960f1f83e21",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-forging-1.2.5.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-forging-1.2.6.jar"
    ]
   },
   {
@@ -3841,11 +3841,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.7.0.jar",
-   "size": 618848,
-   "sha256": "7956370dada6141adaee35074631e5c8727f1f0df7eec751734ccdf5c0b519d6",
+   "path": "mods/empirecraft-perelom-1.21.1-1.7.1.jar",
+   "size": 620333,
+   "sha256": "2fb494e35c6afa4986d387c3392c47433248e7baabdb2b0dd4f942ebcd9c8d55",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.7.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.7.1.jar"
    ]
   },
   {
@@ -3881,11 +3881,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.17.jar",
-   "size": 691990,
-   "sha256": "db9504e71e2c175304f9e96dbc2b4a262541a9e88d9063071926efee41fdf23d",
+   "path": "mods/empirecraft-survival-1.3.18.jar",
+   "size": 698684,
+   "sha256": "46fca0b6c9256ea3c75c992d76b6c59cb5872a4e977507a9e7084b87bc1a4806",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.17.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.18.jar"
    ]
   },
   {
@@ -3937,11 +3937,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-wildlife-1.3.4.jar",
-   "size": 256307,
-   "sha256": "52b5f4aa85c70f37d1f4f922ab2ac4bc490e37876641cec59fbae82159d60e60",
+   "path": "mods/empirecraft-wildlife-1.3.5.jar",
+   "size": 257619,
+   "sha256": "61090b5b33158a2b63b9f53f8b8cb38e82f5430d46dcc24bf1e1f09664bfe973",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.4.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.5.jar"
    ]
   },
   {
@@ -4201,11 +4201,11 @@
    ]
   },
   {
-   "path": "mods/immersive-tanning-neoforge-1.21.1-1.4.1.jar",
-   "size": 1047129,
-   "sha256": "8f28c7c4976e27511f64131b62e07f39b49685ad25292f7e4109701355ef16dd",
+   "path": "mods/immersive-tanning-neoforge-1.21.1-1.4.1-empirecraft.1.jar",
+   "size": 1047133,
+   "sha256": "f699b629fac9b5b78b8622ce4e9c31abea071420240d628d0cdc4759b5e1974e",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive-tanning-neoforge-1.21.1-1.4.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive-tanning-neoforge-1.21.1-1.4.1-empirecraft.1.jar"
    ]
   },
   {
