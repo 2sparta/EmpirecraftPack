@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798752601,
- "commit": "e7422b5f32ee4e29358fcfe349bbd8e9b45f9a34",
+ "sequence": 1798752701,
+ "commit": "66e8cfd1bd1301dcc037c03287c5c42f9ed76fb2",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
