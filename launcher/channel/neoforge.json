@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798709056,
- "commit": "159d14e70989f351549f2df491a4386f209ed41b",
+ "sequence": 1798709233,
+ "commit": "3b5e46c052290d39a492dba973586ecd64268c30",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3601,11 +3601,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-armory-2.0.0.jar",
-   "size": 2089906,
-   "sha256": "eff971c3a33e0820749ac202fb0108350a7ecfb707c9420edfbb330e792ee126",
+   "path": "mods/empirecraft-armory-2.0.1.jar",
+   "size": 2098999,
+   "sha256": "6f6b1181da7822d1cc410d5d084deee54adcd01278f511096e6981748d520308",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.0.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.0.1.jar"
    ]
   },
   {
