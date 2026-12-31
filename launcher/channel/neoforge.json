@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798722306,
- "commit": "f770776d23b4ae8abb9eb3f773190cb004a71b10",
+ "sequence": 1798722402,
+ "commit": "7d926a73811dfb57f3dc125ec53fe1768464bcdc",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3602,8 +3602,8 @@
   },
   {
    "path": "mods/empirecraft-armory-2.0.1.jar",
-   "size": 2098999,
-   "sha256": "6f6b1181da7822d1cc410d5d084deee54adcd01278f511096e6981748d520308",
+   "size": 2100238,
+   "sha256": "83e7649820848f60013e7d5dcb5d802b4c56dab8d7ebafdb947c84d3a8c41aa8",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.0.1.jar"
    ]
@@ -3650,8 +3650,8 @@
   },
   {
    "path": "mods/empirecraft-content-policy-1.2.8.jar",
-   "size": 109804,
-   "sha256": "0f6baa34fbdb28f46aec70202c4d8add0715a07b7fc8d9a451d8177e850f8921",
+   "size": 109109,
+   "sha256": "92649a8b6fc8d9c2c53085ec2f6f717c5a75afc39cdfcfa1c76d517175d9a6d9",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-policy-1.2.8.jar"
    ]
@@ -3706,8 +3706,8 @@
   },
   {
    "path": "mods/empirecraft-flags-1.0.0.jar",
-   "size": 9216,
-   "sha256": "479f1510bad2dec95834f16ea5e6c2c62a99cfc4f6e68bb1c8494cc577555dae",
+   "size": 9953,
+   "sha256": "6df544e8c2b6b2747475e7134ac414314eefcd8f650719dfad268ccdc467f7d7",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-flags-1.0.0.jar"
    ]
@@ -3722,8 +3722,8 @@
   },
   {
    "path": "mods/empirecraft-forging-1.2.5.jar",
-   "size": 59567,
-   "sha256": "4f43cd71aba5325939ca7695d900553f69b094527538a5fc8168e8b62c49cbc3",
+   "size": 60620,
+   "sha256": "923f2bca4b72edbaf2507cea765887f250f6cf124347df2bbc824cba14261674",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-forging-1.2.5.jar"
    ]
@@ -3882,8 +3882,8 @@
   },
   {
    "path": "mods/empirecraft-tfc-1.1.5.jar",
-   "size": 104273,
-   "sha256": "4f9c9eb8f5fd4bb4d743d88be0e7ee25ad3b0afee5efd394532c78f63b1c6106",
+   "size": 112989,
+   "sha256": "e1a585c41afe541fbe2dfe7b2407cd4b6f6467628a874d65ecf5922f72f443c4",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-1.1.5.jar"
    ]
