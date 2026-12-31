@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798707812,
- "commit": "1d0edeaee121b2c67622df36add50b931b1add95",
+ "sequence": 1798709056,
+ "commit": "159d14e70989f351549f2df491a4386f209ed41b",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -4650,8 +4650,8 @@
   },
   {
    "path": "options.txt",
-   "size": 3214,
-   "sha256": "1a50e1915141f9f1605cf3c3570a5f8f2484e118b91843a4cf00d85111c5b7db",
+   "size": 3338,
+   "sha256": "ab6c2ce0405be9fbc365b3e71aadf1816b09f25e35f4fd8548d931f1e0c1e169",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/options.txt"
    ],
@@ -4691,9 +4691,9 @@
   }
  ],
  "launcher": {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "size": 11824640,
-  "sha256": "cda3be7d2849abd4f65044a7065046ba2f89aa6a50f916741a5bfeabf5fc2174",
+  "sha256": "e58f280c31edd3bd410c1d14d4247656aeeb6540369aed60f010140c7bbd8acb",
   "urls": [
    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/launcher/EmpireCraft.exe"
   ]
