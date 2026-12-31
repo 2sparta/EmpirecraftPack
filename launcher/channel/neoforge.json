@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798743358,
- "commit": "e4c69b50cf393593138e1eda290ca2e87eb71156",
+ "sequence": 1798745319,
+ "commit": "74f1c0d2e220f878aa3568754bf0252906be9452",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3737,11 +3737,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-garmider-combat-1.2.4.jar",
-   "size": 59170,
-   "sha256": "600293bb2bad3278cd4268e6b567f659ef7886ee57e440cba9e59ddfd0096974",
+   "path": "mods/empirecraft-garmider-combat-1.3.0.jar",
+   "size": 65537,
+   "sha256": "9d4d031e9b33d0571fd88b2599fe4d10b856d687a5e11b75b8d5352ca5d74c20",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.2.4.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.3.0.jar"
    ]
   },
   {
