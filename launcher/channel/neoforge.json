@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798719770,
- "commit": "75a7c82a4c94413b6ec94f1c62b80c8bf240df9b",
+ "sequence": 1798722306,
+ "commit": "f770776d23b4ae8abb9eb3f773190cb004a71b10",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3609,11 +3609,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-atlas-2.4.1-neoforge.jar",
-   "size": 574200,
-   "sha256": "465f3160137fbccef2faf790f6d5e67e9a08a002caa668ffc5b65c15090dce54",
+   "path": "mods/empirecraft-atlas-2.5.0-neoforge.jar",
+   "size": 584940,
+   "sha256": "17f468aa19da11f3f85dce2694567e2b496d7f7d7cca7f07233f12496d60c890",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.4.1-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.5.0-neoforge.jar"
    ]
   },
   {
@@ -3801,11 +3801,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-menu-art-1.12.1.jar",
-   "size": 1868145,
-   "sha256": "f029a23b8f89ba85342e783748e7919435ad5a696896928f0fa0f9f99ecaf807",
+   "path": "mods/empirecraft-menu-art-1.12.2.jar",
+   "size": 1869438,
+   "sha256": "81b846a55122e2dd5c480138e614824655f906cc306b1d8956947002c1bdbe9c",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-menu-art-1.12.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-menu-art-1.12.2.jar"
    ]
   },
   {
