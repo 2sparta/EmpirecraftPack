@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798724496,
- "commit": "44adc688650f269d8922da2ac8de88919e649aeb",
+ "sequence": 1798743358,
+ "commit": "e4c69b50cf393593138e1eda290ca2e87eb71156",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3601,11 +3601,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-armory-2.0.1.jar",
-   "size": 2100238,
-   "sha256": "83e7649820848f60013e7d5dcb5d802b4c56dab8d7ebafdb947c84d3a8c41aa8",
+   "path": "mods/empirecraft-armory-2.1.0.jar",
+   "size": 2879698,
+   "sha256": "3878a2aaac32590d4456fbd5b39fab8f2b05d265deb8b4ee01b354606ff4affe",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.0.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.1.0.jar"
    ]
   },
   {
@@ -3614,6 +3614,14 @@
    "sha256": "17f468aa19da11f3f85dce2694567e2b496d7f7d7cca7f07233f12496d60c890",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.5.0-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-boards-1.1.0.jar",
+   "size": 271357,
+   "sha256": "7df7391e7b5b262f5b3b3ea8743890b7d1217a2db72a5a30e379f6321197c2c0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-boards-1.1.0.jar"
    ]
   },
   {
@@ -3833,11 +3841,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.6.6.jar",
-   "size": 527953,
-   "sha256": "ba0fb4e553166625989b8ce805a0e80ab13b19ba6d75bfda8fb68fe2bf072bf2",
+   "path": "mods/empirecraft-perelom-1.21.1-1.7.0.jar",
+   "size": 618848,
+   "sha256": "7956370dada6141adaee35074631e5c8727f1f0df7eec751734ccdf5c0b519d6",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.6.6.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.7.0.jar"
    ]
   },
   {
@@ -3889,11 +3897,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-tfc-delight-1.1.0.jar",
-   "size": 144930,
-   "sha256": "889f58579a26ab1b05ebb312dfbcc55c13669c896c168ecd5d1b27c454c54b12",
+   "path": "mods/empirecraft-tfc-delight-1.2.0.jar",
+   "size": 150410,
+   "sha256": "3532208cf47c909f05eb18e91a077c2dc49353f85d1723200b669fca532ff932",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-delight-1.1.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-delight-1.2.0.jar"
    ]
   },
   {
