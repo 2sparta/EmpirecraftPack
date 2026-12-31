@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798713981,
- "commit": "b484e5cdc3e545a892be4767c71dd8646fb46704",
+ "sequence": 1798719670,
+ "commit": "08d5f9f210bbed35ab44a61710933deb515325a0",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3649,11 +3649,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-content-policy-1.2.7.jar",
-   "size": 108745,
-   "sha256": "ded80f012c37806da93ac51d801d7a6c23e9c74b88d4570ee5454459691de216",
+   "path": "mods/empirecraft-content-policy-1.2.8.jar",
+   "size": 109804,
+   "sha256": "0f6baa34fbdb28f46aec70202c4d8add0715a07b7fc8d9a451d8177e850f8921",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-policy-1.2.7.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-policy-1.2.8.jar"
    ]
   },
   {
