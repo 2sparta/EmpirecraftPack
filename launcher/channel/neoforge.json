@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798707712,
- "commit": "3c984a19ea54fe0df09885a2f950a2363a3014e9",
+ "sequence": 1798707812,
+ "commit": "1d0edeaee121b2c67622df36add50b931b1add95",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -72,8 +72,8 @@
   },
   {
    "path": "config/immersive_smithing-server.toml",
-   "size": 21505,
-   "sha256": "6d725faf8da8d789d0af9b4898d3b7779b23d7b4d0dc234ee63be9985fec1669",
+   "size": 21156,
+   "sha256": "407f1b190ea932039529c703536c09548d463ef954ad356b211d8f76a084c08c",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/immersive_smithing-server.toml"
    ],
@@ -4650,8 +4650,8 @@
   },
   {
    "path": "options.txt",
-   "size": 3159,
-   "sha256": "9196c46edbee4a82e9de8e15c3af9c37e5d9c21686fcc207a185e4ace19b00c0",
+   "size": 3214,
+   "sha256": "1a50e1915141f9f1605cf3c3570a5f8f2484e118b91843a4cf00d85111c5b7db",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/options.txt"
    ],
