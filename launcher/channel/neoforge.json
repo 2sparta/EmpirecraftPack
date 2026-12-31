@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798719670,
- "commit": "08d5f9f210bbed35ab44a61710933deb515325a0",
+ "sequence": 1798719770,
+ "commit": "75a7c82a4c94413b6ec94f1c62b80c8bf240df9b",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -4578,8 +4578,8 @@
   },
   {
    "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
-   "size": 8175757,
-   "sha256": "fdaf183770313b3b47a38e9fcf1c988ebedfea6cc4113066ee0bffb7d441e8ff",
+   "size": 8195447,
+   "sha256": "44d7e2d196715b4ff286b112d27f48ac4d984f400c2574453bd34daaef39abe9",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar"
    ]
