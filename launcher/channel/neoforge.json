@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798713894,
- "commit": "4ec323b07562d0fa70291a3f1c1a679a8b623d4e",
+ "sequence": 1798713981,
+ "commit": "b484e5cdc3e545a892be4767c71dd8646fb46704",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -594,8 +594,8 @@
   },
   {
    "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_beetroots.json",
-   "size": 185,
-   "sha256": "54dcb7a085b6a9a049d967a0f2962007075f580a3b8e4c2371cc2a6b7adeb2a5",
+   "size": 30,
+   "sha256": "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_beetroots.json"
    ]
@@ -610,8 +610,8 @@
   },
   {
    "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_carrots.json",
-   "size": 235,
-   "sha256": "df3551d19e539da8085d0fdcd7b172b468afea7e9f4f7a317c5e9cb6125ee506",
+   "size": 30,
+   "sha256": "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_carrots.json"
    ]
@@ -626,8 +626,8 @@
   },
   {
    "path": "kubejs/data/farmersdelight/neoforge/biome_modifier/wild_potatoes.json",
-   "size": 236,
-   "sha256": "5714052d2fce395a4f315e7e216d6b9ed6677358965639ce69139a46332d606a",
+   "size": 30,
+   "sha256": "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/neoforge/biome_modifier/wild_potatoes.json"
    ]
