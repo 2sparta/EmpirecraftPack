@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798660547,
- "commit": "39e7045a3751a9672762f05acb78d87f32ee428d",
+ "sequence": 1798698083,
+ "commit": "c8e04bad6f60c57bba0f13a3e637474d31ba256d",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3792,11 +3792,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-menu-art-1.12.0.jar",
-   "size": 1626676,
-   "sha256": "ba0bea1b7ca09588cc890a0464cbbe38dfdd70b84321bb104a150c07ecb15103",
+   "path": "mods/empirecraft-menu-art-1.12.1.jar",
+   "size": 1868145,
+   "sha256": "f029a23b8f89ba85342e783748e7919435ad5a696896928f0fa0f9f99ecaf807",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-menu-art-1.12.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-menu-art-1.12.1.jar"
    ]
   },
   {
