@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798698187,
- "commit": "adac83d9af599f02f16ea5a6566c3015a2da803a",
+ "sequence": 1798707712,
+ "commit": "3c984a19ea54fe0df09885a2f950a2363a3014e9",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -67,6 +67,15 @@
    "sha256": "2891f6febf31b888c9c14814b2441a89ff478e53c2bf3b79305440fc4ad5b611",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/handson_delight.properties"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/immersive_smithing-server.toml",
+   "size": 21505,
+   "sha256": "6d725faf8da8d789d0af9b4898d3b7779b23d7b4d0dc234ee63be9985fec1669",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/immersive_smithing-server.toml"
    ],
    "keep": true
   },
@@ -3592,11 +3601,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-armory-1.3.3.jar",
-   "size": 93905,
-   "sha256": "7ed9a431b5d99497436c5225afc92c3abe6d916db4daf078385818c3a4a83e68",
+   "path": "mods/empirecraft-armory-2.0.0.jar",
+   "size": 2089906,
+   "sha256": "eff971c3a33e0820749ac202fb0108350a7ecfb707c9420edfbb330e792ee126",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-1.3.3.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.0.0.jar"
    ]
   },
   {
@@ -3744,11 +3753,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-immersive-crafts-1.1.1.jar",
-   "size": 10077,
-   "sha256": "28498cf25f6a7d23d6d0183974e84ef3951d57102a55379ee83c736546d8b11d",
+   "path": "mods/empirecraft-immersive-crafts-1.2.0.jar",
+   "size": 37032,
+   "sha256": "685b9a26419423712cdbe7dcb11933fd6ffa99cbd2e42bad31b9a0fec977402f",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-immersive-crafts-1.1.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-immersive-crafts-1.2.0.jar"
    ]
   },
   {
@@ -3864,11 +3873,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.15.jar",
-   "size": 674314,
-   "sha256": "89c0d24dfe2f25c0bf5d37b5b86c886c9efe0ba1a4ebd68a6e330a27b0b26914",
+   "path": "mods/empirecraft-survival-1.3.16.jar",
+   "size": 690587,
+   "sha256": "404394f7290357b3a71ea281caace737e81ce6452dbcd8764b1e54952d2964f3",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.15.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.16.jar"
    ]
   },
   {

@@ -26,7 +26,7 @@ key_key.garmider.toggle_grip:key.keyboard.g
 key_key.garmider.show_doll:key.keyboard.unknown
 key_key.garmider.help_overlay:key.keyboard.unknown
 key_key.garmider.debug_overlay:key.keyboard.unknown
-key_key.empirecraft_stamina.visor:key.keyboard.h
+key_key.empirecraft_stamina.visor:key.keyboard.h:SHIFT
 key_key.epicknights_open_helms.toggle_helmet:key.keyboard.h:ALT
 key_key.siegeworks.barrel_sight:key.keyboard.v:ALT
 key_key.createbigcannons.pitch_mode:key.keyboard.c:ALT
@@ -60,7 +60,8 @@ key_iris.keybind.reload:key.keyboard.apostrophe:CONTROL
 key_iris.keybind.toggleShaders:key.keyboard.slash:ALT
 key_iris.keybind.shaderPackSelection:key.keyboard.backslash:ALT
 key_key.kubejs.kubedex:key.keyboard.unknown
-key_key.immersive_jewelry.handbook:key.keyboard.unknown
+key_key.immersive_smithing.help:key.keyboard.h
+key_key.immersive_jewelry.handbook:key.keyboard.j:CONTROL
 key_key.skill.text:key.keyboard.unknown
 key_weaversparadise.keybind.trinket_sound:key.keyboard.unknown
 key_placebo.toggleTrails:key.keyboard.unknown
