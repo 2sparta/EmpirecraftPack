@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798823656,
- "commit": "6cfadb0b6f2e46cb558afd212f4f528167f702fc",
+ "sequence": 1798832714,
+ "commit": "f984234051c3db3715cac0ba82a3dfc1564294ea",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -80,11 +80,29 @@
    "keep": true
   },
   {
+   "path": "config/livestock-overhaul-common.toml",
+   "size": 11380,
+   "sha256": "2ad13c6b91774aa50147b46053fea5813514f8063ccb0fefb44500cc15542b74",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/livestock-overhaul-common.toml"
+   ],
+   "keep": true
+  },
+  {
    "path": "config/nirvana-common.toml",
    "size": 1785,
    "sha256": "db95345fd73810fea71451685a2e44a9058ad25f91eb3876dfabc41777db9580",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/nirvana-common.toml"
+   ],
+   "keep": true
+  },
+  {
+   "path": "config/recruits-server.toml",
+   "size": 16038,
+   "sha256": "f9e28e3234ce7c697ab6c5d749a9c0a4aeb881ec73fb71c915cc7a92427afb66",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/config/recruits-server.toml"
    ],
    "keep": true
   },
@@ -353,6 +371,14 @@
    ]
   },
   {
+   "path": "kubejs/data/dragnlivestock/loot_table/entities/o_sheep_tfc.json",
+   "size": 728,
+   "sha256": "b875e413dbdd3e9a4e93f00f65be93c33bef97a195a43c3c3e49594457c931e4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/dragnlivestock/loot_table/entities/o_sheep_tfc.json"
+   ]
+  },
+  {
    "path": "kubejs/data/ecologics/neoforge/biome_modifier/add_beach_features.json",
    "size": 175,
    "sha256": "2e225937e0c23a8b1fe5ba0928506a18bd2d5d316d5b518cb270940cff9cd01c",
@@ -478,6 +504,14 @@
    "sha256": "8c26256b3cb737d08948570b14ae7c9da7c988bbc43fc80c78fab696474680d3",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/neoforge/biome_modifier/remove_vanilla_animals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/recipe/husbandry/yarn_from_staple.json",
+   "size": 424,
+   "sha256": "0792e522d2708035b530f064faee21acc18c6a9178e38d1c9d77ab26a214ee47",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/recipe/husbandry/yarn_from_staple.json"
    ]
   },
   {
@@ -3073,6 +3107,86 @@
    ]
   },
   {
+   "path": "kubejs/data/tfc/loot_table/entities/camel.json",
+   "size": 927,
+   "sha256": "0b4d83e54bb603307f89d3bf904ee5bbdda3aaa0fbc3145351e3aec329a2f97f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/camel.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/loot_table/entities/chicken.json",
+   "size": 732,
+   "sha256": "ef1e80c9569127b89794a197fa169c96d9322ccc495a07e1274d167b0f1e45fb",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/chicken.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/loot_table/entities/cow.json",
+   "size": 922,
+   "sha256": "e50f7553c9047ba8b977ae91df2a1be23aa5eba8fc1d0a9536eebe92ad1b7e86",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/cow.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/loot_table/entities/donkey.json",
+   "size": 929,
+   "sha256": "2839c63dc2fa27d83f929e0a1693f0cb26c97bec2f84213abfe419aa4a9d7886",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/donkey.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/loot_table/entities/goat.json",
+   "size": 3256,
+   "sha256": "6052084c455c216c59e32caec3eee15ff5b91ae3bfb3a448c54e9b6e9c5c4713",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/goat.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/loot_table/entities/horse.json",
+   "size": 929,
+   "sha256": "400c47f05a9e942b0b36f522ae409e3ef0c896a08d9740b7dddc63c7ddb89e00",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/horse.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/loot_table/entities/llama.json",
+   "size": 934,
+   "sha256": "06a5023e57ad5c80738c6f4a6a3e95f79ce3f44a60edd0ef1ffe574ea15d46fa",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/llama.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/loot_table/entities/mule.json",
+   "size": 929,
+   "sha256": "400c47f05a9e942b0b36f522ae409e3ef0c896a08d9740b7dddc63c7ddb89e00",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/mule.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/loot_table/entities/pig.json",
+   "size": 923,
+   "sha256": "bfe18a2a7e8374a496ad8911f6bbe9da674beda94357dd3711a8ef837937a090",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/pig.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/loot_table/entities/rabbit.json",
+   "size": 923,
+   "sha256": "d16d8e31fd217e85130248ba46c2f8d64e87ada099ca97032c07572ca7bbf2dc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/loot_table/entities/rabbit.json"
+   ]
+  },
+  {
    "path": "kubejs/data/tfc/recipe/quern/flora_black_dye_from_charcoal.json",
    "size": 114,
    "sha256": "9b63ea02e02bf1d130751fb48829261ac1fe365a02eb0e27a4b915c42fc3a2f1",
@@ -3502,6 +3616,78 @@
    "sha256": "cea8ae24d3b72a85f6fd4229a7076b22dc3ad0e17af94632a39d805d3c47b4e2",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/recipe/quern/flora_yellow_dye_from_sunflower.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/entity_type/dairy_animals.json",
+   "size": 430,
+   "sha256": "db2fcfc121de7b08b8be296d8e6f77cd5ae01298ba71a081fae6459ff6930ae2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/entity_type/dairy_animals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/entity_type/farm_animals.json",
+   "size": 820,
+   "sha256": "ec88d9b3c12ff8f1036c1b3b66df92fb58ed161263217233e0b1eba66201dda4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/entity_type/farm_animals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/entity_type/hunted_by_cats.json",
+   "size": 170,
+   "sha256": "dbb6d6d1de6337223d39dd84a1b78d71df2c124ab845e7a67201e6e504f5243d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/entity_type/hunted_by_cats.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/entity_type/hunted_by_dogs.json",
+   "size": 103,
+   "sha256": "a62426bc81414be0d626ba0cf346df6e87caf6ed490cfaffcc6834dd0da242b4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/entity_type/hunted_by_dogs.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/entity_type/hunted_by_land_predators.json",
+   "size": 752,
+   "sha256": "afdd9068cd459d21b13ea6d0c76983a42072fde89e48393cffc46aa67aad6265",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/entity_type/hunted_by_land_predators.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/entity_type/oviparous_animals.json",
+   "size": 104,
+   "sha256": "ac64088cc99ef83d0bb85350d6b7d82a8f3bb1691d5f19ed677e98d8adc1fc3d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/entity_type/oviparous_animals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/entity_type/rideable_animals.json",
+   "size": 297,
+   "sha256": "a5aa25222fdef9556e964c278bd922d9bf831f705ae9ea2330f2cd7002b0460c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/entity_type/rideable_animals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/entity_type/shearable_animals.json",
+   "size": 167,
+   "sha256": "07b3709bb4522d3af0b165aedf0a4d74c45c27f145d5b885eca6bec0f4a172cb",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/entity_type/shearable_animals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/tfc/tags/entity_type/wild_prey_animals.json",
+   "size": 103,
+   "sha256": "a62426bc81414be0d626ba0cf346df6e87caf6ed490cfaffcc6834dd0da242b4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/tags/entity_type/wild_prey_animals.json"
    ]
   },
   {
@@ -4129,11 +4315,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-atlas-2.7.0-neoforge.jar",
-   "size": 1036521,
-   "sha256": "ad0a85b8124702a3898bdb2a771595ad4c391494ceb349288fec4b2b9d443969",
+   "path": "mods/empirecraft-atlas-2.8.0-neoforge.jar",
+   "size": 1039858,
+   "sha256": "ab1431324db9e894cda33d7a3f34b1d5a116a45e878095fae4815ff576b54f62",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.7.0-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.8.0-neoforge.jar"
    ]
   },
   {
@@ -4166,14 +4352,6 @@
    "sha256": "14e0bacc33ff14b720c7071d6a6c5fed553a67f59b8ab9b138525fdc00a493af",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-client-debug-1.1.0.jar"
-   ]
-  },
-  {
-   "path": "mods/empirecraft-coins-1.0.0.jar",
-   "size": 14430,
-   "sha256": "626dfb34682d96e2e91ee07a2a51e06cc5158cf75f51de8b706843d14f17ee2b",
-   "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-coins-1.0.0.jar"
    ]
   },
   {
@@ -4214,6 +4392,14 @@
    "sha256": "8040081db4f622d073fdbfa706de6e1ee1c3161b9fe71fc99bba8d8a625db1d2",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-drinks-1.0.0.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-economy-1.0.0.jar",
+   "size": 317327,
+   "sha256": "6278f173b2809292ab41b8d345cc4a111b5f55a7baf0426059681b9221ed7f53",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-economy-1.0.0.jar"
    ]
   },
   {
@@ -4441,11 +4627,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-towns-1.16.0.jar",
-   "size": 220364,
-   "sha256": "3c3f07d1bc52cb25731245bdd336f2b1a851af031abc74f25984ee653c4dac94",
+   "path": "mods/empirecraft-towns-1.16.1.jar",
+   "size": 220532,
+   "sha256": "8d1d6bbd5cd298f101f47a37257b487edd8ef4776121bd42d0ec9f9b64ee9b83",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-towns-1.16.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-towns-1.16.1.jar"
    ]
   },
   {
@@ -4473,11 +4659,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-wildlife-1.3.6.jar",
-   "size": 257750,
-   "sha256": "b17f082be51a078a021cf9d4a24e2561d38c9273f8f94abc866504b2c9a996c7",
+   "path": "mods/empirecraft-wildlife-1.4.0.jar",
+   "size": 265364,
+   "sha256": "ffd14f961b9d46dbd0f0d3c6a41cab2724e608e75a78177728e14bccf770f732",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.6.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.4.0.jar"
    ]
   },
   {
@@ -5129,11 +5315,11 @@
    ]
   },
   {
-   "path": "mods/townyrecruits-1.5.2-empirecraft.25.jar",
-   "size": 12063935,
-   "sha256": "2d0705495dce1fa2c5ae3a3e3e97811cf7c1dad5afdaf1c7a875c1139fa26cb0",
+   "path": "mods/townyrecruits-1.5.2-empirecraft.26.jar",
+   "size": 19615719,
+   "sha256": "a07c0b3624adeb893fb287c9bb0d487642d409bab1bf0d0e3af7bbb2d7efae94",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/townyrecruits-1.5.2-empirecraft.25.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/townyrecruits-1.5.2-empirecraft.26.jar"
    ]
   },
   {
