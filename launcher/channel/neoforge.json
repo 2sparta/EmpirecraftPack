@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798754417,
- "commit": "bd2b8eedd9440d8840fe2b790f9aa5a03367e925",
+ "sequence": 1798789214,
+ "commit": "4ed5752662d3be8348c95ce5985b72cb9e44a5eb",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -177,6 +177,14 @@
    ]
   },
   {
+   "path": "kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/en_us/entries/survival/water.json",
+   "size": 1106,
+   "sha256": "0353e0065b469be14cb4ac3550523d4054d7f0cd52ce4f4d475b724a5fe0ab10",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/en_us/entries/survival/water.json"
+   ]
+  },
+  {
    "path": "kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/uk_ua/entries/drinks/tea_kitchen.json",
    "size": 4223,
    "sha256": "a3617c988fe91bd2427fda6d207c6ff55f02464d3681f588551bccd31a5709b4",
@@ -190,6 +198,30 @@
    "sha256": "424ce7228ac1cfa8028d0aab6c84e7e79d10e05a136fba5322522ee4e9c6604c",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/uk_ua/entries/metals/thirtyyearswar.json"
+   ]
+  },
+  {
+   "path": "kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/uk_ua/entries/survival/water.json",
+   "size": 1702,
+   "sha256": "936c35aafea88725c7ab69acc241633535425ba5953aaf5b328ab150d72962cb",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/assets/empirecraft_guidebook/patchouli_books/handbook/uk_ua/entries/survival/water.json"
+   ]
+  },
+  {
+   "path": "kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/empirecraft/water.json",
+   "size": 1139,
+   "sha256": "532beba86245c856ee3fbc4acb6c99c4d3bedaa2f5afe4fc5a75a603a889fb9e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/empirecraft/water.json"
+   ]
+  },
+  {
+   "path": "kubejs/assets/tfc/patchouli_books/field_guide/uk_ua/entries/empirecraft/water.json",
+   "size": 1707,
+   "sha256": "00ada98c1c92ab2df3165e11728905f74e25ef33860a1340cb4d4589f84dfc51",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/assets/tfc/patchouli_books/field_guide/uk_ua/entries/empirecraft/water.json"
    ]
   },
   {
@@ -3114,8 +3146,8 @@
   },
   {
    "path": "kubejs/server_scripts/zzzzzzzzzzzzzzzzzz_empirecraft_age_cuts.js",
-   "size": 3798,
-   "sha256": "717621ba505b3acb393cbf8b6a412a4388d7f2e16241c6875afe815a439a2812",
+   "size": 10873,
+   "sha256": "f0e8df4dd01bcb4cc4d2027b3e8c114eb7ebc80d6e332f7d476c07f9feccfd17",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzzzzzzzz_empirecraft_age_cuts.js"
    ]
@@ -3934,6 +3966,14 @@
    "sha256": "85bf36fb620b2fa7faeb0afe082055d34ff7d711c91b99c108a74395732db094",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-townymap-1.16.0-neoforge.jar"
+   ]
+  },
+  {
+   "path": "mods/empirecraft-water-1.0.0.jar",
+   "size": 13059,
+   "sha256": "e11aaf0759a7fdb5ffc5a4e30d4d0ea45850cb266ae5e7da8f856ee7d921af6f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-water-1.0.0.jar"
    ]
   },
   {
