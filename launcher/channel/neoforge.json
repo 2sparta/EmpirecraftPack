@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798797471,
- "commit": "a2f1197c143a6c9c474aac544bfbc9b6ae81f704",
+ "sequence": 1798797713,
+ "commit": "ab597838a46a72cfd5df0ac822f23cf2e1536f5c",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3921,19 +3921,19 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.20.jar",
-   "size": 704752,
-   "sha256": "d6fb617cafa72a3a26cba65640e6f1fb3fd6a585b03efb37e444727828dc58de",
+   "path": "mods/empirecraft-survival-1.3.21.jar",
+   "size": 704215,
+   "sha256": "d24d63f35679586bee881282fc36a1cfd9db925c82e479d3d1aea13b7fcc7fea",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.20.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.21.jar"
    ]
   },
   {
-   "path": "mods/empirecraft-tfc-1.1.5.jar",
-   "size": 112989,
-   "sha256": "e1a585c41afe541fbe2dfe7b2407cd4b6f6467628a874d65ecf5922f72f443c4",
+   "path": "mods/empirecraft-tfc-1.1.6.jar",
+   "size": 112496,
+   "sha256": "c79344045856dd1cdd32fd277bd13b452aefa1667d9bf0f2900d6545bb83def7",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-1.1.5.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-1.1.6.jar"
    ]
   },
   {
