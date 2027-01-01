@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798800961,
- "commit": "ae5193f35ba6e9268eb36536eab0e812e5fd15ad",
+ "sequence": 1798812175,
+ "commit": "12e2491cafb22909cb9e8c54f8fa1d99b1fe8bd5",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3641,11 +3641,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-atlas-2.6.0-neoforge.jar",
-   "size": 995044,
-   "sha256": "a9a78663f757d6248de3a425be0cb2259e7009415c2375eae2b666b5288731ac",
+   "path": "mods/empirecraft-atlas-2.7.0-neoforge.jar",
+   "size": 1036521,
+   "sha256": "ad0a85b8124702a3898bdb2a771595ad4c391494ceb349288fec4b2b9d443969",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.6.0-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.7.0-neoforge.jar"
    ]
   },
   {
@@ -3697,11 +3697,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-content-trim-1.1.2.jar",
-   "size": 16148,
-   "sha256": "01d370585f37c0e8b844caa1c268c1f090fbc1a007343ec6262004c1c689972b",
+   "path": "mods/empirecraft-content-trim-1.1.3.jar",
+   "size": 14422,
+   "sha256": "c4c4cde846fa80c01ae0e98338b8cd323030e38d67fe6a68b5f7f7c4032d8e43",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-trim-1.1.2.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-trim-1.1.3.jar"
    ]
   },
   {
@@ -3785,11 +3785,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-handbook-1.0.9-neoforge.jar",
-   "size": 754062,
-   "sha256": "12859cb9411f84938e4e3c17440db8a578e9f9376f5687d08a350b8ed88f3583",
+   "path": "mods/empirecraft-handbook-1.0.10-neoforge.jar",
+   "size": 755605,
+   "sha256": "3c2a78ffeb2db215d8919e184675faa3d67235e094828b3fbf8c16837f8de3f0",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-handbook-1.0.9-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-handbook-1.0.10-neoforge.jar"
    ]
   },
   {
@@ -3801,11 +3801,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-immersive-crafts-1.3.0.jar",
-   "size": 59829,
-   "sha256": "4bbdc4605b0dab13a9811c7e40b4e09a8dd9e73a0c7aada76aa688636e124376",
+   "path": "mods/empirecraft-immersive-crafts-1.3.1.jar",
+   "size": 60598,
+   "sha256": "b3661675776e5f85095cf9063f8251295a2d852ac157b4696b0b0b37042b2950",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-immersive-crafts-1.3.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-immersive-crafts-1.3.1.jar"
    ]
   },
   {
@@ -3857,11 +3857,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-no-end-1.1.3.jar",
-   "size": 177844,
-   "sha256": "79f9b61e0bc9b5a2377bdd9146194338fedfd914731aadc1099ab41335b39ae6",
+   "path": "mods/empirecraft-no-end-1.1.4.jar",
+   "size": 173877,
+   "sha256": "5d9d7a283b69953bedac8ead28067fcc3ae1f89829150c69226d95c2e2db6d70",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-no-end-1.1.3.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-no-end-1.1.4.jar"
    ]
   },
   {
@@ -3873,19 +3873,19 @@
    ]
   },
   {
-   "path": "mods/empirecraft-pack-fixes-1.21.1-1.3.9.jar",
-   "size": 1998082,
-   "sha256": "20fab82259668126778ca901702df95c66d44a962ea2215a6b6d167826e25546",
+   "path": "mods/empirecraft-pack-fixes-1.21.1-1.3.10.jar",
+   "size": 1963866,
+   "sha256": "1223815e130171647ab5ce1b3cb1e818131e66484138514a0ea0da8ccf480ef0",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-pack-fixes-1.21.1-1.3.9.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-pack-fixes-1.21.1-1.3.10.jar"
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.10.1.jar",
-   "size": 719909,
-   "sha256": "acbcb78b22f374f6c575a0459cd3caca34f1738d9a91b2172d856f9afe3666c6",
+   "path": "mods/empirecraft-perelom-1.21.1-1.10.2.jar",
+   "size": 716767,
+   "sha256": "7f3720200bf3192fc78551a672e20f0b03b6277901beff6892e8f31d068e87fd",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.10.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.10.2.jar"
    ]
   },
   {
@@ -3921,19 +3921,19 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.21.jar",
-   "size": 704215,
-   "sha256": "d24d63f35679586bee881282fc36a1cfd9db925c82e479d3d1aea13b7fcc7fea",
+   "path": "mods/empirecraft-survival-1.3.22.jar",
+   "size": 684756,
+   "sha256": "0a3999440599e786a6f1ddaf9356e9550f3b7b1e58d991d1baa0a212edd5a1d0",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.21.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.22.jar"
    ]
   },
   {
-   "path": "mods/empirecraft-tfc-1.1.6.jar",
-   "size": 112496,
-   "sha256": "c79344045856dd1cdd32fd277bd13b452aefa1667d9bf0f2900d6545bb83def7",
+   "path": "mods/empirecraft-tfc-1.1.7.jar",
+   "size": 112440,
+   "sha256": "6f9780805a21e90a9d8a067ab7a1ecaae23c6dcc83953084410f16851871b149",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-1.1.6.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-1.1.7.jar"
    ]
   },
   {
@@ -3953,11 +3953,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-towns-1.15.4.jar",
-   "size": 215936,
-   "sha256": "91bd00c01aa1d8231a7bad73641dacd91499f798becce8174b14a315559d6f75",
+   "path": "mods/empirecraft-towns-1.16.0.jar",
+   "size": 220364,
+   "sha256": "3c3f07d1bc52cb25731245bdd336f2b1a851af031abc74f25984ee653c4dac94",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-towns-1.15.4.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-towns-1.16.0.jar"
    ]
   },
   {
@@ -3985,11 +3985,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-wildlife-1.3.5.jar",
-   "size": 257619,
-   "sha256": "61090b5b33158a2b63b9f53f8b8cb38e82f5430d46dcc24bf1e1f09664bfe973",
+   "path": "mods/empirecraft-wildlife-1.3.6.jar",
+   "size": 257750,
+   "sha256": "b17f082be51a078a021cf9d4a24e2561d38c9273f8f94abc866504b2c9a996c7",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.5.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-wildlife-1.3.6.jar"
    ]
   },
   {
@@ -4001,11 +4001,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-world-rules-1.0.2.jar",
-   "size": 22827,
-   "sha256": "55047efe6282ae415096126d4fdaa510f48eeacc639cee4fde53979b89ee1713",
+   "path": "mods/empirecraft-world-rules-1.0.3.jar",
+   "size": 22681,
+   "sha256": "5a72bcf70fb280bc8802613a480f4594370238c0397f2ab3dc26299007b49cd9",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-world-rules-1.0.2.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-world-rules-1.0.3.jar"
    ]
   },
   {
@@ -4065,11 +4065,11 @@
    ]
   },
   {
-   "path": "mods/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.1.jar",
-   "size": 1849841,
-   "sha256": "f7e411710172ef8eb103c0205e085193cbb563d9ff19810121e07734c1bdd908",
+   "path": "mods/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.2.jar",
+   "size": 1850800,
+   "sha256": "1894293a6dd708ff57457bd3b2707286118b59afac102e1bd518f92160ebf7b0",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/epicdeathscreen-neoforge-1.21.1-1.1.0-beta.2-empirecraft.2.jar"
    ]
   },
   {
@@ -4617,14 +4617,6 @@
    ]
   },
   {
-   "path": "mods/spawn-4.0.8-1.21.1.jar",
-   "size": 73681357,
-   "sha256": "e0159e36a57ca7318d7f24514ca19f11573d5d6242d2a3bbd36cda7b61e3bb8b",
-   "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/spawn-4.0.8-1.21.1.jar"
-   ]
-  },
-  {
    "path": "mods/structure_layout_optimizer-neoforge-1.0.13.jar",
    "size": 95065,
    "sha256": "6901b4ea78ac7ae91b9ae244b031c897731a32db03f436d22eb00a2ce83f35cf",
@@ -4638,14 +4630,6 @@
    "sha256": "44d7e2d196715b4ff286b112d27f48ac4d984f400c2574453bd34daaef39abe9",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar"
-   ]
-  },
-  {
-   "path": "mods/teallib-1.3.teal.jar",
-   "size": 262609,
-   "sha256": "297004b131df16839a09f97ecd703ea20e89937289e5613d3711e385f9377218",
-   "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/teallib-1.3.teal.jar"
    ]
   },
   {
