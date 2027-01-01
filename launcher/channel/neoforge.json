@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798792193,
- "commit": "8b9420ba0b8dd08b45e43902c23a2145c1f6e242",
+ "sequence": 1798795743,
+ "commit": "37a8d6119ae29c9452b2d620bd75d936824cb956",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3633,11 +3633,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-armory-2.2.0.jar",
-   "size": 2569562,
-   "sha256": "c96de291b79c28678eb4b3b072228502d1da899e83e8738387944715f2fa28ce",
+   "path": "mods/empirecraft-armory-2.3.0.jar",
+   "size": 2653450,
+   "sha256": "c1bc14e60a14193364a4a530951ddf8308d0eb1723857ff73644027e76bd280d",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.2.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-armory-2.3.0.jar"
    ]
   },
   {
@@ -3745,11 +3745,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-flags-1.0.0.jar",
-   "size": 9953,
-   "sha256": "6df544e8c2b6b2747475e7134ac414314eefcd8f650719dfad268ccdc467f7d7",
+   "path": "mods/empirecraft-flags-1.1.0.jar",
+   "size": 21922,
+   "sha256": "9342ac1abcb752b4ffdc6ba51e4ed307fce355452fa7fce771a41e091cf3140b",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-flags-1.0.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-flags-1.1.0.jar"
    ]
   },
   {
@@ -3769,11 +3769,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-garmider-combat-1.4.0.jar",
-   "size": 62684,
-   "sha256": "df336b2cb2e861c19c66ca3c493841992a986bae5fb15b336b140ff210736989",
+   "path": "mods/empirecraft-garmider-combat-1.4.1.jar",
+   "size": 67129,
+   "sha256": "06f1d2da70ff892c77e0c9eda4213f91b9e91abe2b77a6f6694fa8550bba73b6",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.4.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.4.1.jar"
    ]
   },
   {
@@ -3801,11 +3801,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-immersive-crafts-1.2.1.jar",
-   "size": 41654,
-   "sha256": "b0cfa90fe224b78beaaddf2ebfd2fcf831059733f583589e9cf0611c3e9c73ed",
+   "path": "mods/empirecraft-immersive-crafts-1.3.0.jar",
+   "size": 59829,
+   "sha256": "4bbdc4605b0dab13a9811c7e40b4e09a8dd9e73a0c7aada76aa688636e124376",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-immersive-crafts-1.2.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-immersive-crafts-1.3.0.jar"
    ]
   },
   {
@@ -3881,11 +3881,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.9.0.jar",
-   "size": 677146,
-   "sha256": "9a160d45215e1695b3a4c2b159cf3778743e07fec13630467348c9ac8984fc39",
+   "path": "mods/empirecraft-perelom-1.21.1-1.10.0.jar",
+   "size": 719910,
+   "sha256": "8f482ae5b8d744917b9f154b3cd2271aeb3af9ea168b4e2f0a807eacd767b9f3",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.9.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.10.0.jar"
    ]
   },
   {
