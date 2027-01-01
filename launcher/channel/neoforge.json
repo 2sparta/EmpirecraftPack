@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798797811,
- "commit": "f22d6965c9a103dc0cdd00ee25f3ef7be25133fe",
+ "sequence": 1798800863,
+ "commit": "ad2b745f707e372a6806fbc3e632a8ebcb49bdec",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3641,11 +3641,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-atlas-2.5.0-neoforge.jar",
-   "size": 584940,
-   "sha256": "17f468aa19da11f3f85dce2694567e2b496d7f7d7cca7f07233f12496d60c890",
+   "path": "mods/empirecraft-atlas-2.6.0-neoforge.jar",
+   "size": 995044,
+   "sha256": "a9a78663f757d6248de3a425be0cb2259e7009415c2375eae2b666b5288731ac",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.5.0-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.6.0-neoforge.jar"
    ]
   },
   {
@@ -3777,11 +3777,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-grenades-1.0.0.jar",
-   "size": 22656,
-   "sha256": "7ef243b2c90ee3a60317e6190e5593b062963f76bfe4271bdf0818fdd28b17fc",
+   "path": "mods/empirecraft-grenades-1.1.0.jar",
+   "size": 36489,
+   "sha256": "a712e47595c6c68ff31db4ceea72701c5126f51b7aa7b55da82ea1b027779100",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-grenades-1.0.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-grenades-1.1.0.jar"
    ]
   },
   {
@@ -3873,19 +3873,19 @@
    ]
   },
   {
-   "path": "mods/empirecraft-pack-fixes-1.21.1-1.3.8.jar",
-   "size": 1993152,
-   "sha256": "a949f7692746973d525cda7cd35229341c5f0d1246a5e1a691f3117db8e648f6",
+   "path": "mods/empirecraft-pack-fixes-1.21.1-1.3.9.jar",
+   "size": 1998082,
+   "sha256": "20fab82259668126778ca901702df95c66d44a962ea2215a6b6d167826e25546",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-pack-fixes-1.21.1-1.3.8.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-pack-fixes-1.21.1-1.3.9.jar"
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.10.0.jar",
-   "size": 719910,
-   "sha256": "8f482ae5b8d744917b9f154b3cd2271aeb3af9ea168b4e2f0a807eacd767b9f3",
+   "path": "mods/empirecraft-perelom-1.21.1-1.10.1.jar",
+   "size": 719909,
+   "sha256": "acbcb78b22f374f6c575a0459cd3caca34f1738d9a91b2172d856f9afe3666c6",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.10.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.10.1.jar"
    ]
   },
   {
