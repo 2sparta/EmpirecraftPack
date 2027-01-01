@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798812266,
- "commit": "0dc7a008c765473a33bff6d912c214566cae2dbc",
+ "sequence": 1798823574,
+ "commit": "e3d40f04c8cfeaee57772abb1e3b1f6ecdbc05fa",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -346,8 +346,8 @@
   },
   {
    "path": "kubejs/data/create/neoforge/biome_modifier/zinc_ore.json",
-   "size": 137,
-   "sha256": "ecc4d96f6b20e6a599919618910055f3a56cf141269c20aa375e9e2d082ab110",
+   "size": 30,
+   "sha256": "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/create/neoforge/biome_modifier/zinc_ore.json"
    ]
@@ -457,11 +457,59 @@
    ]
   },
   {
+   "path": "kubejs/data/empirecraft/neoforge/biome_modifier/remove_duplicate_animals.json",
+   "size": 159,
+   "sha256": "3e82f22269fce483af999416ccef7bded0e1d2c8b063b470b274cf3570a1a65a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/neoforge/biome_modifier/remove_duplicate_animals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/neoforge/biome_modifier/remove_duplicate_plants.json",
+   "size": 379,
+   "sha256": "362651bd972425ea9ec85776f0b0aad4740eb49a72fb476b4973add020e08fe2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/neoforge/biome_modifier/remove_duplicate_plants.json"
+   ]
+  },
+  {
    "path": "kubejs/data/empirecraft/neoforge/biome_modifier/remove_vanilla_animals.json",
    "size": 909,
    "sha256": "8c26256b3cb737d08948570b14ae7c9da7c988bbc43fc80c78fab696474680d3",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/neoforge/biome_modifier/remove_vanilla_animals.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/recipe/pressing/brass_sheet.json",
+   "size": 181,
+   "sha256": "79f45699a7c9a8d695d859f0c41bc52316488cc6a8014dcd3500b25c6faf43a8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/recipe/pressing/brass_sheet.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/recipe/pressing/copper_sheet.json",
+   "size": 183,
+   "sha256": "9d899b1abc40d8f97c7ceb9e4f79e4ad17448c05fbeeabba20e3b4c6e10d5706",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/recipe/pressing/copper_sheet.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/recipe/pressing/gold_sheet.json",
+   "size": 179,
+   "sha256": "2b99256950909916e3e69572d9ba4c53587f6e496484a0aaa0dd42b6991b6691",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/recipe/pressing/gold_sheet.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft/recipe/pressing/iron_sheet.json",
+   "size": 195,
+   "sha256": "832adae2acd9a6a2a3b8148640f0c5ae7e57c4e4082add3e7ff9ec4515872d64",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft/recipe/pressing/iron_sheet.json"
    ]
   },
   {
@@ -585,6 +633,390 @@
    ]
   },
   {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/armorer_table.json",
+   "size": 423,
+   "sha256": "42cfea69f592a9e30de3d9e789e94d6b2c5032512107f899a560d86b1142c910",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/armorer_table.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/leather_panel.json",
+   "size": 423,
+   "sha256": "756d9234bfb4275f022b2897e8ee35587a0b0c7cae091f0e6628f55396116879",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/leather_panel.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/padded_lining.json",
+   "size": 419,
+   "sha256": "53034f0d62a1e1f5c1d1a213d2108068ba71e5dc3fdd98647e5ec077cc59543c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/padded_lining.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/awl.json",
+   "size": 535,
+   "sha256": "159a3c92baefa636262e52d73d0537273a839a7183aa5a4a867d6166a75978d9",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/awl.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/construction_hammer.json",
+   "size": 544,
+   "sha256": "3063bf02bc9972e429d2f76eef5f4597062381a6c6e1bc3cdc2a9cf1a1af77bb",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/construction_hammer.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/drawing_table.json",
+   "size": 518,
+   "sha256": "40b8db8312ead73548233be8a46c0dac5f954d0663cd5a205e9aa55ebe5496a4",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/drawing_table.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/inkwell.json",
+   "size": 513,
+   "sha256": "c83d86e865665e536c868401c70f1491837b679c01c9e50334449ed8d5936629",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/inkwell.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/iron_smithing_tongs.json",
+   "size": 554,
+   "sha256": "7fb13460a3eef0f45717bb2161d8b79ebca0bc530d0a613ec071086b1c05d87a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/iron_smithing_tongs.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/leather_panel_sewn.json",
+   "size": 553,
+   "sha256": "a12bec32acfdb18552fcaabfa785d797148df9b81d6d74a61fc3c19ef0cb2fda",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/leather_panel_sewn.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/leatherworkers_bench.json",
+   "size": 555,
+   "sha256": "c45cb07c8fe5660523eea9d76c707e978f590a7a1735df4c4dfc3ade8bb872f6",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/leatherworkers_bench.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/needle.json",
+   "size": 536,
+   "sha256": "658f1a3ad623c810a94de69459a62f03c30a97bf3ba93b0caf54eae8c09e8b67",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/needle.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/needle_with_thread.json",
+   "size": 537,
+   "sha256": "98be5c5a6395017131077da3f9bec2190b4523f64cd384b1b6e7860121b4a02e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/needle_with_thread.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/rope.json",
+   "size": 528,
+   "sha256": "19b4f05f9e663ca4e8d34e6d1dd7049d26bb6c321689cc2ff1a0287dfb7c61a2",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/rope.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/smiths_anvil.json",
+   "size": 547,
+   "sha256": "1343e7c881b2aab84c6fad0d8a178e6c4531b62f4edfa59e84b0a98c9471cdef",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/smiths_anvil.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/smiths_forge.json",
+   "size": 545,
+   "sha256": "1b2c92059a807a0da9eda5723dc280316385dbb148b333839c314ba8488ff067",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/smiths_forge.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/smiths_grindstone.json",
+   "size": 550,
+   "sha256": "b3d2d8e7c839d098763ab19fe90e546f489412f8615b00f019b122e7446d3252",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/smiths_grindstone.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/smiths_trough.json",
+   "size": 524,
+   "sha256": "296375c53a00d00a19657b67966e4cf59255b57dbe2acc9ecdc60c6091c55d97",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/smiths_trough.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/tanners_knife.json",
+   "size": 547,
+   "sha256": "875ccda7fffac85c9d782b03474f877acf3f99e32db0096989e337b3a4bd7e92",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/tanners_knife.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/tanners_rack.json",
+   "size": 525,
+   "sha256": "7cc73a6bbf4dda886f913846f3dae58c4dec4484a4e0c02581f44c763ba4953c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/tanners_rack.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/advancement/recipes/workshop/tanners_vat.json",
+   "size": 521,
+   "sha256": "29cc8d525f7c95e6142889269f86bc452795292e8d389fb8f6179ddc0dc75522",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/advancement/recipes/workshop/tanners_vat.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/armorer_table.json",
+   "size": 458,
+   "sha256": "6231f27919cf36dad5d5639b9afc17da34f25e20e61ef3c60e86d8828e3b87f8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/armorer_table.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/leather_panel.json",
+   "size": 334,
+   "sha256": "a37091f7f32fa3a048c77ab7232f3df39af886cc86e67ed6b9e0875a7f445be0",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/leather_panel.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/padded_lining.json",
+   "size": 403,
+   "sha256": "6a52ceb290911e7a954d29b36a597bb165baa60f3107b7986ee91c96cbb74391",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/padded_lining.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/awl.json",
+   "size": 416,
+   "sha256": "a572ecf1db70c6a1cbf8ee0dac389407b752cf91bd7c543c296db73862c47561",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/awl.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/construction_hammer.json",
+   "size": 429,
+   "sha256": "f3f18d61c7ee05441bd17f94daeaaeee7ffe6b6ea9be8a4d0e5410c0ccdf2260",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/construction_hammer.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/drawing_table.json",
+   "size": 508,
+   "sha256": "501be6c5c6d0792a0cf52fa75d4b1aaf7197a72c38d1643cfde27b20866293a5",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/drawing_table.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/inkwell.json",
+   "size": 340,
+   "sha256": "526b89933cf124097f9ee1ac970bb5b7aaa8f77d43a08b649f1dd0125d0762e1",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/inkwell.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/iron_smithing_tongs.json",
+   "size": 449,
+   "sha256": "01c9fad9552f00158b63e24e9f1e57a37366d98709e4f7af55cb457c6547183c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/iron_smithing_tongs.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/leather_panel_sewn.json",
+   "size": 431,
+   "sha256": "a9b03558cd15e105881430b7951b32f0baa75753cbec10348e4c21de33c131cb",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/leather_panel_sewn.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/leatherworkers_bench.json",
+   "size": 587,
+   "sha256": "6dd46eaa7a2333671345472ef923c46a1ff8285e70e51e8d11664e95e3eecd15",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/leatherworkers_bench.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/needle.json",
+   "size": 370,
+   "sha256": "a793ffcfc976864a4e60e512a3d716e6ad74ff336c90cf4f9f8b17768e83c15c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/needle.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/needle_with_thread.json",
+   "size": 428,
+   "sha256": "c452956e39cf733654d278c2fbdd869cbaee04144b39a870371c6fad53a98fef",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/needle_with_thread.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/rope.json",
+   "size": 344,
+   "sha256": "b06930de2aa52d8615a71d1ce80f81b12e3f63d6da45c6ea08aa41ac6a0da3fc",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/rope.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/smiths_anvil.json",
+   "size": 451,
+   "sha256": "b6a9e11d789140851f668f735b171f1a0ff9e57e93662d1327b1106cf7d1243c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/smiths_anvil.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/smiths_forge.json",
+   "size": 487,
+   "sha256": "b2145309aaacd044fa9ba9932d06e5b51386606c071dfcd47a6b00000032695c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/smiths_forge.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/smiths_grindstone.json",
+   "size": 534,
+   "sha256": "78b5e91d79ed79cbd1413afa8631c61599bb5ddfcebf315ced4d58a4990aa82a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/smiths_grindstone.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/smiths_trough.json",
+   "size": 432,
+   "sha256": "92420c9ab8682a1187c53bbbc99f90cc14de2bb2e1557616ea7f65bc81435b3e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/smiths_trough.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/tanners_knife.json",
+   "size": 428,
+   "sha256": "16fc5789dd29c0c2d89ab2b4d8d48c4f448135dc91f2159b007d3166ea4911ad",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/tanners_knife.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/tanners_rack.json",
+   "size": 439,
+   "sha256": "265bea4b59f4a6044363b51118813b14e7c0edb20d964e7399d76b9e444f965c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/tanners_rack.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/recipe/workshop/tanners_vat.json",
+   "size": 434,
+   "sha256": "c21023456b2a32c714296a5089dca6036fad21c9d00c431b07497b09bdce665b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/recipe/workshop/tanners_vat.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/tags/item/flexible_leather.json",
+   "size": 323,
+   "sha256": "646fe791a3aef907ecf60f13b882ef15157b9a85eecf1aa2207bc97af766fa1c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/tags/item/flexible_leather.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/tags/item/hearth_bricks.json",
+   "size": 88,
+   "sha256": "cc102cd16eb538e4f40ff4fe00abbcc9fe1d865d59ac5f3115f5b180c42a1315",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/tags/item/hearth_bricks.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/tags/item/lining_cloth.json",
+   "size": 428,
+   "sha256": "0637ab7466a5cb3aa8aa1443f707d01c1ab4601c52d4d69fc8cd6deb3d894d07",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/tags/item/lining_cloth.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/tags/item/padding.json",
+   "size": 136,
+   "sha256": "45cd78af5dca02a3b835418032092db6360d1cc4ac7d64e332ef19d851b7d15c",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/tags/item/padding.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/tags/item/sewing_threads.json",
+   "size": 140,
+   "sha256": "d30cdc0ab2c5c598813ed5f6b53904fd7249e47301d4712aafcadcc4e72039be",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/tags/item/sewing_threads.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/tags/item/workshop_ingots.json",
+   "size": 105,
+   "sha256": "d09ed5e36c89c4278c3483c7eec1932912e3dac2886152fbcd2e575761bf197a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/tags/item/workshop_ingots.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/tags/item/workshop_rods.json",
+   "size": 130,
+   "sha256": "c8e0e18e62c14bf5b1e87ec6ead4716c96c4e8923d36d19a8151d710089eb9a9",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/tags/item/workshop_rods.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/empirecraft_armory/tags/item/workshop_sheets.json",
+   "size": 136,
+   "sha256": "30c1cf1031270581581801ab1489cccb8bfd1ca70c4cfd797dddadde12f9f495",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/empirecraft_armory/tags/item/workshop_sheets.json"
+   ]
+  },
+  {
    "path": "kubejs/data/empirecraft_kitchen/recipe/cooperage/minecraft_barrel.json",
    "size": 286,
    "sha256": "c6b38f9e9df3d43b3518aa2d4841e01b6aa032b93f06f2741b28a603494a19ce",
@@ -694,6 +1126,38 @@
    "sha256": "ebb2c82f2c9890bfe301a79f7e6273dfb8d722b0e893435c08c4d4544b10b7e8",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/tags/item/tools/knives.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/worldgen/configured_feature/patch_wild_carrots.json",
+   "size": 2752,
+   "sha256": "9d521637c64749ee2c0f64240b5f019122d5f152eff3a89e209033854206f93f",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/worldgen/configured_feature/patch_wild_carrots.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/worldgen/configured_feature/patch_wild_onions.json",
+   "size": 1904,
+   "sha256": "86de02261f4f9626935d140ec7bc1828150c8782be4dc04ecd18351878146d2e",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/worldgen/configured_feature/patch_wild_onions.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/worldgen/configured_feature/patch_wild_potatoes.json",
+   "size": 1909,
+   "sha256": "bae40e9247a3d955d22720099ae7e27124695c8116543ca9657866955277b02a",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/worldgen/configured_feature/patch_wild_potatoes.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/farmersdelight/worldgen/configured_feature/patch_wild_tomatoes.json",
+   "size": 1925,
+   "sha256": "5c9badb8e006f062d7b09c84175f8c68a8ef86a0bbddf49a47eb9bd2288b51d8",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/farmersdelight/worldgen/configured_feature/patch_wild_tomatoes.json"
    ]
   },
   {
@@ -1410,8 +1874,8 @@
   },
   {
    "path": "kubejs/data/locks/neoforge/biome_modifier/add_steel_ore.json",
-   "size": 137,
-   "sha256": "902b6e0cff06e33f00ca06aa09c7ad7453f725bfdd5f2a595720f2531b2d3273",
+   "size": 30,
+   "sha256": "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/locks/neoforge/biome_modifier/add_steel_ore.json"
    ]
@@ -2102,6 +2566,22 @@
    "sha256": "64e7b321442b475ce2f3288c087efd2618fa940af755198bffdf20f6e0732d12",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/rusticdelight/tags/worldgen/biome/has_wild_cotton.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/rusticdelight/worldgen/configured_feature/wild_bell_peppers.json",
+   "size": 3212,
+   "sha256": "0690e6d37d9817a76d358a955ee9a7a0b15e185a4aca2937fc8b96d7831ec752",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/rusticdelight/worldgen/configured_feature/wild_bell_peppers.json"
+   ]
+  },
+  {
+   "path": "kubejs/data/rusticdelight/worldgen/configured_feature/wild_cotton.json",
+   "size": 2750,
+   "sha256": "381d6fa88593976863ab51d31d2d7a39a68298cbcbeb720b744bc5c4b35ebc9d",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/rusticdelight/worldgen/configured_feature/wild_cotton.json"
    ]
   },
   {
@@ -3041,6 +3521,14 @@
    ]
   },
   {
+   "path": "kubejs/data/tfc/worldgen/configured_feature/plant/starfish_patch.json",
+   "size": 42,
+   "sha256": "72baf6a667e62ddf4d40f9cfb9121565d7177ee510a3046a3e488aa1d6e9c97b",
+   "urls": [
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/data/tfc/worldgen/configured_feature/plant/starfish_patch.json"
+   ]
+  },
+  {
    "path": "kubejs/data/vinery/tags/worldgen/biome/spawns_cherry_tree.json",
    "size": 70,
    "sha256": "600cec916b6b75fe11dbf91ac1aacf556d39157d7c5610e88abdb2949aeff65c",
@@ -3114,8 +3602,8 @@
   },
   {
    "path": "kubejs/server_scripts/zzzzzzzzzzzz_thirtyyearswar.js",
-   "size": 25084,
-   "sha256": "d84f2f9aba3fdc7239bd139af41da3a91c081b8f9785e28b44d6af3f59f838fc",
+   "size": 25095,
+   "sha256": "78a9932e652ae305130acc4f0bc2920b4d4299862a32763d391a74c9f260f24a",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzz_thirtyyearswar.js"
    ]
@@ -3130,8 +3618,8 @@
   },
   {
    "path": "kubejs/server_scripts/zzzzzzzzzzzzzzz_empirecraft_content_cuts.js",
-   "size": 9365,
-   "sha256": "9591f67eb064db503526fd77f5b9e6ce6ed905a9f2777f07d5c3e6fe90c3f573",
+   "size": 8700,
+   "sha256": "28f632a9254b24dc80ccd9be24bb905437054d3c550cef717f5ddf709ab1bd7a",
    "urls": [
     "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/kubejs/server_scripts/zzzzzzzzzzzzzzz_empirecraft_content_cuts.js"
    ]
@@ -3689,11 +4177,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-content-policy-1.2.8.jar",
-   "size": 109109,
-   "sha256": "92649a8b6fc8d9c2c53085ec2f6f717c5a75afc39cdfcfa1c76d517175d9a6d9",
+   "path": "mods/empirecraft-content-policy-1.3.0.jar",
+   "size": 120296,
+   "sha256": "da37a4a642010cc9d849c74f7bf09b843e71af693aa0903c15a747a0bc594319",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-policy-1.2.8.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-content-policy-1.3.0.jar"
    ]
   },
   {
@@ -3769,11 +4257,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-garmider-combat-1.4.1.jar",
-   "size": 67129,
-   "sha256": "06f1d2da70ff892c77e0c9eda4213f91b9e91abe2b77a6f6694fa8550bba73b6",
+   "path": "mods/empirecraft-garmider-combat-1.4.2.jar",
+   "size": 67390,
+   "sha256": "2c964552906dd5748995cd512c6506188671b08389fdcc380b8374926853c931",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.4.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.4.2.jar"
    ]
   },
   {
@@ -3881,11 +4369,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-perelom-1.21.1-1.10.2.jar",
-   "size": 716767,
-   "sha256": "7f3720200bf3192fc78551a672e20f0b03b6277901beff6892e8f31d068e87fd",
+   "path": "mods/empirecraft-perelom-1.21.1-1.11.0.jar",
+   "size": 724230,
+   "sha256": "a80b4f833eae1e980c0656c997aa7fea59ce9631c45cd0715cf9e2abee46b419",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.10.2.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-perelom-1.21.1-1.11.0.jar"
    ]
   },
   {
@@ -3921,19 +4409,19 @@
    ]
   },
   {
-   "path": "mods/empirecraft-survival-1.3.22.jar",
-   "size": 684756,
-   "sha256": "0a3999440599e786a6f1ddaf9356e9550f3b7b1e58d991d1baa0a212edd5a1d0",
+   "path": "mods/empirecraft-survival-1.3.23.jar",
+   "size": 685210,
+   "sha256": "5ed7c9ce7883f30c944754a233378de224144032d913e30d5bc701e2daefe4f3",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.22.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-survival-1.3.23.jar"
    ]
   },
   {
-   "path": "mods/empirecraft-tfc-1.1.7.jar",
-   "size": 112440,
-   "sha256": "6f9780805a21e90a9d8a067ab7a1ecaae23c6dcc83953084410f16851871b149",
+   "path": "mods/empirecraft-tfc-1.1.8.jar",
+   "size": 112425,
+   "sha256": "33f8b05a37fdaebf2c52d13386692092dfd9c6af60f7c71fab8b8a31d5aaca9f",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-1.1.7.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-tfc-1.1.8.jar"
    ]
   },
   {
