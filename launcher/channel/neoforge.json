@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798874221,
- "commit": "015c294a65dd9272159859bb2721cb2de2d11fa1",
+ "sequence": 1798878086,
+ "commit": "6db3a8e390d1d838ae243f64aa0357af70fbfa36",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -3835,11 +3835,11 @@
    ]
   },
   {
-   "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
-   "size": 122050,
-   "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
+   "path": "mods/BadOptimizations-3.0.3-1.20.6-1.21.8.jar",
+   "size": 122628,
+   "sha256": "2fc4e2b34a1fd4386cbda0b6f324961063db8a4b0e6bd4c5ca6ae226d1230e9c",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/BadOptimizations-3.0.3-1.20.6-1.21.8.jar"
    ]
   },
   {
@@ -3867,19 +3867,19 @@
    ]
   },
   {
-   "path": "mods/DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.2.jar",
-   "size": 432992,
-   "sha256": "b45af6e2cc1e1d6e78a4ef4a89d256d067c4f3711ce9153e048a2acd2db59dac",
+   "path": "mods/DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.3.jar",
+   "size": 432989,
+   "sha256": "d2911b34646b48f9639851f3525053525d3cb0b52b8ba7a6731f8c48d0b63eec",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.2.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.3.jar"
    ]
   },
   {
-   "path": "mods/DragNs_Livestock_Overhaul-1.21.1-4.0.1.jar",
-   "size": 7018499,
-   "sha256": "1d6cb55eb9bd300f3f37abfcdf0f5dff6cd74feb5afed266a6c0cdf8a65e328e",
+   "path": "mods/DragNs_Livestock_Overhaul-1.21.1-4.0.3.jar",
+   "size": 7019054,
+   "sha256": "4901ee81684a65e88f42977c5d2549b8537c819d4d2fab32dc6f2c80868af8de",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/DragNs_Livestock_Overhaul-1.21.1-4.0.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/DragNs_Livestock_Overhaul-1.21.1-4.0.3.jar"
    ]
   },
   {
@@ -3891,11 +3891,11 @@
    ]
   },
   {
-   "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
-   "size": 3160257,
-   "sha256": "007bb0451b5fa19219dd0a1b9c36758123aeeca15dcfe88d01b0ac1b81046155",
+   "path": "mods/FarmersDelight-1.21.1-1.3.5.jar",
+   "size": 3185634,
+   "sha256": "1c99550352c57a5a2f4ed90252d176fe99b2ccc44b85e3969a9f732e97912f05",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/FarmersDelight-1.21.1-1.3.4.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/FarmersDelight-1.21.1-1.3.5.jar"
    ]
   },
   {
@@ -3915,11 +3915,11 @@
    ]
   },
   {
-   "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
-   "size": 368896,
-   "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+   "path": "mods/ImmediatelyFast-NeoForge-1.6.16+1.21.1.jar",
+   "size": 367825,
+   "sha256": "ba544000076d6c142c8a166f9b6319e3344223ca93265538ded6f48d67a98e21",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ImmediatelyFast-NeoForge-1.6.16%2B1.21.1.jar"
    ]
   },
   {
@@ -3931,11 +3931,11 @@
    ]
   },
   {
-   "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
-   "size": 726853,
-   "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+   "path": "mods/Jade-1.21.1-NeoForge-15.11.0.jar",
+   "size": 738061,
+   "sha256": "940af75d04513b07774ae29f3427cb45d2f13a89e6ab7c114415c2dc066ae984",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Jade-1.21.1-NeoForge-15.10.6.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Jade-1.21.1-NeoForge-15.11.0.jar"
    ]
   },
   {
@@ -3955,11 +3955,11 @@
    ]
   },
   {
-   "path": "mods/Quick-Skin-NeoForge-1.21.1-5.0.2.jar",
-   "size": 6170718,
-   "sha256": "382174dff844279538894db61b178595a0883a7630feaad0ecc8d3bd9580048b",
+   "path": "mods/Quick-Skin-NeoForge-1.21.1-5.1.0.jar",
+   "size": 6319880,
+   "sha256": "1973ba229f79355fae45628d2b0f8acb1eefd8aefcb4da8286d8e9d936985d90",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Quick-Skin-NeoForge-1.21.1-5.0.2.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/Quick-Skin-NeoForge-1.21.1-5.1.0.jar"
    ]
   },
   {
@@ -4011,11 +4011,11 @@
    ]
   },
   {
-   "path": "mods/TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar",
-   "size": 65126173,
-   "sha256": "00e1deef9580cf84648f77b57b676633f99b50aaa24eda6c859a2c5bd283f8d2",
+   "path": "mods/TerraFirmaCraft-NeoForge-1.21.1-4.2.17.jar",
+   "size": 65540493,
+   "sha256": "f28e36c880f4b23abd9b7929d36be5c2feae944ccdcc4d2f11f291b51a5c6c2f",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/TerraFirmaCraft-NeoForge-1.21.1-4.2.17.jar"
    ]
   },
   {
@@ -4147,19 +4147,19 @@
    ]
   },
   {
-   "path": "mods/cloth-config-15.0.140-neoforge.jar",
-   "size": 1163890,
-   "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+   "path": "mods/cloth-config-15.0.166-neoforge.jar",
+   "size": 1164704,
+   "sha256": "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/cloth-config-15.0.140-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/cloth-config-15.0.166-neoforge.jar"
    ]
   },
   {
-   "path": "mods/combatlog-2.8.7-neoforge-1.21.1.jar",
-   "size": 77413,
-   "sha256": "e6d57c6e938b33a4317df9ee06cf0d4a8c60e43bbff310d2c75885f6bf6ee52d",
+   "path": "mods/combatlog-2.8.8-neoforge+1.21.1.jar",
+   "size": 77600,
+   "sha256": "6a82f76b78fa0072ac2d2ed78cbce4477d1a7ad8969a519d55bfc93c3a85012c",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/combatlog-2.8.7-neoforge-1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/combatlog-2.8.8-neoforge%2B1.21.1.jar"
    ]
   },
   {
@@ -4227,11 +4227,11 @@
    ]
   },
   {
-   "path": "mods/create_atmospherics-2.1.0.jar",
-   "size": 14681956,
-   "sha256": "ed5b869358f95a955c1e1ebe2a1c87131ec60644897b4211bae16a3a09912382",
+   "path": "mods/create_atmospherics-2.1.1.jar",
+   "size": 14988608,
+   "sha256": "a25f8aa48dee14cbf65d982ebe60407601839bf5b993b7e3248f84cbbad0c5c4",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/create_atmospherics-2.1.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/create_atmospherics-2.1.1.jar"
    ]
   },
   {
@@ -4267,11 +4267,11 @@
    ]
   },
   {
-   "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.21.jar",
-   "size": 1421902,
-   "sha256": "495a6a2b10e75dbd880d97997aa247e7914b7c41b3772e49899616cb8d088d22",
+   "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.37.jar",
+   "size": 2373121,
+   "sha256": "bec13d335244aec23a3ca9091aae9d5e459e0fb55fbd4cbb2cd018760bb62c52",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/diegesis-neoforge-1.21.1-1.0.0-beta.21.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/diegesis-neoforge-1.21.1-1.0.0-beta.37.jar"
    ]
   },
   {
@@ -4683,11 +4683,11 @@
    ]
   },
   {
-   "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-   "size": 1524256,
-   "sha256": "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914",
+   "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+   "size": 1526850,
+   "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/entityculling-neoforge-1.12.3-mc1.21.1.jar"
    ]
   },
   {
@@ -4763,11 +4763,11 @@
    ]
   },
   {
-   "path": "mods/fancytabsections-6.2.1-NEOFORGE-1.21.1.jar",
-   "size": 89474,
-   "sha256": "efd2484970f83a5cdc20365fc5e0a1ac7b779b8734b108519a9dec3a5f3193b2",
+   "path": "mods/fancytabsections-7.0-NEOFORGE-1.21.1.jar",
+   "size": 117791,
+   "sha256": "ab3e000a433f62ef267a86cb1711cdb0c81c0ea1d51d45ade9d89d09934028be",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fancytabsections-6.2.1-NEOFORGE-1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fancytabsections-7.0-NEOFORGE-1.21.1.jar"
    ]
   },
   {
@@ -4787,11 +4787,11 @@
    ]
   },
   {
-   "path": "mods/fieldguide-1.27.2+1.21.1-neoforge.jar",
-   "size": 1343943,
-   "sha256": "72a8ad4f641f800ce98d912ebef933f479a70eee685cab7ad6b604cd2b49cdc0",
+   "path": "mods/fieldguide-2.0.0+1.21.1-neoforge.jar",
+   "size": 1349621,
+   "sha256": "ac35e8f7aac4231b99cc4a27d31cb072eec99e34bba49b295f604cf69058d53f",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fieldguide-1.27.2%2B1.21.1-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fieldguide-2.0.0%2B1.21.1-neoforge.jar"
    ]
   },
   {
@@ -4819,11 +4819,11 @@
    ]
   },
   {
-   "path": "mods/fusion-1.3.16-neoforge-mc1.21.1.jar",
-   "size": 947335,
-   "sha256": "29920a6838f4f942947d208349480d7f5737f9fac6411c6eac5f3e824a438048",
+   "path": "mods/fusion-1.3.20-neoforge-mc1.21.1.jar",
+   "size": 951992,
+   "sha256": "65c473360feb8799b215133e1ddbc5f22294131acade651c19cd96c270e8ffcc",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fusion-1.3.16-neoforge-mc1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/fusion-1.3.20-neoforge-mc1.21.1.jar"
    ]
   },
   {
@@ -4883,11 +4883,11 @@
    ]
   },
   {
-   "path": "mods/handson_delight-neoforge-1.21.1-1.8.0.jar",
-   "size": 2105685,
-   "sha256": "a227090996bc8f15cfbf4b2865fba43c4d62061949e9f41b72d46450d8e05143",
+   "path": "mods/handson_delight-neoforge-1.21.1-1.11.1.jar",
+   "size": 2295433,
+   "sha256": "6d5c0299c3db0e1168f605e49c767891a3ec7bb7b198afa6bde4c3ebeade8537",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/handson_delight-neoforge-1.21.1-1.8.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/handson_delight-neoforge-1.21.1-1.11.1.jar"
    ]
   },
   {
@@ -4915,11 +4915,11 @@
    ]
   },
   {
-   "path": "mods/immersive-smithing-neoforge-1.21.1-1.3.4.jar",
-   "size": 2453877,
-   "sha256": "fcaab7e64e460c1e3999ea048f1b514523305d2e5b433431c22d08e1100387df",
+   "path": "mods/immersive-smithing-neoforge-1.21.1-1.3.6.jar",
+   "size": 2496799,
+   "sha256": "7a3fa6989b713b90f43222b68e8a6bb6394826dca1b36d008f46c615a0fe349c",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive-smithing-neoforge-1.21.1-1.3.4.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive-smithing-neoforge-1.21.1-1.3.6.jar"
    ]
   },
   {
@@ -4931,19 +4931,19 @@
    ]
   },
   {
-   "path": "mods/immersive_melodies-neoforge-0.8.5+1.21.1.jar",
-   "size": 5572863,
-   "sha256": "0b624c6a12186c417aedea93aae60407b703e4c42c520c2fe02962f4f85593c6",
+   "path": "mods/immersive_melodies-neoforge-0.8.6+1.21.1.jar",
+   "size": 5573555,
+   "sha256": "d3bcb067dd78f39a94abdfdd1073b1cf3ceeb42beb43477fcaeb7dd673286d14",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive_melodies-neoforge-0.8.5%2B1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar"
    ]
   },
   {
-   "path": "mods/immersive_paintings-neoforge-1.21.1-0.8.1.jar",
-   "size": 5549111,
-   "sha256": "b78691b58d5cd69f03b1b7c6b54b35083c9bbded666fad3213a8661c2d6aba41",
+   "path": "mods/immersive_paintings-neoforge-1.21.1-0.8.3.jar",
+   "size": 5572515,
+   "sha256": "bfdd714c2278f4a97fb2714e9ef7db43b03b734803be3e5ff51ebdb02aa1cfcb",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive_paintings-neoforge-1.21.1-0.8.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/immersive_paintings-neoforge-1.21.1-0.8.3.jar"
    ]
   },
   {
@@ -4979,11 +4979,11 @@
    ]
   },
   {
-   "path": "mods/kotlinforforge-5.13.0-all.jar",
-   "size": 7364729,
-   "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+   "path": "mods/kotlinforforge-5.14.0-all.jar",
+   "size": 7545646,
+   "sha256": "129427a4edd2e9863b501ca71b0ced8b3234df3259db97650b17e00e4da04c88",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/kotlinforforge-5.13.0-all.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/kotlinforforge-5.14.0-all.jar"
    ]
   },
   {
@@ -5011,11 +5011,11 @@
    ]
   },
   {
-   "path": "mods/letsdo-foundation-neoforge-1.1.0.jar",
-   "size": 784047,
-   "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+   "path": "mods/letsdo-foundation-neoforge-1.1.5.jar",
+   "size": 1442095,
+   "sha256": "168b40daca9237e2db5e8d26ae1b5064b105787b15efc97fe3674b9eb8fee7e9",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/letsdo-foundation-neoforge-1.1.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/letsdo-foundation-neoforge-1.1.5.jar"
    ]
   },
   {
@@ -5035,11 +5035,11 @@
    ]
   },
   {
-   "path": "mods/libtooltips-3.0-NEOFORGE-1.21.1.jar",
-   "size": 90657,
-   "sha256": "08d9f950264b7ee0218a8453baabd566d923d026941f960ec9eb9afcf142b31f",
+   "path": "mods/libtooltips-4.0-NEOFORGE-1.21.1.jar",
+   "size": 99033,
+   "sha256": "a0d886e75f3ca1bb4160a86c38daf04f66cafef70187d768f542c182e9d99bad",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/libtooltips-3.0-NEOFORGE-1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/libtooltips-4.0-NEOFORGE-1.21.1.jar"
    ]
   },
   {
@@ -5051,19 +5051,19 @@
    ]
   },
   {
-   "path": "mods/locks_reforged-neoforge-1.21.1-1.8.3.jar",
-   "size": 1375526,
-   "sha256": "38b9b3f2d1a61d94d74ce5a7f97a4458abe561bf2a69b1b4d68f2b8f77f3b5a8",
+   "path": "mods/locks_reforged-neoforge-1.21.1-1.8.4.jar",
+   "size": 1413331,
+   "sha256": "5ecf4c7d4f46b74fe73065c0bb1e2eb2cb0b955a1690171f20822a58f47d8f6f",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/locks_reforged-neoforge-1.21.1-1.8.3.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/locks_reforged-neoforge-1.21.1-1.8.4.jar"
    ]
   },
   {
-   "path": "mods/medieval_paintings-1.21.1-7.0.jar",
-   "size": 917024,
-   "sha256": "51685c41fcda3258d84e280b9682b52bb5d93b81f1d0c50ebec3b46ad0c20f73",
+   "path": "mods/medieval_paintings-neoforge-1.21-1.21.4-7.1.jar",
+   "size": 920305,
+   "sha256": "d9fa78d81313d2596aa4b70cfc71231284a450971620d6f2328d3c0fdb53be91",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/medieval_paintings-1.21.1-7.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/medieval_paintings-neoforge-1.21-1.21.4-7.1.jar"
    ]
   },
   {
@@ -5075,35 +5075,35 @@
    ]
   },
   {
-   "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-   "size": 347249,
-   "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1",
+   "path": "mods/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+   "size": 347841,
+   "sha256": "f84cc83e968e7b7afd024eff0d2281249a81c0d7940554f3499188648f92d5b5",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar"
    ]
   },
   {
-   "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
-   "size": 643128,
-   "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
+   "path": "mods/modernfix-neoforge-5.29.2+mc1.21.1.jar",
+   "size": 633044,
+   "sha256": "6158bb73d1bd055d8266e577e8e8507cfcb345c2608fee82fab985b9fc69fb2d",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/modernfix-neoforge-5.29.2%2Bmc1.21.1.jar"
    ]
   },
   {
-   "path": "mods/moonlight-1.21.1-3.9.2-neoforge.jar",
-   "size": 2392620,
-   "sha256": "e76335a75894a88cdb1991c49e7c6955a49c2a89e95207f8c659cd94ad3da87c",
+   "path": "mods/moonlight-1.21.1-3.9.14-neoforge.jar",
+   "size": 2398143,
+   "sha256": "12fb98fc1ae1bba911dceec97e2ca963eef8ea8b1ce57c2001e415592a9e1901",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/moonlight-1.21.1-3.9.2-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/moonlight-1.21.1-3.9.14-neoforge.jar"
    ]
   },
   {
-   "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
-   "size": 11347884,
-   "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a",
+   "path": "mods/naturalist-2.1.3-neoforge-1.21.1.jar",
+   "size": 17036348,
+   "sha256": "dc16917c379aca0d9090dc50ebb7ad3ac548da31cb9926e0118c8b62020bc2be",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/naturalist-2.0.7-neoforge-1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/naturalist-2.1.3-neoforge-1.21.1.jar"
    ]
   },
   {
@@ -5131,11 +5131,11 @@
    ]
   },
   {
-   "path": "mods/ok_zoomer-neo-10.0.0-beta.13.jar",
-   "size": 208085,
-   "sha256": "61da322358127329d40b36a028faa7d91c370a3708e08becf1f1b8b242c5eb61",
+   "path": "mods/ok_zoomer-neo-10.0.0-beta.15.jar",
+   "size": 216719,
+   "sha256": "714cc26a60fb03c237ac03d5be6b19a636010f99a978beff53b7975dac74250e",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ok_zoomer-neo-10.0.0-beta.13.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/ok_zoomer-neo-10.0.0-beta.15.jar"
    ]
   },
   {
@@ -5163,11 +5163,11 @@
    ]
   },
   {
-   "path": "mods/polymorph-neoforge-1.1.0+1.21.1.jar",
-   "size": 174972,
-   "sha256": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
+   "path": "mods/polymorph-neoforge-1.2.0+1.21.1.jar",
+   "size": 172671,
+   "sha256": "4a09b7a3c8ea4f5b79acadb405a18140fe20d882e6930403c46cc7ad49c5ec06",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/polymorph-neoforge-1.1.0%2B1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/polymorph-neoforge-1.2.0%2B1.21.1.jar"
    ]
   },
   {
@@ -5227,19 +5227,19 @@
    ]
   },
   {
-   "path": "mods/rusticdelight-neoforge-1.21-1.7.1.jar",
-   "size": 1031992,
-   "sha256": "b838e252721cb3910a8a2d213fbcdf25e837a1e8a2333bba6df60a74875d8472",
+   "path": "mods/rusticdelight-neoforge-1.21-1.8.1.jar",
+   "size": 1093788,
+   "sha256": "e5de4f7ab1e5c580d70ba35ed1b05129801da71047e7161f8ca1b8651359f824",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/rusticdelight-neoforge-1.21-1.7.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/rusticdelight-neoforge-1.21-1.8.1.jar"
    ]
   },
   {
-   "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
-   "size": 12986135,
-   "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+   "path": "mods/sable-neoforge-1.21.1-2.0.7.jar",
+   "size": 13035732,
+   "sha256": "ab8727c58c190263d93c7b2b1f0e2fb0a541a1905ad3b3e999a5c254ee2b7716",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/sable-neoforge-1.21.1-2.0.6.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/sable-neoforge-1.21.1-2.0.7.jar"
    ]
   },
   {
@@ -5267,19 +5267,19 @@
    ]
   },
   {
-   "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
-   "size": 1292934,
-   "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+   "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
+   "size": 1298426,
+   "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/sodium-neoforge-0.8.13%2Bmc1.21.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/sodium-neoforge-0.8.15%2Bmc1.21.1.jar"
    ]
   },
   {
-   "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
-   "size": 204230,
-   "sha256": "108cac1fe49d0dc210183d69787db5a359cdc03c5b580eb8ab0208be7f072982",
+   "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+   "size": 207659,
+   "sha256": "b3c3e6b55b0783eb3f7adeabdc87c44454bf86b849fb9c0e2062952702c86b14",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
    ]
   },
   {
@@ -5291,11 +5291,11 @@
    ]
   },
   {
-   "path": "mods/structure_layout_optimizer-neoforge-1.0.13.jar",
-   "size": 95065,
-   "sha256": "6901b4ea78ac7ae91b9ae244b031c897731a32db03f436d22eb00a2ce83f35cf",
+   "path": "mods/structure_layout_optimizer-neoforge-1.0.14.jar",
+   "size": 94978,
+   "sha256": "a7de24bae9bec6ba59e9f659c86a16ae997a481a9cbd0a3f8a5862b741862aa6",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/structure_layout_optimizer-neoforge-1.0.13.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/structure_layout_optimizer-neoforge-1.0.14.jar"
    ]
   },
   {
@@ -5339,19 +5339,19 @@
    ]
   },
   {
-   "path": "mods/voicechat-neoforge-1.21.1-2.6.27.jar",
-   "size": 4936802,
-   "sha256": "ca517aa9062b916a446a5424c643176ca845b95add682aca980efe298b2b44df",
+   "path": "mods/voicechat-neoforge-1.21.1-2.6.28.jar",
+   "size": 4936883,
+   "sha256": "319791595a51cc2d2b228cf7990532e563b364aae6536d8252399538924057ba",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/voicechat-neoforge-1.21.1-2.6.27.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/voicechat-neoforge-1.21.1-2.6.28.jar"
    ]
   },
   {
-   "path": "mods/vortylib-neoforge-1.3.1.jar",
-   "size": 832060,
-   "sha256": "aef2d10fe003f7ea539e71497629194d5bc9bcc93747313fe85e43faa983e99b",
+   "path": "mods/vortylib-neoforge-1.3.6.jar",
+   "size": 897795,
+   "sha256": "b3e1cf1f5cda0e99cd9db491cac5beccc63fb7968b0cea533244c53e85dad2e7",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/vortylib-neoforge-1.3.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/vortylib-neoforge-1.3.6.jar"
    ]
   },
   {
