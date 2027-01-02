@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "sequence": 1798832820,
- "commit": "2a550699d8e7f70b4919aff2916f89fb6f3e0a61",
+ "sequence": 1798874119,
+ "commit": "66180fd23250da4088b856ca48fc98efbdf3aa59",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "installer": {
@@ -4315,11 +4315,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-atlas-2.8.0-neoforge.jar",
-   "size": 1039858,
-   "sha256": "ab1431324db9e894cda33d7a3f34b1d5a116a45e878095fae4815ff576b54f62",
+   "path": "mods/empirecraft-atlas-2.9.0-neoforge.jar",
+   "size": 1040309,
+   "sha256": "4d562d977e63b903752ed73c64466e9433500127c44882c449945110f377a179",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.8.0-neoforge.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-atlas-2.9.0-neoforge.jar"
    ]
   },
   {
@@ -4395,11 +4395,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-economy-1.0.0.jar",
-   "size": 317327,
-   "sha256": "6278f173b2809292ab41b8d345cc4a111b5f55a7baf0426059681b9221ed7f53",
+   "path": "mods/empirecraft-economy-1.1.0.jar",
+   "size": 369880,
+   "sha256": "ec656bb8fa4e2c8966aba3034f12201e900ffe814b0eb904620f2800bf368b63",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-economy-1.0.0.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-economy-1.1.0.jar"
    ]
   },
   {
@@ -4443,11 +4443,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-garmider-combat-1.4.2.jar",
-   "size": 67390,
-   "sha256": "2c964552906dd5748995cd512c6506188671b08389fdcc380b8374926853c931",
+   "path": "mods/empirecraft-garmider-combat-1.6.0.jar",
+   "size": 106644,
+   "sha256": "9ac281c554fc7a1e8dc2e96927a5bfc0519ea42d06c66987b6b5c56aec4baa2e",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.4.2.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-garmider-combat-1.6.0.jar"
    ]
   },
   {
@@ -4627,11 +4627,11 @@
    ]
   },
   {
-   "path": "mods/empirecraft-towns-1.16.1.jar",
-   "size": 220532,
-   "sha256": "8d1d6bbd5cd298f101f47a37257b487edd8ef4776121bd42d0ec9f9b64ee9b83",
+   "path": "mods/empirecraft-towns-1.17.0.jar",
+   "size": 223091,
+   "sha256": "1f8d229aa6df32ad884e8d0b6ce138e21303ca4a0377c69e9cc0ed9b02a46d94",
    "urls": [
-    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-towns-1.16.1.jar"
+    "https://raw.githubusercontent.com/2sparta/EmpirecraftPack/main/121-neoforge/mods/empirecraft-towns-1.17.0.jar"
    ]
   },
   {
